@@ -1,8 +1,8 @@
 {
-  "version": "0.3.77",
+  "version": "0.3.78",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.77.zip",
-  "sha256": "fd253bc66a289d221153337b31781e39e4c4ca3919d3e98fc6c24853bba5450b",
-  "notes": "Written Deck: under Most OPDs there is now a line showing which floors those OPDs happened on, and each player's OPD line shows where they died (only when their position track runs up to the death; otherwise it says how many were tracked). Every operator a player used is always listed. The 2:35 label now sits on the floors line only, so a player with 0 OPDs no longer shows what looks like a time. Restart the app after updating.",
-  "signature": "r4CPF1rruKrHLf0MAfKeo8Fgsol+zDuZ+izy5iVpK4LEzysVOUn/RXfFAJDXMvstDMky7VFwMcZ5ASnPfdlHAA=="
+  "zip": "r6-scout-update-0.3.78.zip",
+  "sha256": "774b7b4922f85a566192649c39bd210ecd195ccd49b6137e2a8d6ba0f2c3466e",
+  "notes": "Written Deck: new By player cheat sheets layout. Add your players once (tick your IGL) and each gets a DEF and an ATK sheet for the team and map you picked, with the facts for every site that was played and a box for your tells and triggers under each one. The IGL's sheets also have what to call. Links at the top jump to each sheet. Your writing is saved on this computer. By site is unchanged. Restart the app after updating.",
+  "signature": "sbPUF6YC3dR/O63yA0r+2H2Vr6K1ZdsFj2YcEy4TABQdLBxj5myPftZGpk3nvFvhvyOZq8TuSJFBrYESl5wuBw=="
 }
