@@ -1,8 +1,8 @@
 {
-  "version": "0.3.75",
+  "version": "0.3.76",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.75.zip",
-  "sha256": "a0df021bfdd6ad46b693c8a76e01c9e8ab8890a43d5975c45df6f16316e5f9dd",
-  "notes": "Siege replay sync: on the R6 Prep tab, under Batch export, choose Siege's MatchReplay folder and switch on the copy option. New match folders from your Input folder are then copied into Siege so you can watch them in the game. It only ever adds replays: nothing in Siege is changed, replaced or removed. Nothing is copied while Siege is open, or if it cannot be told whether Siege is open. It is off until you switch it on. Restart the app after updating.",
-  "signature": "B9xJMsTBgIJuM8Oap39XZXkXbSzAKpmwq4mBJ9oR2Fft4C2FMgCZWhpNLsDel8PPMrhVn2vuU/BuQNgCZwQiCw=="
+  "zip": "r6-scout-update-0.3.76.zip",
+  "sha256": "acaf3393ff6c48faeeb9704591edcb7645471030a018bba52c7bd8ffaf00abbd",
+  "notes": "New Written Deck tab: pick their team and a map and get a written prep page. For every site they played, on both sides, you get your own writing boxes (our counter, an if they / we table, their tells and tendencies, extra notes) beside the facts from the rounds: win rate after the opening kill and death, when those happened, each player's operators and floor at 2:35, and every round oldest first. Every site and every round is shown. Bans and why, what you type, the order of the boxes and their sizes are saved on this computer. Also: the Siege replay folder is now found by default. Restart the app after updating.",
+  "signature": "3MA6Ionv5ML7pkgTijO9bdDQF0zvxEPrK5EQTQ25v7nx4hfCc/e6g8JwW418UHyhIrajTKI5z/IvKsHyFU8zAQ=="
 }
