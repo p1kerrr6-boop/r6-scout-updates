@@ -1,8 +1,8 @@
 {
-  "version": "0.3.78",
+  "version": "0.3.79",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.78.zip",
-  "sha256": "774b7b4922f85a566192649c39bd210ecd195ccd49b6137e2a8d6ba0f2c3466e",
-  "notes": "Written Deck: new By player cheat sheets layout. Add your players once (tick your IGL) and each gets a DEF and an ATK sheet for the team and map you picked, with the facts for every site that was played and a box for your tells and triggers under each one. The IGL's sheets also have what to call. Links at the top jump to each sheet. Your writing is saved on this computer. By site is unchanged. Restart the app after updating.",
-  "signature": "sbPUF6YC3dR/O63yA0r+2H2Vr6K1ZdsFj2YcEy4TABQdLBxj5myPftZGpk3nvFvhvyOZq8TuSJFBrYESl5wuBw=="
+  "zip": "r6-scout-update-0.3.79.zip",
+  "sha256": "f1afc0b800b93243cffc864b230c07c157779d1324035d3dec71c698ced47a6f",
+  "notes": "Written Deck cheat sheets: the writing box under each site is now bold with a strong colour and a white area to type in, so your part is quick to find for each player. The game version line is gone from the header. Restart the app after updating.",
+  "signature": "aVABnbDrWyxCPSnpOKFbBnGius9Mq3GMNXBdPDwZ1l1f6Fb6uo5o+FW7dxAwddCL7x4rhYg2U1gc1EKi3H9TAw=="
 }
