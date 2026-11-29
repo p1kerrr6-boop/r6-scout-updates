@@ -1,8 +1,8 @@
 {
-  "version": "0.3.76",
+  "version": "0.3.77",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.76.zip",
-  "sha256": "acaf3393ff6c48faeeb9704591edcb7645471030a018bba52c7bd8ffaf00abbd",
-  "notes": "New Written Deck tab: pick their team and a map and get a written prep page. For every site they played, on both sides, you get your own writing boxes (our counter, an if they / we table, their tells and tendencies, extra notes) beside the facts from the rounds: win rate after the opening kill and death, when those happened, each player's operators and floor at 2:35, and every round oldest first. Every site and every round is shown. Bans and why, what you type, the order of the boxes and their sizes are saved on this computer. Also: the Siege replay folder is now found by default. Restart the app after updating.",
-  "signature": "3MA6Ionv5ML7pkgTijO9bdDQF0zvxEPrK5EQTQ25v7nx4hfCc/e6g8JwW418UHyhIrajTKI5z/IvKsHyFU8zAQ=="
+  "zip": "r6-scout-update-0.3.77.zip",
+  "sha256": "fd253bc66a289d221153337b31781e39e4c4ca3919d3e98fc6c24853bba5450b",
+  "notes": "Written Deck: under Most OPDs there is now a line showing which floors those OPDs happened on, and each player's OPD line shows where they died (only when their position track runs up to the death; otherwise it says how many were tracked). Every operator a player used is always listed. The 2:35 label now sits on the floors line only, so a player with 0 OPDs no longer shows what looks like a time. Restart the app after updating.",
+  "signature": "r4CPF1rruKrHLf0MAfKeo8Fgsol+zDuZ+izy5iVpK4LEzysVOUn/RXfFAJDXMvstDMky7VFwMcZ5ASnPfdlHAA=="
 }
