@@ -1,8 +1,8 @@
 {
-  "version": "0.3.81",
+  "version": "0.3.82",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.81.zip",
-  "sha256": "1d75c5e746c2d33688584fdeb7546bef7b1bbe5a038a55840f0b67e3824bdf45",
-  "notes": "Round Viewer: the floors of the map now show next to each other by default, with the players list and kill feed underneath. The page is wider. Use the Side by side button next to the floor buttons to go back to one floor at a time. Restart the app after updating.",
-  "signature": "rzrMWK5VS9+xHCIUXhCWznWpOWS4xxQIr5pCIBPHj71o8GLz/XO+/wr1qeUqqnqb5sM+1JHIhL5YI7qMAbBeAQ=="
+  "zip": "r6-scout-update-0.3.82.zip",
+  "sha256": "526679e32d81d846437443102bed6b16ca2919d8fec65798a213486913d144f7",
+  "notes": "Round Viewer now shows utility, reinforcements and destruction on the map: gadgets, reinforced walls and barricades, holes and opened hatches appear at the moment they were placed or broken, on every floor. Three new buttons (Utility, Reinforcements, Destruction) switch them on or off. Hidden in Overlay mode. Restart the app after updating.",
+  "signature": "B9T4cZ7h45LsnUhKMbdNXkyCN4b4fWvrV2ZCn3jNRJvQHNyAz1zye+JWjIYLDE7cqq2+ZdLEmrXzk2APKD1PDw=="
 }
