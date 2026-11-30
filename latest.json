@@ -1,8 +1,8 @@
 {
-  "version": "0.3.83",
+  "version": "0.3.84",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.83.zip",
-  "sha256": "15d267ea9c33712979254669c1802bc27601d1a26cfd2c369c9912444882cbf9",
-  "notes": "Round Viewer can now play a VOD next to the maps. Paste a YouTube link (or choose a video file) under the play bar; the video sits below the two floors and plays, pauses, jumps and follows the speed from the same play bar. Match the video to the round once by moving it to a kill and saying which kill it is; it is saved per round, with small earlier/later nudges. The link is saved on the game and shared with the Overview. Twitch links open in a new tab. Restart the app after updating.",
-  "signature": "r0x/186xhpdycmFK4UWsbc69Uaoh+ycG5mf8UJOMZRQeoI6srmLygr9Ym3iVzp9slPVZDS3QykO+kxhI1qlNCA=="
+  "zip": "r6-scout-update-0.3.84.zip",
+  "sha256": "d88cf8fbc287699c68adafb6aeefa9e5dc7292e845e7003e02d88872870ad7cb",
+  "notes": "Round Viewer: the floor buttons 2F, 1F and Side by side are now one choice (only one lit at a time). New Edit button: drag, resize, turn or hide the gadgets, walls and holes on the map (Delete or Backspace hides, Show hidden brings them back; same editor and saved edits as the Floorplan tab, the saved round is not changed). The share panel no longer mentions Telegram and the name box is empty. Restart the app after updating.",
+  "signature": "FOY4CTqxSnTTH6YS3k0Vp+v7FbAiTd+/krNXJLQuRKzReYTmV2Bgw+gv4AJjgibRa10V+i+AkYQjjMmssA6FBA=="
 }
