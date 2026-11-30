@@ -1,8 +1,8 @@
 {
-  "version": "0.3.80",
+  "version": "0.3.81",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.80.zip",
-  "sha256": "ede12f0ec19258e9a055c97d76373b160a6fed21fd3444b83e3f13daf100229e",
-  "notes": "New Predictability tab: pick a team and a map to see how predictable each of their players is. Players across the top and sites down the side, with each player's most common operator (or the floor they are on at 2:35) on each site and how often it came up. Click a site to see every round played there. Restart the app after updating.",
-  "signature": "OB4mwhEC5Ihi3eH3genK3YLZ/bkCa1/rupycFoJu1BwEonbksuGOfsBUKe82oTZG4CG8nMmYyBsiVriI7twmCw=="
+  "zip": "r6-scout-update-0.3.81.zip",
+  "sha256": "1d75c5e746c2d33688584fdeb7546bef7b1bbe5a038a55840f0b67e3824bdf45",
+  "notes": "Round Viewer: the floors of the map now show next to each other by default, with the players list and kill feed underneath. The page is wider. Use the Side by side button next to the floor buttons to go back to one floor at a time. Restart the app after updating.",
+  "signature": "rzrMWK5VS9+xHCIUXhCWznWpOWS4xxQIr5pCIBPHj71o8GLz/XO+/wr1qeUqqnqb5sM+1JHIhL5YI7qMAbBeAQ=="
 }
