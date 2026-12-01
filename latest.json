@@ -1,8 +1,8 @@
 {
-  "version": "0.3.84",
+  "version": "0.3.85",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.84.zip",
-  "sha256": "d88cf8fbc287699c68adafb6aeefa9e5dc7292e845e7003e02d88872870ad7cb",
-  "notes": "Round Viewer: the floor buttons 2F, 1F and Side by side are now one choice (only one lit at a time). New Edit button: drag, resize, turn or hide the gadgets, walls and holes on the map (Delete or Backspace hides, Show hidden brings them back; same editor and saved edits as the Floorplan tab, the saved round is not changed). The share panel no longer mentions Telegram and the name box is empty. Restart the app after updating.",
-  "signature": "FOY4CTqxSnTTH6YS3k0Vp+v7FbAiTd+/krNXJLQuRKzReYTmV2Bgw+gv4AJjgibRa10V+i+AkYQjjMmssA6FBA=="
+  "zip": "r6-scout-update-0.3.85.zip",
+  "sha256": "e733361f02631b0cc331714f9c9ae4e338946cc68225663cb8e0659e55efc686",
+  "notes": "New Pre-match tab: pick the team you play and your own team, and get a report built only from those two teams' rounds. Overview and countdown, How they play (where their five stand on defence, who plays what, where they attack), Gameplan sheet with macro, Map specifics (with a screenshot slot), Prep drones (every prep drone in every one of their attack rounds, map and round filters, on the blueprint), Map veto (both teams' records per map, suggested bans and picks, mock veto, Plan B and sides) and Export, which saves the whole report as a .pptx you open in Google Slides (File, Open, Upload). What we agreed is empty by default. A map needs 5 rounds from both teams before the report suggests anything. Everything you type is saved on this computer. Restart the app after updating.",
+  "signature": "dB+pVT8YMV9H1IDS/ErPf25GAsUmbpZ1fbFQF3CH1KPMmSFNR0HNG1p8tl6+QGykGG48yjIrNdZT3i3iTDOBDA=="
 }
