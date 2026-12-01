@@ -1,8 +1,8 @@
 {
-  "version": "0.3.85",
+  "version": "0.3.86",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.85.zip",
-  "sha256": "e733361f02631b0cc331714f9c9ae4e338946cc68225663cb8e0659e55efc686",
-  "notes": "New Pre-match tab: pick the team you play and your own team, and get a report built only from those two teams' rounds. Overview and countdown, How they play (where their five stand on defence, who plays what, where they attack), Gameplan sheet with macro, Map specifics (with a screenshot slot), Prep drones (every prep drone in every one of their attack rounds, map and round filters, on the blueprint), Map veto (both teams' records per map, suggested bans and picks, mock veto, Plan B and sides) and Export, which saves the whole report as a .pptx you open in Google Slides (File, Open, Upload). What we agreed is empty by default. A map needs 5 rounds from both teams before the report suggests anything. Everything you type is saved on this computer. Restart the app after updating.",
-  "signature": "dB+pVT8YMV9H1IDS/ErPf25GAsUmbpZ1fbFQF3CH1KPMmSFNR0HNG1p8tl6+QGykGG48yjIrNdZT3i3iTDOBDA=="
+  "zip": "r6-scout-update-0.3.86.zip",
+  "sha256": "3cb6c108e8f603b6f92e2c96181540fe7a90a91532ffcce27a80accc3d0b304b",
+  "notes": "Pre-match: the Export button now just says Export. Doc's gadget is now labelled E-HEAL Monitor. Bank rounds now show the game version (season) they were played on, for example Bank (Y11S3), in the Round Viewer game list and round header and in the Players game list, so older and newer Bank rounds can be told apart. Restart the app after updating.",
+  "signature": "33zpHyEwCBPvVJr1z2Npfxi8h0IOLeZdsv5wjreaQLUx4mlLUKkoWPnsR8PXwqJj3qt5snIHgr/C01edGRQvCg=="
 }
