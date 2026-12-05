@@ -1,8 +1,8 @@
 {
-  "version": "0.3.89",
+  "version": "0.3.90",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.89.zip",
-  "sha256": "93516c5e1b93e0cfda7eac2b1a07a68c8870dc00782c6b7e65b163d416fb811e",
-  "notes": "VOD Reader now fills in everything on its own, with nothing to type or name: it reads the players' names from the kill feed, names the operators and bans by matching the official operator icons (same set as the prep deck), and credits kills and deaths to the right player. Kills are no longer counted several times when the feed shows them for a few seconds, and the top-bar order of players is worked out for each half. Restart the app after updating.",
-  "signature": "IHhtYeCeyMKh1CtgcnMu4E8IG4XMtxnDG49rdAmSq4zM+Q+GjxwifXsJ9Vq4+YWspvpQtTEZpq8+KJSKDl0+Bg=="
+  "zip": "r6-scout-update-0.3.90.zip",
+  "sha256": "a67088636b4e0466fbd7950f84543940a44d6050673f76c4dec3ec6fe5b8db19",
+  "notes": "VOD Reader now reads five-screen call-grid VODs (like the Heretics one): it finds the five game screens by itself, calibrates each one, and combines all five top bars to get the round clock, scores, sides, deaths, operators (official icons) and bans, with each player named by screen position. Falls back to the old reader if it can't make sense of a video. Restart the app after updating.",
+  "signature": "upyeabpYFEccXRSgSef0BLa9dHMRhHAD7daT3s5/ZzuzU0zyq0Hyi39KCuhlg5ak1Kc7D3sUuRJfvrBsve2QBA=="
 }
