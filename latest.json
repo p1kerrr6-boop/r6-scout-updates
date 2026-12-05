@@ -1,8 +1,8 @@
 {
-  "version": "0.3.86",
+  "version": "0.3.87",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.86.zip",
-  "sha256": "3cb6c108e8f603b6f92e2c96181540fe7a90a91532ffcce27a80accc3d0b304b",
-  "notes": "Pre-match: the Export button now just says Export. Doc's gadget is now labelled E-HEAL Monitor. Bank rounds now show the game version (season) they were played on, for example Bank (Y11S3), in the Round Viewer game list and round header and in the Players game list, so older and newer Bank rounds can be told apart. Restart the app after updating.",
-  "signature": "33zpHyEwCBPvVJr1z2Npfxi8h0IOLeZdsv5wjreaQLUx4mlLUKkoWPnsR8PXwqJj3qt5snIHgr/C01edGRQvCg=="
+  "zip": "r6-scout-update-0.3.87.zip",
+  "sha256": "12d6e06fca686018b197d368f666d571a4b3a3db2487015505a296bf7712aab0",
+  "notes": "New VOD Reader tab: paste a VOD link or choose a video of the five-tile Discord screen-share and the app reads each round (side, score, entry time, plant, our deaths, round end, operators, advantage box) and sends the rows to your Google Sheet automatically (connect it once in the tab: an Apps Script link). The first read downloads two helper programs (ffmpeg and yt-dlp, about 100 MB). Restart the app after updating.",
+  "signature": "gPmPUCW3IL1xaH7Eo5C4ZSBNn1vGh2AvXRSQPIaebsEO9r9UuYluQPfmTRZeWj3XILnByCbS/wiExtMWyrA3Cw=="
 }
