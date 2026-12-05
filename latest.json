@@ -1,8 +1,8 @@
 {
-  "version": "0.3.87",
+  "version": "0.3.88",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.87.zip",
-  "sha256": "12d6e06fca686018b197d368f666d571a4b3a3db2487015505a296bf7712aab0",
-  "notes": "New VOD Reader tab: paste a VOD link or choose a video of the five-tile Discord screen-share and the app reads each round (side, score, entry time, plant, our deaths, round end, operators, advantage box) and sends the rows to your Google Sheet automatically (connect it once in the tab: an Apps Script link). The first read downloads two helper programs (ffmpeg and yt-dlp, about 100 MB). Restart the app after updating.",
-  "signature": "gPmPUCW3IL1xaH7Eo5C4ZSBNn1vGh2AvXRSQPIaebsEO9r9UuYluQPfmTRZeWj3XILnByCbS/wiExtMWyrA3Cw=="
+  "zip": "r6-scout-update-0.3.88.zip",
+  "sha256": "59fe202466cc17c9d9563a7d62eafdab75cf52e9df491012859fcd8602b1eaaa",
+  "notes": "VOD Reader now also reads solo point-of-view streams (one player's view): kill feed, clock (including the red last 10 s), top-bar deaths, scores, sides, plant, operators and per-player stats, and fills the sheet rows. It reads the operator bans too - the ban phase before round 1, the extra ban phases, and the bans shown during every round's operator select - into the ban columns. You name each operator badge once in the new 'Who is this?' box and the app remembers it. Restart the app after updating.",
+  "signature": "A9miHaIJ+AVzs6GhyEEFJdKzoncxsopCSadS/eCHZLbydBkR3ejIJyYzxUfVaPvMi4jcw+Lk/ImduL8IZUQeDg=="
 }
