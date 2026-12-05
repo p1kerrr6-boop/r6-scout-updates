@@ -1,8 +1,8 @@
 {
-  "version": "0.3.88",
+  "version": "0.3.89",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.88.zip",
-  "sha256": "59fe202466cc17c9d9563a7d62eafdab75cf52e9df491012859fcd8602b1eaaa",
-  "notes": "VOD Reader now also reads solo point-of-view streams (one player's view): kill feed, clock (including the red last 10 s), top-bar deaths, scores, sides, plant, operators and per-player stats, and fills the sheet rows. It reads the operator bans too - the ban phase before round 1, the extra ban phases, and the bans shown during every round's operator select - into the ban columns. You name each operator badge once in the new 'Who is this?' box and the app remembers it. Restart the app after updating.",
-  "signature": "A9miHaIJ+AVzs6GhyEEFJdKzoncxsopCSadS/eCHZLbydBkR3ejIJyYzxUfVaPvMi4jcw+Lk/ImduL8IZUQeDg=="
+  "zip": "r6-scout-update-0.3.89.zip",
+  "sha256": "93516c5e1b93e0cfda7eac2b1a07a68c8870dc00782c6b7e65b163d416fb811e",
+  "notes": "VOD Reader now fills in everything on its own, with nothing to type or name: it reads the players' names from the kill feed, names the operators and bans by matching the official operator icons (same set as the prep deck), and credits kills and deaths to the right player. Kills are no longer counted several times when the feed shows them for a few seconds, and the top-bar order of players is worked out for each half. Restart the app after updating.",
+  "signature": "IHhtYeCeyMKh1CtgcnMu4E8IG4XMtxnDG49rdAmSq4zM+Q+GjxwifXsJ9Vq4+YWspvpQtTEZpq8+KJSKDl0+Bg=="
 }
