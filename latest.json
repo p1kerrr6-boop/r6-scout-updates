@@ -2,7 +2,7 @@
   "version": "0.3.90",
   "minBase": "0.3.0",
   "zip": "r6-scout-update-0.3.90.zip",
-  "sha256": "a67088636b4e0466fbd7950f84543940a44d6050673f76c4dec3ec6fe5b8db19",
+  "sha256": "bd51781ea40c1a7dcbde69b6c01710f0d2868e1971dd5d4eed2043357627cf64",
   "notes": "VOD Reader now reads five-screen call-grid VODs (like the Heretics one): it finds the five game screens by itself, calibrates each one, and combines all five top bars to get the round clock, scores, sides, deaths, operators (official icons) and bans, with each player named by screen position. Falls back to the old reader if it can't make sense of a video. Restart the app after updating.",
-  "signature": "upyeabpYFEccXRSgSef0BLa9dHMRhHAD7daT3s5/ZzuzU0zyq0Hyi39KCuhlg5ak1Kc7D3sUuRJfvrBsve2QBA=="
+  "signature": "t/av9Ie4NeOA5o2gQ5MJHQ1uIylqe+XDQwwRGbR/o+tatZmbAfwzZSQzHM0+aGgMzgY2KNJR+jU3wltJb/cxDg=="
 }
