@@ -1,8 +1,8 @@
 {
-  "version": "0.3.95",
+  "version": "0.3.96",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.95.zip",
-  "sha256": "55f1d7945b6e5688d78fc13af17c072e877b69744ade49cf862bf083ec8274f4",
-  "notes": "VOD Reader: Previously read VODs now show deeper stats (win rate by side and map, round-by-round flow, opening duels, plants, bombsites, per-player deaths/kills, operators, bans) and each read can be deleted (rows already in your Google Sheet are left alone). Restart the app after updating.",
-  "signature": "Pqc6SwAJtWVUUHwnQVsCjAvAD6iqacFfTpx5cDNYim835k+zfiy2Hgg5fYRM3AqgOJmcoUnA5RZIhgwsCSa2BQ=="
+  "zip": "r6-scout-update-0.3.96.zip",
+  "sha256": "179d7ac0d6c3af91905bc75827999eddf73328c3cf7d7e7d672402baf9f8d5e7",
+  "notes": "VOD Reader: fixes 'No rounds were found' on long solo POV streams (the HUD search now covers the whole video instead of only the first 6 minutes); five-screen layout detection copes with long lobbies; checks the downloaded length against the link; new 'Choose video file...' button; faster sample frames. Restart the app after updating.",
+  "signature": "kwwXoSXecm4ahWmz7IIve7KD1ogiwLE8cuWNzXIWBtso7VfrUsaMx5XhWsV6QPO5aioGyp+Yi5ubgNhaMfmvBA=="
 }
