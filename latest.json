@@ -1,8 +1,8 @@
 {
-  "version": "0.3.99",
+  "version": "0.4.0",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.99.zip",
-  "sha256": "9adf20ebe025cad498f19a0282af8e7c19a4de954c848dcfc5c9c67296a60e53",
-  "notes": "VOD Reader: fixes the 'Converting circular structure to JSON' error that stopped solo POV reads from saving once kills were read. Restart the app after updating.",
-  "signature": "C1lIJsMfePrQNKoWO6m6Aaj0n5wkK25VQyl4VyNlHVZJMEQhbpG5i04nf/RA1ubHzAfpbZGKasty7kH8qqG5Bw=="
+  "zip": "r6-scout-update-0.4.0.zip",
+  "sha256": "3248e40dbfbba5b929909b1e9d9fd19a53f7da573407d10e1d13be40e4d6864e",
+  "notes": "VOD Reader: round results and how each round ended are read from the round banner (no more unclear rounds); abandoned rounds are left out; kill feed and top-bar deaths found on streams with a moved HUD or other team colours (opening kills, trades, kills); sides fixed; defence bombsite from the lineup screen or the site vote; map per game; player names from the VOD. Google Sheet: new script version 3 (never stops half way) - paste and deploy it from VOD Reader > Google Sheet. Restarting after an update now works reliably from this version on.",
+  "signature": "OuFo7lza/k7M66ufWU7ozcQviX9g2o3+mFbXHDip578Y5UVePJXV5Z86YIsp5XrBSexDEjLQb3UvHf0ZTM2nBA=="
 }
