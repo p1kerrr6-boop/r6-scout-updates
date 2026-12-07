@@ -1,8 +1,8 @@
 {
-  "version": "0.3.94",
+  "version": "0.3.95",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.94.zip",
-  "sha256": "d9c57a52a6934d1b21b1cc17d31afa5da6aec54e2f9f50fd436481e1588af65b",
-  "notes": "VOD Reader: finds the HUD by itself when a solo POV stream has it away from the default place (fixes 'No rounds were found'); reads the drones hunted in prep; the match date comes from the VOD; Close button for opened reads; keeps sample frames when a read finds nothing. Restart the app after updating.",
-  "signature": "udHuvQAYnxykEMmCrUQJWxAVGH7tyKKKqqFWDbgijdb5CgHFaS3uz7sbsVcUdew+1MC72C3mF+Ykasd4Kd5MAA=="
+  "zip": "r6-scout-update-0.3.95.zip",
+  "sha256": "55f1d7945b6e5688d78fc13af17c072e877b69744ade49cf862bf083ec8274f4",
+  "notes": "VOD Reader: Previously read VODs now show deeper stats (win rate by side and map, round-by-round flow, opening duels, plants, bombsites, per-player deaths/kills, operators, bans) and each read can be deleted (rows already in your Google Sheet are left alone). Restart the app after updating.",
+  "signature": "Pqc6SwAJtWVUUHwnQVsCjAvAD6iqacFfTpx5cDNYim835k+zfiy2Hgg5fYRM3AqgOJmcoUnA5RZIhgwsCSa2BQ=="
 }
