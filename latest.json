@@ -1,8 +1,8 @@
 {
-  "version": "0.3.93",
+  "version": "0.3.94",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.93.zip",
-  "sha256": "8eeead6888ddd7535a132633fe82c254a887e2d44eee8671a15d9a8917104325",
-  "notes": "VOD Reader: a solo VOD with several games is now split into separate games (score back to 0-0 or a long break starts a new game; round numbers restart), each with its own map read from its planning screens and its own ID in the INPUT tab. Includes 0.3.92 (INPUT-tab import, map and bombsite reader, stat parity). Restart the app after updating.",
-  "signature": "9HQlZVmJEOIfKAouLR9Yth0mIjfiThC8Ko1nclfC6VLF5P7mg1MKuvspOC0IsGJSH866YY++ptABWlL7s/7mAA=="
+  "zip": "r6-scout-update-0.3.94.zip",
+  "sha256": "d9c57a52a6934d1b21b1cc17d31afa5da6aec54e2f9f50fd436481e1588af65b",
+  "notes": "VOD Reader: finds the HUD by itself when a solo POV stream has it away from the default place (fixes 'No rounds were found'); reads the drones hunted in prep; the match date comes from the VOD; Close button for opened reads; keeps sample frames when a read finds nothing. Restart the app after updating.",
+  "signature": "udHuvQAYnxykEMmCrUQJWxAVGH7tyKKKqqFWDbgijdb5CgHFaS3uz7sbsVcUdew+1MC72C3mF+Ykasd4Kd5MAA=="
 }
