@@ -1,8 +1,8 @@
 {
-  "version": "0.3.98",
+  "version": "0.3.99",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.98.zip",
-  "sha256": "636044b0139e0fb4ee11af43dba0d306358bd4b2186052195d2a61071f6f024a",
-  "notes": "VOD Reader: when YouTube blocks a link download with its 'Sign in to confirm you're not a bot' check, the app now borrows the YouTube sign-in of a browser on this PC (Firefox, Chrome, Edge, Brave, Opera, Vivaldi) and remembers which one worked; clearer error if none works. Restart the app after updating.",
-  "signature": "oPoY3IVctYCbnTRjFSS5bOSsetJ106xzrz8M71GqfbE232IeUcAeweDiXm6vbA684OMCC0/iYdyeaUyz82iEAQ=="
+  "zip": "r6-scout-update-0.3.99.zip",
+  "sha256": "9adf20ebe025cad498f19a0282af8e7c19a4de954c848dcfc5c9c67296a60e53",
+  "notes": "VOD Reader: fixes the 'Converting circular structure to JSON' error that stopped solo POV reads from saving once kills were read. Restart the app after updating.",
+  "signature": "C1lIJsMfePrQNKoWO6m6Aaj0n5wkK25VQyl4VyNlHVZJMEQhbpG5i04nf/RA1ubHzAfpbZGKasty7kH8qqG5Bw=="
 }
