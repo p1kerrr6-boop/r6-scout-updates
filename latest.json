@@ -1,8 +1,8 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.1",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.0.zip",
-  "sha256": "3248e40dbfbba5b929909b1e9d9fd19a53f7da573407d10e1d13be40e4d6864e",
-  "notes": "VOD Reader: round results and how each round ended are read from the round banner (no more unclear rounds); abandoned rounds are left out; kill feed and top-bar deaths found on streams with a moved HUD or other team colours (opening kills, trades, kills); sides fixed; defence bombsite from the lineup screen or the site vote; map per game; player names from the VOD. Google Sheet: new script version 3 (never stops half way) - paste and deploy it from VOD Reader > Google Sheet. Restarting after an update now works reliably from this version on.",
-  "signature": "OuFo7lza/k7M66ufWU7ozcQviX9g2o3+mFbXHDip578Y5UVePJXV5Z86YIsp5XrBSexDEjLQb3UvHf0ZTM2nBA=="
+  "zip": "r6-scout-update-0.4.1.zip",
+  "sha256": "3590b8ef3a2da94dd423d330214f0bf85c96e99e78244b66c458883f3628dfe1",
+  "notes": "VOD Reader: the attack bombsite is read from the BOMBS FOUND popup (the site's two rooms), and the defence bombsite from the lineup screen's OBJECTIVE LOCATION bar. Rounds where the bombs were never found keep the cell blank with a note.",
+  "signature": "GfSvzVY13O7xMIIrmjkhFYNWm/lCwqcpgnNkkAiuz9BMH10/X8lnRPt6WmO+tFiP3qpEyhfQPvHCxzg+5MKoBw=="
 }
