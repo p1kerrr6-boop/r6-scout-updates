@@ -1,8 +1,8 @@
 {
-  "version": "0.3.90",
+  "version": "0.3.91",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.90.zip",
-  "sha256": "bd51781ea40c1a7dcbde69b6c01710f0d2868e1971dd5d4eed2043357627cf64",
-  "notes": "VOD Reader now reads five-screen call-grid VODs (like the Heretics one): it finds the five game screens by itself, calibrates each one, and combines all five top bars to get the round clock, scores, sides, deaths, operators (official icons) and bans, with each player named by screen position. Falls back to the old reader if it can't make sense of a video. Restart the app after updating.",
-  "signature": "t/av9Ie4NeOA5o2gQ5MJHQ1uIylqe+XDQwwRGbR/o+tatZmbAfwzZSQzHM0+aGgMzgY2KNJR+jU3wltJb/cxDg=="
+  "zip": "r6-scout-update-0.3.91.zip",
+  "sha256": "d19bf54ae9405a9fdcc34a48fe8db7093c67430645fa6d10a1e6f484706e7fb4",
+  "notes": "Five-screen VOD reader fixes: each screen is re-aligned from the icon plates, the player order is worked out from the team bar's fixed order, operators/bans matched with a blur-tolerant icon set, deaths also detected from dimmed icons, results inferred when a score digit is unreadable, and round numbers restart for each game. Restart the app after updating.",
+  "signature": "otF6R3j1P9N/8NfbF9XBxWshvF9MkVXegURkBeiFfyPYJC41RCYEpJchzmH0FRV/p+J8C4a0AF/sslEpmN1+Bg=="
 }
