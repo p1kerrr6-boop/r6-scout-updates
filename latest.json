@@ -1,8 +1,8 @@
 {
-  "version": "0.3.92",
+  "version": "0.3.93",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.92.zip",
-  "sha256": "6e2a1e4dd0969b6bf71866fbf05e2a0cefd9fed14166ca0f777d64a98da7c156",
-  "notes": "VOD Reader now writes straight into the INPUT tab of your Google Sheet (next free rows, next game ID, formulas and filters untouched): paste the new script from VOD Reader > Google Sheet > Show the script over the old one in Apps Script and deploy a new version. Reads the map and bombsite room from the planning screens (solo POV). Solo and five-screen reads now give the same stats (man advantage, 1VX, trades, round end time, win condition). Restart the app after updating.",
-  "signature": "4ImsEflGJHTWWfDxSmDGw2XU7oG+yc2/cpWPD3SQ5/1+8vGSlIY3PvPxznf34/68UCqh+Xe+UalkpymGs0wYCQ=="
+  "zip": "r6-scout-update-0.3.93.zip",
+  "sha256": "8eeead6888ddd7535a132633fe82c254a887e2d44eee8671a15d9a8917104325",
+  "notes": "VOD Reader: a solo VOD with several games is now split into separate games (score back to 0-0 or a long break starts a new game; round numbers restart), each with its own map read from its planning screens and its own ID in the INPUT tab. Includes 0.3.92 (INPUT-tab import, map and bombsite reader, stat parity). Restart the app after updating.",
+  "signature": "9HQlZVmJEOIfKAouLR9Yth0mIjfiThC8Ko1nclfC6VLF5P7mg1MKuvspOC0IsGJSH866YY++ptABWlL7s/7mAA=="
 }
