@@ -1,8 +1,8 @@
 {
-  "version": "0.3.97",
+  "version": "0.3.98",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.3.97.zip",
-  "sha256": "a9c255e16f49f2fc777421974312df61609b7465c1dbff0dd724ceb94db37d1a",
-  "notes": "VOD Reader: fixes the 'Only absolute URLs are supported' crash in the text reader (it closed the app once a read reached the bombsite/map stage) and makes text-reader failures non-fatal. Restart the app after updating.",
-  "signature": "sgMpPkITGaEBit92L8Dols97/Lvv4vJP/iSCMOQ1zyzRiL/DcgrPKEnilFvbuwcA+/HBodn/97XpTW7JilM1AA=="
+  "zip": "r6-scout-update-0.3.98.zip",
+  "sha256": "636044b0139e0fb4ee11af43dba0d306358bd4b2186052195d2a61071f6f024a",
+  "notes": "VOD Reader: when YouTube blocks a link download with its 'Sign in to confirm you're not a bot' check, the app now borrows the YouTube sign-in of a browser on this PC (Firefox, Chrome, Edge, Brave, Opera, Vivaldi) and remembers which one worked; clearer error if none works. Restart the app after updating.",
+  "signature": "oPoY3IVctYCbnTRjFSS5bOSsetJ106xzrz8M71GqfbE232IeUcAeweDiXm6vbA684OMCC0/iYdyeaUyz82iEAQ=="
 }
