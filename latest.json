@@ -1,8 +1,8 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.2.zip",
-  "sha256": "95bced4e9abd2b4b60ddaf13f7369971a17be24fa4ffa7973e182e9ae9ef94ea",
-  "notes": "VOD Reader: bombsite fixes (attack sites only from the BOMBS FOUND popup, read on its clearest frame; defence sites looked up with each game's own map); the top bar is read at the stream's own scale when the HUD is drawn smaller (death marks and slots line up). Operator cells are left blank until operator reading is proven.",
-  "signature": "lUf4zlCm4ff5q5HFBn5fd/PmU6j7XDd3YjjdzJoHyEWPQDIxKDMBJjkk+HdWviACHmDuo6kbBtVEU88OcemzDQ=="
+  "zip": "r6-scout-update-0.4.3.zip",
+  "sha256": "40a6a71985819854b57682a09d9984a75ccf14dc42f582ae77180e69da03a4b9",
+  "notes": "VOD Reader: operators from the top-bar icons either side of the timer (enemy operators go into the sheet; a '?' stays blank; checked icon by icon on a full VOD with none wrong). Our players' operator columns stay blank until the tile-to-player link is proven. Operator bans are read from the ban reveal screens (every wave) and written to the log for checking.",
+  "signature": "QwYi+fTERMEVQlBlPzg52JP+bfQUkRLoVu35nVnrJ/Y6uvwmuzLHmJ/Jk54IlW0izcjYmRFopx8yarayq9q4DQ=="
 }
