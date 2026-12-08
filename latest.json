@@ -1,8 +1,8 @@
 {
-  "version": "0.4.4",
+  "version": "0.4.5",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.4.zip",
-  "sha256": "bda701783674935951138076d958e47fd84ab51fbbac74b7e4136fe4510c0daf",
-  "notes": "VOD Reader: round 12 kept when the video leaves it early (result from the final score when shown, else left blank to fill); top bar scale fitted to the operator icons (fixes blank operators); no operator read from end-of-round flicker; bans go into the sheet (each game's first three rows: M/O/R/T), chat text over a ban reveal ignored, two matching reads needed; spectator WATCHING cards read and logged (our players' operators still blank until checked).",
-  "signature": "FBnekf42guVakS3N/ayWAJwbS1fQmge7rGg6pHYqwDjGkIF7BntmuOSlljNuaZNXQIsW48PBN+j+PhQl/hhnAQ=="
+  "zip": "r6-scout-update-0.4.5.zip",
+  "sha256": "9a822742bcb13d8b1efa69ca8c9269377cccdf5bad64de607fd5e9847585a7e9",
+  "notes": "VOD Reader: kill feed read in a wider box lined up on the rows' right end (long names no longer cut, killer no longer read as the gun, headshot mark handled); our players' operators go into the sheet from the spectator WATCHING cards (plus the one left over when four are known); cards read every 1.5 s.",
+  "signature": "uQ0OremgwCDFYavdMZtWKb+ofhRE5hvU73Lic9eEtgO8fTQHL7+lM/BwKmtlrKhCLA0/8/tYlTaduEkh3wn+DQ=="
 }
