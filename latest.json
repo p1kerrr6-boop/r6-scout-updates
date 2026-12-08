@@ -1,8 +1,8 @@
 {
-  "version": "0.4.3",
+  "version": "0.4.4",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.3.zip",
-  "sha256": "40a6a71985819854b57682a09d9984a75ccf14dc42f582ae77180e69da03a4b9",
-  "notes": "VOD Reader: operators from the top-bar icons either side of the timer (enemy operators go into the sheet; a '?' stays blank; checked icon by icon on a full VOD with none wrong). Our players' operator columns stay blank until the tile-to-player link is proven. Operator bans are read from the ban reveal screens (every wave) and written to the log for checking.",
-  "signature": "QwYi+fTERMEVQlBlPzg52JP+bfQUkRLoVu35nVnrJ/Y6uvwmuzLHmJ/Jk54IlW0izcjYmRFopx8yarayq9q4DQ=="
+  "zip": "r6-scout-update-0.4.4.zip",
+  "sha256": "bda701783674935951138076d958e47fd84ab51fbbac74b7e4136fe4510c0daf",
+  "notes": "VOD Reader: round 12 kept when the video leaves it early (result from the final score when shown, else left blank to fill); top bar scale fitted to the operator icons (fixes blank operators); no operator read from end-of-round flicker; bans go into the sheet (each game's first three rows: M/O/R/T), chat text over a ban reveal ignored, two matching reads needed; spectator WATCHING cards read and logged (our players' operators still blank until checked).",
+  "signature": "FBnekf42guVakS3N/ayWAJwbS1fQmge7rGg6pHYqwDjGkIF7BntmuOSlljNuaZNXQIsW48PBN+j+PhQl/hhnAQ=="
 }
