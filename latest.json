@@ -1,8 +1,8 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.1.zip",
-  "sha256": "3590b8ef3a2da94dd423d330214f0bf85c96e99e78244b66c458883f3628dfe1",
-  "notes": "VOD Reader: the attack bombsite is read from the BOMBS FOUND popup (the site's two rooms), and the defence bombsite from the lineup screen's OBJECTIVE LOCATION bar. Rounds where the bombs were never found keep the cell blank with a note.",
-  "signature": "GfSvzVY13O7xMIIrmjkhFYNWm/lCwqcpgnNkkAiuz9BMH10/X8lnRPt6WmO+tFiP3qpEyhfQPvHCxzg+5MKoBw=="
+  "zip": "r6-scout-update-0.4.2.zip",
+  "sha256": "95bced4e9abd2b4b60ddaf13f7369971a17be24fa4ffa7973e182e9ae9ef94ea",
+  "notes": "VOD Reader: bombsite fixes (attack sites only from the BOMBS FOUND popup, read on its clearest frame; defence sites looked up with each game's own map); the top bar is read at the stream's own scale when the HUD is drawn smaller (death marks and slots line up). Operator cells are left blank until operator reading is proven.",
+  "signature": "lUf4zlCm4ff5q5HFBn5fd/PmU6j7XDd3YjjdzJoHyEWPQDIxKDMBJjkk+HdWviACHmDuo6kbBtVEU88OcemzDQ=="
 }
