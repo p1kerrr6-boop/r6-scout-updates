@@ -1,8 +1,8 @@
 {
-  "version": "0.4.22",
+  "version": "0.4.23",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.22.zip",
-  "sha256": "5eb84893283ea06071b03e7d927f1a8b928d0fb7ba3fbd978d185aa69827d20f",
-  "notes": "VOD Reader: 'Sign in to YouTube' now opens a normal Microsoft Edge window (separate profile just for this app) that Google accepts. Sign in to YouTube there, then close that window or press 'I've signed in': the app saves the sign-in and links download with it. Your own browser stays open.",
-  "signature": "Hf2zKOzUmvowSFONGFUoqbtCHDSVS1zQMBH/IGVw1sRPmJ5Q7y/zhcXOJKW/6zDeSmOFD6C+xt7XlSJymVgbCw=="
+  "zip": "r6-scout-update-0.4.23.zip",
+  "sha256": "616576d3d7f6ee75dc2e5bce90a541d9877092db4f6e4917e1532e9c865c5947",
+  "notes": "VOD Reader: fixes 'Requested format is not available' on YouTube links. YouTube now locks videos behind a small JavaScript puzzle; the reader sets up Deno (free, checksum-checked, about 45 MB, once) to solve it, updates its downloader and retries by itself.",
+  "signature": "1Z3dYrVRJtnKX8h+NT/U18QMaGckYX0zhCsOnZKa/WTVMrk8TdjDDxq9+gtam704ahgPC6XZWEjUWefVoXWcAw=="
 }
