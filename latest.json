@@ -1,8 +1,8 @@
 {
-  "version": "0.4.16",
+  "version": "0.4.17",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.16.zip",
-  "sha256": "3c1345018f99e912fa5d15b983ef03e7877f5abb0f9ce0d6157896d00d00a3b1",
-  "notes": "Match prep: Pre-match is now Match prep. The Written Deck is its Our plan page, and Export makes one .pptx with the report, your + Deck points, our plan and the blueprint deck (tick what goes in). Heatmap: players walking outside at basement height are drawn on the ground floor, not under the building; replays of a season the track reader does not know yet get positions from the replay reader.",
-  "signature": "x0u4I/7P7zQWo/EwkbRA06/KskZDq3KFysVZpB+wUQjLnAJZ83Vyv6rASqSq/EBtptR5fTcq+O5R+I+jkjDPCQ=="
+  "zip": "r6-scout-update-0.4.17.zip",
+  "sha256": "f8a4eb2f1e288233b780aede3f7912152639c458f5fc7774da898db4bc29b4b2",
+  "notes": "Scouting has Game and Season filters (Ranked, Pro, Scrim, likely Unranked, likely Deathmatch) and names gadget kills. Player Positions has a time window (prep, around 2:00, or your own round-clock times). Round Viewer shows plants with a marker where the defuser went down, plus downs and revives. Playlists can be shared as a code and link to the VOD at the right second. Phones get a read-only meeting page (address/meeting.html). The blueprint deck makes the ban slides even without utility data, and Ban Impact counts bans the same way as the deck. Team Data shows its loading progress, and the VOD Reader reads several links in a row.",
+  "signature": "bJ9mOwHaxnT3M57is9O41IMOCwkE8+SIZGHeq+3yIhXyjTU9zwtSDnTVkfi4z0MdNkRT+moNXy1AYig32VSFBQ=="
 }
