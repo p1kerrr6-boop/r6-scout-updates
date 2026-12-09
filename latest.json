@@ -1,8 +1,8 @@
 {
-  "version": "0.4.8",
+  "version": "0.4.9",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.8.zip",
-  "sha256": "e2410e1f82bf6b3fb78e272d7e133d273923da57629699f4fc54d0401a928829",
-  "notes": "Copy PNG keeps the text readable: dark copies the section as you see it, light turns it into dark text on white for light slide templates. Team Data: 30 days / 3 months / 6 months / All time buttons next to every date range (the choice carries over between Team Data screens), and the automatic events link now sits beside the Event button so filter rows stay lined up. Ban Impact has the same period buttons.",
-  "signature": "2l4xLRop3ShGbfvmMcwFVwJMTNzYXKH1EfM4ATHArGfyNXIiRIb3hRJ1iiWym1Pc4/pBcwWLk/SBtjkGBqcFCA=="
+  "zip": "r6-scout-update-0.4.9.zip",
+  "sha256": "39aa452bf29a6e8bb38e60005be6e184446fadebf06b49bf3c032ea366a8dd89",
+  "notes": "Team Data's screens are now listed under Team Data in the app sidebar (its own sidebar and the Feedback / Terms / Privacy links are gone). Dashboard shows series, Bo3 / Bo1 / Bo5, maps, rounds, overtime and last 5 series; recent games follow the chosen period. Map Data, Side Balance and Op Ban Leaders use the newest pro events. Fixes: Event picker stays on one line, veto map pool colours, unreadable heatmap switch, Compare legend, Map Data grid fits the window, 'snake' shown as Solid Snake, saved Liquipedia pages used when Liquipedia is unreachable, and pages missing on Liquipedia no longer keep the event list partial.",
+  "signature": "OLhNKUD9igXq2SdgmsBbnvaNMm9c2Zr05nKXr+rBI1qSNR7q1CXWmKpZrZAcBu6ZeZ48qhvP4Z29IQK+PRomBw=="
 }
