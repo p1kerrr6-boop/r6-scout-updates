@@ -1,8 +1,8 @@
 {
-  "version": "0.4.20",
+  "version": "0.4.21",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.20.zip",
-  "sha256": "377982bd07ee8746190078871111cd4c1d8cbba052706efbd6d497a02231f2a9",
-  "notes": "VOD Reader: new 'Sign in to YouTube' button. When YouTube asks the reader to prove it is not a bot, sign in once in a small window inside the app and read the link again: your own browser (Opera GX, Chrome...) can stay open. Sign out any time. Also: Opera GX's sign-in is now recognised.",
-  "signature": "04UN/sCcpcpVsFaCdVSpvVx3KJzdVNmoH63AnsGJEuSynvBj+yTBgtsRwRZgF/jB6CUUdkikkwkXfwdrl9SMDw=="
+  "zip": "r6-scout-update-0.4.21.zip",
+  "sha256": "a439d97d2f5e7ea434db39b6fbb9b0640ef705d4663971d10712716d81bd72f8",
+  "notes": "VOD Reader: 'Sign in to YouTube' now opens Microsoft Edge in a separate profile just for this app (Google would not allow sign-in inside the app's own window). Sign in to YouTube there once: Edge closes by itself and links download with that sign-in. Your own browser (Opera GX, Edge...) stays open and untouched. Backup: 'Use a cookies file…'.",
+  "signature": "j6/q9UGWh47qtNUhqHF/yltXTT6FvHhzWQPTwv7HeCDp/Z9viZLbxGnojkP1kZsB5EoQh70rmF0QeaH/xe/KCQ=="
 }
