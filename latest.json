@@ -1,8 +1,8 @@
 {
-  "version": "0.4.15",
+  "version": "0.4.16",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.15.zip",
-  "sha256": "c0ddeaa3814f501cc5cecaae81a9857426319c81ec080c739d9bd785ab50eb15",
-  "notes": "VOD Reader reads player names much better: every capture of a name in the kill feed is lined up and averaged into one sharp picture before it is read, and a 1 is told apart from l by its flag (PrincessP1ker, no longer PrincessFlker or PrincessPlker; kayuu no longer keyuu). A clear read now replaces an older misspelling the app had remembered; names you fixed with Fix names still always win.",
-  "signature": "cKsQPOyxBIKbNPa5TkNkvX5EmSuMds6dyXsv3RoniYkEoTN9FC2BedMy7kWkvoXY1jkSzRB8bftDEKA4xn9ODw=="
+  "zip": "r6-scout-update-0.4.16.zip",
+  "sha256": "3c1345018f99e912fa5d15b983ef03e7877f5abb0f9ce0d6157896d00d00a3b1",
+  "notes": "Match prep: Pre-match is now Match prep. The Written Deck is its Our plan page, and Export makes one .pptx with the report, your + Deck points, our plan and the blueprint deck (tick what goes in). Heatmap: players walking outside at basement height are drawn on the ground floor, not under the building; replays of a season the track reader does not know yet get positions from the replay reader.",
+  "signature": "x0u4I/7P7zQWo/EwkbRA06/KskZDq3KFysVZpB+wUQjLnAJZ83Vyv6rASqSq/EBtptR5fTcq+O5R+I+jkjDPCQ=="
 }
