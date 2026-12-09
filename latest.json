@@ -1,8 +1,8 @@
 {
-  "version": "0.4.18",
+  "version": "0.4.19",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.18.zip",
-  "sha256": "7e5f65cf9289665173f31bbc054f860d396630b6dc9fef69fc35a76b74bd1e60",
-  "notes": "Team Data restyle: wins are green and losses orange on every screen, like the rest of the app, the ban heat grid uses the app's red scale, and all screen titles match. While Team Data loads, its tab shows a small 'updating' tag. The Game filter names the new Ranked (solo/duo) queue. In Player Positions, hover Standing, Walking or Running to see what each covers.",
-  "signature": "K+kPQ6HCbSXrGuYXNCzy77L735bEiae0N7R4Tu/PhqDtIRNmfzXM9N+mMw3Dnb+Ms0FKlH2TtUkHA71bk8QPCg=="
+  "zip": "r6-scout-update-0.4.19.zip",
+  "sha256": "9ad7bf63de0ec4bf8090f52b110cf0f2e4fec138cb6ded72809e9479f583b2dd",
+  "notes": "VOD Reader: new 'Send to my Google Sheet' tick box. Untick it to read a VOD only to look at it (another team, a random game): the read is saved on your PC but nothing goes into your sheet. The app remembers your choice, and a 'Send to sheet' button puts a read in later if you change your mind.",
+  "signature": "F8bLihmJ9URWwGTv27S+idDYbFIcKA5sFelvWgCBxouBU0MIZ2DPYnXd+JPa8GtcUT500kEn4mRKK0KR6AI2Cg=="
 }
