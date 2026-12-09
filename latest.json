@@ -1,8 +1,8 @@
 {
-  "version": "0.4.17",
+  "version": "0.4.18",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.17.zip",
-  "sha256": "f8a4eb2f1e288233b780aede3f7912152639c458f5fc7774da898db4bc29b4b2",
-  "notes": "Scouting has Game and Season filters (Ranked, Pro, Scrim, likely Unranked, likely Deathmatch) and names gadget kills. Player Positions has a time window (prep, around 2:00, or your own round-clock times). Round Viewer shows plants with a marker where the defuser went down, plus downs and revives. Playlists can be shared as a code and link to the VOD at the right second. Phones get a read-only meeting page (address/meeting.html). The blueprint deck makes the ban slides even without utility data, and Ban Impact counts bans the same way as the deck. Team Data shows its loading progress, and the VOD Reader reads several links in a row.",
-  "signature": "bJ9mOwHaxnT3M57is9O41IMOCwkE8+SIZGHeq+3yIhXyjTU9zwtSDnTVkfi4z0MdNkRT+moNXy1AYig32VSFBQ=="
+  "zip": "r6-scout-update-0.4.18.zip",
+  "sha256": "7e5f65cf9289665173f31bbc054f860d396630b6dc9fef69fc35a76b74bd1e60",
+  "notes": "Team Data restyle: wins are green and losses orange on every screen, like the rest of the app, the ban heat grid uses the app's red scale, and all screen titles match. While Team Data loads, its tab shows a small 'updating' tag. The Game filter names the new Ranked (solo/duo) queue. In Player Positions, hover Standing, Walking or Running to see what each covers.",
+  "signature": "K+kPQ6HCbSXrGuYXNCzy77L735bEiae0N7R4Tu/PhqDtIRNmfzXM9N+mMw3Dnb+Ms0FKlH2TtUkHA71bk8QPCg=="
 }
