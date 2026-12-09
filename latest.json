@@ -1,8 +1,8 @@
 {
-  "version": "0.4.11",
+  "version": "0.4.12",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.11.zip",
-  "sha256": "93d54689e61829dd1bf490e94724e1dcbc1d33fa0962a94073223015dacbda61",
-  "notes": "Replay import reads more from each .rec: downs, revives, exact kill times, plants, bans, utility, cameras and drones (with recexport, read only, offline). Scouting gets trade-rate, plant and down sentences and a From the replays card; every number can go to the prep deck. Older seasons give kills, downs and phases only.",
-  "signature": "yLiFQKEQnoC+EIodGlleQW7dUxtabz4aL6PH3PQk1BrMHeAwUfTmkPJUx4PpBoNwFlvB4fFx7WGFTYhYCRVCBw=="
+  "zip": "r6-scout-update-0.4.12.zip",
+  "sha256": "95608d39f25d3bbbbafc604b9079bc9f50a42f4613babd567b788d84d187d064",
+  "notes": "Player Positions has a Heatmap: time spent, setup / first 10 s, deaths, kills and plants per floor; pick one, some or all players, each in their own colour with operator icons. The prep deck (.pptx) keeps its layout and adds a Position heat map slide per map and side, plant time on the attack one, and operator bans from the replays when none were typed.",
+  "signature": "L/r5R5kEAzrV0kLjD0WcQfInhNFiCC368QFUl9BDZEsJ5ro6Gylb0CA4GlKntMlaY+nbYZ2tCywzlINmYH2SDQ=="
 }
