@@ -1,8 +1,8 @@
 {
-  "version": "0.4.12",
+  "version": "0.4.13",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.12.zip",
-  "sha256": "95608d39f25d3bbbbafc604b9079bc9f50a42f4613babd567b788d84d187d064",
-  "notes": "Player Positions has a Heatmap: time spent, setup / first 10 s, deaths, kills and plants per floor; pick one, some or all players, each in their own colour with operator icons. The prep deck (.pptx) keeps its layout and adds a Position heat map slide per map and side, plant time on the attack one, and operator bans from the replays when none were typed.",
-  "signature": "L/r5R5kEAzrV0kLjD0WcQfInhNFiCC368QFUl9BDZEsJ5ro6Gylb0CA4GlKntMlaY+nbYZ2tCywzlINmYH2SDQ=="
+  "zip": "r6-scout-update-0.4.13.zip",
+  "sha256": "362b80121e8b18c57fd7beaecbf26498f94c0652a4916f80ad635672f79e96ee",
+  "notes": "Operator bans: every ban of a game read from the replays (6 per team), checked 12 of 12 against Liquipedia; order of the 1st and 2nd ban from Liquipedia. The prep deck gets a Ban plan per map, Ban rate and Their bans vs bans against them, and a Bans per game table. VOD Reader shows lost rounds in red.",
+  "signature": "LKwQk31FKbCBnN0qwPh+R207PDDYFRw33qGH0fkKf7co9MnGEqky2SKE40YxZ8L9DygQgyyZnSthGs8lbVRnBg=="
 }
