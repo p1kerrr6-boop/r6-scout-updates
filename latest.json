@@ -1,8 +1,8 @@
 {
-  "version": "0.4.21",
+  "version": "0.4.22",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.21.zip",
-  "sha256": "a439d97d2f5e7ea434db39b6fbb9b0640ef705d4663971d10712716d81bd72f8",
-  "notes": "VOD Reader: 'Sign in to YouTube' now opens Microsoft Edge in a separate profile just for this app (Google would not allow sign-in inside the app's own window). Sign in to YouTube there once: Edge closes by itself and links download with that sign-in. Your own browser (Opera GX, Edge...) stays open and untouched. Backup: 'Use a cookies file…'.",
-  "signature": "j6/q9UGWh47qtNUhqHF/yltXTT6FvHhzWQPTwv7HeCDp/Z9viZLbxGnojkP1kZsB5EoQh70rmF0QeaH/xe/KCQ=="
+  "zip": "r6-scout-update-0.4.22.zip",
+  "sha256": "5eb84893283ea06071b03e7d927f1a8b928d0fb7ba3fbd978d185aa69827d20f",
+  "notes": "VOD Reader: 'Sign in to YouTube' now opens a normal Microsoft Edge window (separate profile just for this app) that Google accepts. Sign in to YouTube there, then close that window or press 'I've signed in': the app saves the sign-in and links download with it. Your own browser stays open.",
+  "signature": "Hf2zKOzUmvowSFONGFUoqbtCHDSVS1zQMBH/IGVw1sRPmJ5Q7y/zhcXOJKW/6zDeSmOFD6C+xt7XlSJymVgbCw=="
 }
