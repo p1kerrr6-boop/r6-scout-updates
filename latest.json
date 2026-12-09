@@ -1,8 +1,8 @@
 {
-  "version": "0.4.5",
+  "version": "0.4.6",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.5.zip",
-  "sha256": "9a822742bcb13d8b1efa69ca8c9269377cccdf5bad64de607fd5e9847585a7e9",
-  "notes": "VOD Reader: kill feed read in a wider box lined up on the rows' right end (long names no longer cut, killer no longer read as the gun, headshot mark handled); our players' operators go into the sheet from the spectator WATCHING cards (plus the one left over when four are known); cards read every 1.5 s.",
-  "signature": "uQ0OremgwCDFYavdMZtWKb+ofhRE5hvU73Lic9eEtgO8fTQHL7+lM/BwKmtlrKhCLA0/8/tYlTaduEkh3wn+DQ=="
+  "zip": "r6-scout-update-0.4.6.zip",
+  "sha256": "780a5a7acf2626927323598c3165a620d159ab636bf499875d32782297f61fcf",
+  "notes": "New Strike look: dark theme, R6 red, sections in a left sidebar (Team Data shown dark too). Team Data: events now follow the current season (Stage 2, Majors) newest first, Liquipedia is asked at its allowed pace with a pause after a rate limit, and fetched pages are kept between starts; team drop-downs list pro teams first, then SAL, NAL, EML. VOD Reader: player names read three ways and remembered between reads (fixes Keyuu / missing PrincessPlker), reads-log.txt records every read saved or deleted. Tab bar no longer grows on Team Data; the PC stays awake during a read.",
+  "signature": "eSBLg7qwGJpwfN7bSmbqvh99/3x/HGt/rGFUlNhgvhZritwiwsHSLUa1i4MrfBXRCBlIRJT8rJ+0hg0NhTzaBg=="
 }
