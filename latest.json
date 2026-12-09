@@ -1,8 +1,8 @@
 {
-  "version": "0.4.7",
+  "version": "0.4.8",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.7.zip",
-  "sha256": "f6e705e8d3af8d02433ee35ca06f8a1be853db2cef93d798c980f13280b91004",
-  "notes": "Scouting report: key takeaways, weak points and rounds by score for the chosen team, with a 30 days / 3 months / 6 months / all time filter. New Ban Impact tab: a team's map win rate with each operator open vs banned against them, their own bans and suggested bans. VOD reads: pick a player to see their numbers, opening duel tiles, line-ups and pace. Pre-match has a Prep deck page that collects every point added with + Deck. Team Data now uses the same dark colours, red accent and sidebar style as the rest of the app.",
-  "signature": "+NuBiq7uvOGRXtgPUgs22LVLsPDr4dr55bzvZxKei7tRR3LhSgL8BVjd7w5nqqLDmPvenYdaQ088k4sQVu4/AQ=="
+  "zip": "r6-scout-update-0.4.8.zip",
+  "sha256": "e2410e1f82bf6b3fb78e272d7e133d273923da57629699f4fc54d0401a928829",
+  "notes": "Copy PNG keeps the text readable: dark copies the section as you see it, light turns it into dark text on white for light slide templates. Team Data: 30 days / 3 months / 6 months / All time buttons next to every date range (the choice carries over between Team Data screens), and the automatic events link now sits beside the Event button so filter rows stay lined up. Ban Impact has the same period buttons.",
+  "signature": "2l4xLRop3ShGbfvmMcwFVwJMTNzYXKH1EfM4ATHArGfyNXIiRIb3hRJ1iiWym1Pc4/pBcwWLk/SBtjkGBqcFCA=="
 }
