@@ -1,8 +1,8 @@
 {
-  "version": "0.4.9",
+  "version": "0.4.10",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.9.zip",
-  "sha256": "39aa452bf29a6e8bb38e60005be6e184446fadebf06b49bf3c032ea366a8dd89",
-  "notes": "Team Data's screens are now listed under Team Data in the app sidebar (its own sidebar and the Feedback / Terms / Privacy links are gone). Dashboard shows series, Bo3 / Bo1 / Bo5, maps, rounds, overtime and last 5 series; recent games follow the chosen period. Map Data, Side Balance and Op Ban Leaders use the newest pro events. Fixes: Event picker stays on one line, veto map pool colours, unreadable heatmap switch, Compare legend, Map Data grid fits the window, 'snake' shown as Solid Snake, saved Liquipedia pages used when Liquipedia is unreachable, and pages missing on Liquipedia no longer keep the event list partial.",
-  "signature": "OLhNKUD9igXq2SdgmsBbnvaNMm9c2Zr05nKXr+rBI1qSNR7q1CXWmKpZrZAcBu6ZeZ48qhvP4Z29IQK+PRomBw=="
+  "zip": "r6-scout-update-0.4.10.zip",
+  "sha256": "0757959cad03b8443bcc61b3d4c65151802237fc885acba69875d625d99cda4f",
+  "notes": "Team Data now covers every Liquipedia event down to D-tier, plus qualifiers and weekly/monthly cups (first load takes 15-25 min in the background). Events like 'Season 2' are no longer labelled APAC Asia; small events get the right region from their country.",
+  "signature": "Uv0/ihPox/VxliMx+QjyX/OND8VSMe/ZSwYTxjXecBHZqxQuKSGjtPznwQmyxI3JlFPBhFNJVh+gjnjZNYJEDQ=="
 }
