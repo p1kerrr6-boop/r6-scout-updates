@@ -1,8 +1,8 @@
 {
-  "version": "0.4.14",
+  "version": "0.4.15",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.14.zip",
-  "sha256": "6ca3259c8aec3bc2edd58f1853c45cac3179a7f63a8ecd8c5cf8f1b521ad6af6",
-  "notes": "VOD Reader: new Fix names button next to the player chips: correct a misread name once and it is used for this read and every read after. Names are only remembered when clearly read, so one misread (like Keyuu for Kayuu) can no longer take over or merge two players. Prep deck: two replay games on the same map against the same team on the same day are no longer counted as one in the ban slides.",
-  "signature": "SQt5xkkUn6m24Yb3KLAoKzBdF9+fHsJmfqWZPrDLK8WlFQYA97mGqNDoT1SRGYZcWH7JVs0Heb7SbT9ugIgJBw=="
+  "zip": "r6-scout-update-0.4.15.zip",
+  "sha256": "c0ddeaa3814f501cc5cecaae81a9857426319c81ec080c739d9bd785ab50eb15",
+  "notes": "VOD Reader reads player names much better: every capture of a name in the kill feed is lined up and averaged into one sharp picture before it is read, and a 1 is told apart from l by its flag (PrincessP1ker, no longer PrincessFlker or PrincessPlker; kayuu no longer keyuu). A clear read now replaces an older misspelling the app had remembered; names you fixed with Fix names still always win.",
+  "signature": "cKsQPOyxBIKbNPa5TkNkvX5EmSuMds6dyXsv3RoniYkEoTN9FC2BedMy7kWkvoXY1jkSzRB8bftDEKA4xn9ODw=="
 }
