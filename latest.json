@@ -1,8 +1,8 @@
 {
-  "version": "0.4.19",
+  "version": "0.4.20",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.19.zip",
-  "sha256": "9ad7bf63de0ec4bf8090f52b110cf0f2e4fec138cb6ded72809e9479f583b2dd",
-  "notes": "VOD Reader: new 'Send to my Google Sheet' tick box. Untick it to read a VOD only to look at it (another team, a random game): the read is saved on your PC but nothing goes into your sheet. The app remembers your choice, and a 'Send to sheet' button puts a read in later if you change your mind.",
-  "signature": "F8bLihmJ9URWwGTv27S+idDYbFIcKA5sFelvWgCBxouBU0MIZ2DPYnXd+JPa8GtcUT500kEn4mRKK0KR6AI2Cg=="
+  "zip": "r6-scout-update-0.4.20.zip",
+  "sha256": "377982bd07ee8746190078871111cd4c1d8cbba052706efbd6d497a02231f2a9",
+  "notes": "VOD Reader: new 'Sign in to YouTube' button. When YouTube asks the reader to prove it is not a bot, sign in once in a small window inside the app and read the link again: your own browser (Opera GX, Chrome...) can stay open. Sign out any time. Also: Opera GX's sign-in is now recognised.",
+  "signature": "04UN/sCcpcpVsFaCdVSpvVx3KJzdVNmoH63AnsGJEuSynvBj+yTBgtsRwRZgF/jB6CUUdkikkwkXfwdrl9SMDw=="
 }
