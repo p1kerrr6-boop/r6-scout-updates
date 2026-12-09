@@ -1,8 +1,8 @@
 {
-  "version": "0.4.10",
+  "version": "0.4.11",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.10.zip",
-  "sha256": "0757959cad03b8443bcc61b3d4c65151802237fc885acba69875d625d99cda4f",
-  "notes": "Team Data now covers every Liquipedia event down to D-tier, plus qualifiers and weekly/monthly cups (first load takes 15-25 min in the background). Events like 'Season 2' are no longer labelled APAC Asia; small events get the right region from their country.",
-  "signature": "Uv0/ihPox/VxliMx+QjyX/OND8VSMe/ZSwYTxjXecBHZqxQuKSGjtPznwQmyxI3JlFPBhFNJVh+gjnjZNYJEDQ=="
+  "zip": "r6-scout-update-0.4.11.zip",
+  "sha256": "93d54689e61829dd1bf490e94724e1dcbc1d33fa0962a94073223015dacbda61",
+  "notes": "Replay import reads more from each .rec: downs, revives, exact kill times, plants, bans, utility, cameras and drones (with recexport, read only, offline). Scouting gets trade-rate, plant and down sentences and a From the replays card; every number can go to the prep deck. Older seasons give kills, downs and phases only.",
+  "signature": "yLiFQKEQnoC+EIodGlleQW7dUxtabz4aL6PH3PQk1BrMHeAwUfTmkPJUx4PpBoNwFlvB4fFx7WGFTYhYCRVCBw=="
 }
