@@ -1,8 +1,8 @@
 {
-  "version": "0.4.42",
+  "version": "0.4.43",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.42.zip",
-  "sha256": "82c66fd709e4773ec4e13c76b02683111c36949eca7e54a34514d8b4570ca65d",
-  "notes": "Pro VOD reads: a VOD from a file or Twitch is matched to its Liquipedia match by the two teams and the day, then checked like a YouTube one; every player's kills and deaths are checked against the official stats (in the read log); rounds missing from the official replay are marked VOD only. Every results table in the VOD Reader sorts by any column. Liquipedia check: fewer false differences (pages it could not read, names spelt another way). Team Data shows a team's proper name over a lower-case spelling.",
-  "signature": "LTR97yD/PIe5kBIGq5PuB27ryH0n5K4nfmkytw/OkwTS7IRZe5e+eaBIKoqVnAPxCnjWxjxtcGOEEJs3WDyoDQ=="
+  "zip": "r6-scout-update-0.4.43.zip",
+  "sha256": "e438171756c54ad3e2b9422ccdf454478321b124d64502b7e27d59276194abe4",
+  "notes": "Google Sheet: each game's operator bans now go down the first three rows of the ban boxes (attack and defence, ours and theirs), as the sheet is laid out; before, the 2nd and 3rd bans landed in hidden merged cells. Overtime bans follow the sides (rounds 13, 15… use the second half's bans, 14, 16… the first half's), as the official replays show. 5-player POV: a death now needs two screens to agree within 3 seconds, which removes a false early death.",
+  "signature": "QhJCMGa1Fje+DEhGc/8gKwFUzVszYScviNxnGPpC6peUuR9j949qiKiY9d6CcDaDJ84ueyVEqxZnndtj5ChYBA=="
 }
