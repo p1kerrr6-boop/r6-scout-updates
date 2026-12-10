@@ -1,8 +1,8 @@
 {
-  "version": "0.4.33",
+  "version": "0.4.34",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.33.zip",
-  "sha256": "8a1829c25e5c54694ab889f3e79099b7a852c88a29a17fc6015791c1cc930d1e",
-  "notes": "5-player POV reads: operator links are checked harder - only our side's operators, and on defence only one of the five cards on the lineup screen; anything unsure is left blank instead of guessed.",
-  "signature": "2YebCVY+2TfST6rjbTDxS1Bh9JQrrNYVojRBv64rpOvMxXcusYz4okxA0jw94BSYA5I8sDg1Eb2qCyw6GvACAQ=="
+  "zip": "r6-scout-update-0.4.34.zip",
+  "sha256": "e339f9b66782b5cca6793cf21c80a1070ad7d780c366beffef2fe1f62d253151",
+  "notes": "5-player POV reads: each player's own top-bar icon is compared across rounds - it fills in operators the lineup screen missed and catches operator swaps in the prep phase.",
+  "signature": "YiGG56E2Xo+lGJoBbRZP4S+o9iaZTHoY4fz/AvX7odR7/1zZC3KOQ/qH5ld31BRUQg//L69RGszB+lRlXMXzAQ=="
 }
