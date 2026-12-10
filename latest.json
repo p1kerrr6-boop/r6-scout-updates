@@ -1,8 +1,8 @@
 {
-  "version": "0.4.31",
+  "version": "0.4.32",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.31.zip",
-  "sha256": "fc13484a80b78bd44e7d7875e6eda8f6a3108bfd4e1922bfa8bf9ae9be802229",
-  "notes": "Pro broadcast reads: bombsites, every player's operator, kills and plants now come from the official match replay, and bans from the official R6 Esports record; bans are grouped by side correctly; the rounds table can be sorted by any column.",
-  "signature": "dyTXe1NZlA7QrSxRJo1dnjv4gsBc+D1C81vO1xpHlc3QLjmh4DDjHXl/KrKdbvbOQaOn5VOQkH3ndHlGCt3PCg=="
+  "zip": "r6-scout-update-0.4.32.zip",
+  "sha256": "d7c3ba240dabcb7efade9dd13947d2d7ecf58721aa0caa92fea04d1a448aaa34",
+  "notes": "5-player POV reads: who played which operator, read from the lineup screen before each round (and the operators tab when someone picks or swaps late).",
+  "signature": "wnjQ5qTVcUFpGiXxIGgPq6mLfUC0jyCQU3ULyRz/pliTRp5ytWObYl1AKwn1fh7+5U3Z7ieSmKJUZpFcnmdRAg=="
 }
