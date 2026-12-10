@@ -1,8 +1,8 @@
 {
-  "version": "0.4.43",
+  "version": "0.4.44",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.43.zip",
-  "sha256": "e438171756c54ad3e2b9422ccdf454478321b124d64502b7e27d59276194abe4",
-  "notes": "Google Sheet: each game's operator bans now go down the first three rows of the ban boxes (attack and defence, ours and theirs), as the sheet is laid out; before, the 2nd and 3rd bans landed in hidden merged cells. Overtime bans follow the sides (rounds 13, 15… use the second half's bans, 14, 16… the first half's), as the official replays show. 5-player POV: a death now needs two screens to agree within 3 seconds, which removes a false early death.",
-  "signature": "QhJCMGa1Fje+DEhGc/8gKwFUzVszYScviNxnGPpC6peUuR9j949qiKiY9d6CcDaDJ84ueyVEqxZnndtj5ChYBA=="
+  "zip": "r6-scout-update-0.4.44.zip",
+  "sha256": "e69bd96c4451b0e1329aad8abc32095b62041d9b7fd8a2ef811157a1b085ef61",
+  "notes": "Pro VOD reads: a map that was restarted during the match (its official replay split over several folders with voided rounds) is now matched round by round, so every round gets its bombsite, operators and kills from the official replay.",
+  "signature": "2ghY/atoLBbI64+AaSd2I6uashVHNsdI28EHn9OJq59uqPtL2ZrDrqt1VSmwEOj00LxQRistNRnJUir/bl2aDA=="
 }
