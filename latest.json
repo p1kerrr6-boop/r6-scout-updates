@@ -1,8 +1,8 @@
 {
-  "version": "0.4.34",
+  "version": "0.4.35",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.34.zip",
-  "sha256": "e339f9b66782b5cca6793cf21c80a1070ad7d780c366beffef2fe1f62d253151",
-  "notes": "5-player POV reads: each player's own top-bar icon is compared across rounds - it fills in operators the lineup screen missed and catches operator swaps in the prep phase.",
-  "signature": "YiGG56E2Xo+lGJoBbRZP4S+o9iaZTHoY4fz/AvX7odR7/1zZC3KOQ/qH5ld31BRUQg//L69RGszB+lRlXMXzAQ=="
+  "zip": "r6-scout-update-0.4.35.zip",
+  "sha256": "066d0961cde8513ba6aef2990fec31e655ab54579e77783cae9391191c76ac44",
+  "notes": "5-player POV reads: deaths are put on the right players - each screen's top bar is read in its own order (the order of that player's lineup screen), and false early deaths are gone.",
+  "signature": "I2f+ve5JHFO19Fds8WaVkp2906ztwQTwtV8lt2KX2/qE3DO0sLG3AX2wfpglA0eGA78WUg8ZSE/8b2126JwtCg=="
 }
