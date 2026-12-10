@@ -1,8 +1,8 @@
 {
-  "version": "0.4.26",
+  "version": "0.4.27",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.26.zip",
-  "sha256": "61310df54f91c00fe144c41628c8b4b01f052f2bedaaec99a6aff0f72ae6a102",
-  "notes": "Pro broadcast reader, round two: VODs with several maps are split per map, who won each round now comes from the score on screen (with the round banner and team wipes as backups), operator names use your sheet's spelling, and a rare freeze while reading text is fixed.",
-  "signature": "dW9DhY6i0GvPGJkCzNS2e8+AYpCF41P3/NQZdTwQDqD1QTbSE0EY/W3dF5nBTqmL9HlbeLVlwQ3LF5JxuD3TCg=="
+  "zip": "r6-scout-update-0.4.27.zip",
+  "sha256": "ae34ac2ca84f33019e00153dd77269286cea573d8a944832ec7b29436159acd4",
+  "notes": "Pro broadcast reader: each player's operator is now taken from the action phase, since players can still swap during the prep phase.",
+  "signature": "3hXVLQ+ePyG6UjagxQseXb0g4JxqlHLaR/c6m++kxgL9uYGrFrD2UPXOh2EUrREz47RSM+2RPAQr3CaEk+qEBw=="
 }
