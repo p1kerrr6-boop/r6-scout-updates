@@ -1,8 +1,8 @@
 {
-  "version": "0.4.29",
+  "version": "0.4.30",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.29.zip",
-  "sha256": "6aec99d2a21db5f610484491e849e0afdc96210eddff451ced6d3eb28ba1e9de",
-  "notes": "VOD Reader: charts in every read (rounds won as the VOD went, kills and deaths per player, win rate by side and bombsite), kills shown as killer -> victim lines with the first kill marked, operators / bans / round ends / timing always shown. Pro broadcasts: the bombsite is worked out from where the defenders set up, the operator lists are named after the teams, and rounds are listed in the order they were played.",
-  "signature": "gN5g2Q5iUvbH+DcHoVuNlns/9+f/5/1eeTGbrJsWOFTgYTCxrvJfL2mji7HN0y+WCUfPXeBEhBRPA8GgH/d8CQ=="
+  "zip": "r6-scout-update-0.4.30.zip",
+  "sha256": "e9ceaaa15cad6fb9d495e6118243d32bc1b91005532fe458fed048d6663ec3f2",
+  "notes": "Pro broadcast reads: a map is no longer split in two by the half-time replay, and every round is checked against Liquipedia and the official R6 Esports record (results, sides, missing rounds, player names, match date).",
+  "signature": "oOiNty6AOLme1sOaoy6xa7TjEIAPCIK+bgN18/mu+MREwD/Tt7ps/oxPkUNfpD6LTnoyqUdL9wfbmVZk0q45Dw=="
 }
