@@ -1,8 +1,8 @@
 {
-  "version": "0.4.41",
+  "version": "0.4.42",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.41.zip",
-  "sha256": "bcc9f2c455a0b6633e9dc0c8a58cbe5d05a58c70e05d403f58864665027c42d9",
-  "notes": "New page: Round search (Review). Find rounds across all your replays by team, opponent, map, site, side, result, opening kill, operator, player, clutch, how the round ended and date; open one, watch them all back to back, or pick two to compare. Round Viewer: Compare puts two rounds side by side on one clock (lined up on the start, the opening kill or the plant); a playlist can be presented as a session (every note in order, each round at its moment, the note on screen; PageDown for the next); map styles Light, Dark and Blueprint; new layers: territory (which side holds which part of the floor), heading (where each player was moving), grenades thrown, cameras; Follow player zooms in and keeps them in view; 3D view with every floor stacked (drag to turn, scroll to zoom); Drones & cams shows each attacker's drone time and which cameras each defender watched. Team Data: typing an old team name finds the team under its new name.",
-  "signature": "V1R75Zxvwo0nyycPWn5kxRra0Okxd6NQlYsDZcOySteEQQe6imNvvdC5dxxVgHYe2IT/CMhqUNNgmO7NWNPsCw=="
+  "zip": "r6-scout-update-0.4.42.zip",
+  "sha256": "82c66fd709e4773ec4e13c76b02683111c36949eca7e54a34514d8b4570ca65d",
+  "notes": "Pro VOD reads: a VOD from a file or Twitch is matched to its Liquipedia match by the two teams and the day, then checked like a YouTube one; every player's kills and deaths are checked against the official stats (in the read log); rounds missing from the official replay are marked VOD only. Every results table in the VOD Reader sorts by any column. Liquipedia check: fewer false differences (pages it could not read, names spelt another way). Team Data shows a team's proper name over a lower-case spelling.",
+  "signature": "LTR97yD/PIe5kBIGq5PuB27ryH0n5K4nfmkytw/OkwTS7IRZe5e+eaBIKoqVnAPxCnjWxjxtcGOEEJs3WDyoDQ=="
 }
