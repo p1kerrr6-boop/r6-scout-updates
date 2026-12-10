@@ -1,8 +1,8 @@
 {
-  "version": "0.4.25",
+  "version": "0.4.26",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.25.zip",
-  "sha256": "ea4c0c48f754f112d9ae95bac17f7a5a7646ebacb05eb11454f5fb3fed073d21",
-  "notes": "VOD Reader: new pro broadcast reader. Pro match VODs (the BLAST broadcast with the ten player cards) are now recognised and read their own way: round numbers, which team attacks, who won each round, every kill from the kill feed, both teams' operators and the bans. Reading only part of a link is now as fast as a normal download (the whole VOD comes down quickly, then that part is cut out), with a proper progress bar.",
-  "signature": "5YAZCqjdsCI6qVuDrv1UgGspHjI9jPR5hT9DPVgc0vPg6x7IN4y04jq4+nFo2eyEakf/ujwZCP9iDTis1zfeAQ=="
+  "zip": "r6-scout-update-0.4.26.zip",
+  "sha256": "61310df54f91c00fe144c41628c8b4b01f052f2bedaaec99a6aff0f72ae6a102",
+  "notes": "Pro broadcast reader, round two: VODs with several maps are split per map, who won each round now comes from the score on screen (with the round banner and team wipes as backups), operator names use your sheet's spelling, and a rare freeze while reading text is fixed.",
+  "signature": "dW9DhY6i0GvPGJkCzNS2e8+AYpCF41P3/NQZdTwQDqD1QTbSE0EY/W3dF5nBTqmL9HlbeLVlwQ3LF5JxuD3TCg=="
 }
