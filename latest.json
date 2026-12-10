@@ -1,8 +1,8 @@
 {
-  "version": "0.4.30",
+  "version": "0.4.31",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.30.zip",
-  "sha256": "e9ceaaa15cad6fb9d495e6118243d32bc1b91005532fe458fed048d6663ec3f2",
-  "notes": "Pro broadcast reads: a map is no longer split in two by the half-time replay, and every round is checked against Liquipedia and the official R6 Esports record (results, sides, missing rounds, player names, match date).",
-  "signature": "oOiNty6AOLme1sOaoy6xa7TjEIAPCIK+bgN18/mu+MREwD/Tt7ps/oxPkUNfpD6LTnoyqUdL9wfbmVZk0q45Dw=="
+  "zip": "r6-scout-update-0.4.31.zip",
+  "sha256": "fc13484a80b78bd44e7d7875e6eda8f6a3108bfd4e1922bfa8bf9ae9be802229",
+  "notes": "Pro broadcast reads: bombsites, every player's operator, kills and plants now come from the official match replay, and bans from the official R6 Esports record; bans are grouped by side correctly; the rounds table can be sorted by any column.",
+  "signature": "dyTXe1NZlA7QrSxRJo1dnjv4gsBc+D1C81vO1xpHlc3QLjmh4DDjHXl/KrKdbvbOQaOn5VOQkH3ndHlGCt3PCg=="
 }
