@@ -1,8 +1,8 @@
 {
-  "version": "0.4.44",
+  "version": "0.4.45",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.44.zip",
-  "sha256": "e69bd96c4451b0e1329aad8abc32095b62041d9b7fd8a2ef811157a1b085ef61",
-  "notes": "Pro VOD reads: a map that was restarted during the match (its official replay split over several folders with voided rounds) is now matched round by round, so every round gets its bombsite, operators and kills from the official replay.",
-  "signature": "2ghY/atoLBbI64+AaSd2I6uashVHNsdI28EHn9OJq59uqPtL2ZrDrqt1VSmwEOj00LxQRistNRnJUir/bl2aDA=="
+  "zip": "r6-scout-update-0.4.45.zip",
+  "sha256": "9e03009a04ce66bc8db63d302b5147406014e8f4014cca9b966c009492106165",
+  "notes": "Pro VOD reads: kills shown in the broadcast's between-round replays no longer count for the round; the official map name replaces a misread one; bombsite room names are gathered from official replays.",
+  "signature": "UM4Pp1McchVVHnnEN5hLGPhRtUKt6v2W2peEi5l1yrY3cihhei0XhCuDF0l5OJDaqoXGO12zh15C5/GQts9UAg=="
 }
