@@ -1,8 +1,8 @@
 {
-  "version": "0.4.38",
+  "version": "0.4.39",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.38.zip",
-  "sha256": "44e0eebb4c50b2aaf56f00953daa9fbeaff3c6036feec2057f039dd13657af5f",
-  "notes": "Team Data now matches Liquipedia much more closely: maps from earlier in the season (Consulate) and forfeits are no longer dropped, so series and results are right; one name per team. New Liquipedia check tab compares any team's results with Liquipedia. Copy PNG works on charts and tables in the External Dashboard; Mock Veto looks like the other tabs. 5-player POV: map and defence bombsite read from the lineup screen, better death reading.",
-  "signature": "Dc+XFHhjOL1zgHS4F0pXALrm/pzJPxYHTdIJNaqVM5sH98uDme0SHrUG2+DHecHew9uVwgptwa0mjxrklPTwBw=="
+  "zip": "r6-scout-update-0.4.39.zip",
+  "sha256": "ed672214694385fbd88dc8c5ffbf940cdb3ae56c1c12d9622f3e654aff96f98c",
+  "notes": "Team Data is checked against Liquipedia by itself in the background (a few minutes after start, then daily); a small LP tag on Team Data shows how much matches, with details when you point at it. 5-player POV: a player whose game is in another language no longer confuses the defence bombsite; the English screens decide.",
+  "signature": "NAWU8QdqZq7z9BruAJNkT8uZZcOe96jwmCQm3zHC2tTd23ao66Bs5D0EXmMaN5JUT8FWlzHUjOy0iVQsPmKnCw=="
 }
