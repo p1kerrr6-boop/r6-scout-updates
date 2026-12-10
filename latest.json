@@ -1,8 +1,8 @@
 {
-  "version": "0.4.23",
+  "version": "0.4.24",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.23.zip",
-  "sha256": "616576d3d7f6ee75dc2e5bce90a541d9877092db4f6e4917e1532e9c865c5947",
-  "notes": "VOD Reader: fixes 'Requested format is not available' on YouTube links. YouTube now locks videos behind a small JavaScript puzzle; the reader sets up Deno (free, checksum-checked, about 45 MB, once) to solve it, updates its downloader and retries by itself.",
-  "signature": "1Z3dYrVRJtnKX8h+NT/U18QMaGckYX0zhCsOnZKa/WTVMrk8TdjDDxq9+gtam704ahgPC6XZWEjUWefVoXWcAw=="
+  "zip": "r6-scout-update-0.4.24.zip",
+  "sha256": "553a5e6a3f4b9b587ec6384b0ae61319a74f114e0c33c6f3037d4cbec68ac9d5",
+  "notes": "VOD Reader: faster. New 'Only read part of a link' (from/to): only that part is downloaded and read, e.g. one map of a pro broadcast. Downloads prefer the quickest video format, video is decoded on the graphics card when there is one, and less work is done per frame. The last reading steps now say which round they are on. Deleting a read also deletes its downloaded video, and old left-over downloads are cleared automatically (frees space in your Temp folder).",
+  "signature": "TCktqPm+x2fZOTDuRZnPsdzmEWFiroYp4AHtQhdbPizYHj+QMl7Gfo0mMx7BKca0wz7nuRaGk7/dadnI5ENtAA=="
 }
