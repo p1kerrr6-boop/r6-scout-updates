@@ -1,8 +1,8 @@
 {
-  "version": "0.4.35",
+  "version": "0.4.36",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.35.zip",
-  "sha256": "066d0961cde8513ba6aef2990fec31e655ab54579e77783cae9391191c76ac44",
-  "notes": "5-player POV reads: deaths are put on the right players - each screen's top bar is read in its own order (the order of that player's lineup screen), and false early deaths are gone.",
-  "signature": "I2f+ve5JHFO19Fds8WaVkp2906ztwQTwtV8lt2KX2/qE3DO0sLG3AX2wfpglA0eGA78WUg8ZSE/8b2126JwtCg=="
+  "zip": "r6-scout-update-0.4.36.zip",
+  "sha256": "058d5618822bce8acc276d877d3a8ca2936ec8ec998e24782c6a80811add2c02",
+  "notes": "5-player POV reads: no more false deaths from flashes, smoke or the end-of-round screen (a death must stay dark), and an operator filled in from the top-bar icon must be one of the round's five cards on defence.",
+  "signature": "iOQt71iLbRpjeatXbUQ9aclqIfRdHv9/pfcQHqrj7zhYdd1M2+Fw20yJ5q5EBESBzFbaoeFYZzOu/hZ1bVltDQ=="
 }
