@@ -1,8 +1,8 @@
 {
-  "version": "0.4.39",
+  "version": "0.4.40",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.39.zip",
-  "sha256": "ed672214694385fbd88dc8c5ffbf940cdb3ae56c1c12d9622f3e654aff96f98c",
-  "notes": "Team Data is checked against Liquipedia by itself in the background (a few minutes after start, then daily); a small LP tag on Team Data shows how much matches, with details when you point at it. 5-player POV: a player whose game is in another language no longer confuses the defence bombsite; the English screens decide.",
-  "signature": "NAWU8QdqZq7z9BruAJNkT8uZZcOe96jwmCQm3zHC2tTd23ao66Bs5D0EXmMaN5JUT8FWlzHUjOy0iVQsPmKnCw=="
+  "zip": "r6-scout-update-0.4.40.zip",
+  "sha256": "1f7953d43234d6f33f9cf197776768deb7c72c63ae806284aed02498d491dae7",
+  "notes": "Round Viewer: Match stats (K/D, KOST, survival, entry, trades, clutches and plants per player, the opening kill of every round with a click to watch it, and an MVP); a Layers menu with Minimum / Essential / Everything presets and a legend; crosses where players died; detailed player cards and one timeline row per player; draw arrows, circles, text and lines on the map (saved per round, included in Copy image); Copy link opens a round at a given second; save and reuse your own layouts. Team Data: a renamed team's matches are joined under its current name (Team BDS is now Shifters, Kingzone is KINGZERO, Nokturns is Detroit Wolves).",
+  "signature": "iWPfc73qeWInRZ/GanJs8L/Zull3lG/Wh2k0k1cH7lp6vl30AFDF2Azs8advMEAaCOn2XjiV3OOTXBnAyo5kBA=="
 }
