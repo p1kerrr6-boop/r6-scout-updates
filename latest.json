@@ -1,8 +1,8 @@
 {
-  "version": "0.4.36",
+  "version": "0.4.37",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.36.zip",
-  "sha256": "058d5618822bce8acc276d877d3a8ca2936ec8ec998e24782c6a80811add2c02",
-  "notes": "5-player POV reads: no more false deaths from flashes, smoke or the end-of-round screen (a death must stay dark), and an operator filled in from the top-bar icon must be one of the round's five cards on defence.",
-  "signature": "iOQt71iLbRpjeatXbUQ9aclqIfRdHv9/pfcQHqrj7zhYdd1M2+Fw20yJ5q5EBESBzFbaoeFYZzOu/hZ1bVltDQ=="
+  "zip": "r6-scout-update-0.4.37.zip",
+  "sha256": "0165699ed170dc098ee6477f920350b1ec13f8705eda825196984232e0f5a301",
+  "notes": "5-player POV reads: the defence bombsite and the map now come from the yellow objective line under the lineup cards, and an attacker who changes operator in the prep phase is caught from their own top-bar icon (prep start vs round start).",
+  "signature": "KHbxwCMntSXRPnk6Bmp4hmFtBS6NAKm6LQ49dV2OdleBmI8y4NGkqfRRW3F0dZ4ygCBhVJLpLc+wRbaWUgN/Cw=="
 }
