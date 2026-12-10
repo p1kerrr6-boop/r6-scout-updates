@@ -1,8 +1,8 @@
 {
-  "version": "0.4.27",
+  "version": "0.4.28",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.27.zip",
-  "sha256": "ae34ac2ca84f33019e00153dd77269286cea573d8a944832ec7b29436159acd4",
-  "notes": "Pro broadcast reader: each player's operator is now taken from the action phase, since players can still swap during the prep phase.",
-  "signature": "3hXVLQ+ePyG6UjagxQseXb0g4JxqlHLaR/c6m++kxgL9uYGrFrD2UPXOh2EUrREz47RSM+2RPAQr3CaEk+qEBw=="
+  "zip": "r6-scout-update-0.4.28.zip",
+  "sha256": "d8a94f3ff3340c7894f81a8c67277ac48bb87f91937bc7c5c4f700fc5358cb10",
+  "notes": "VOD Reader: new Type box (Auto / Pro broadcast / 5-player POV / Solo POV) so you can tell it what kind of video it is. Pro broadcasts: rounds and winners now come from the score on screen (no more one map split into several), and the kill feed no longer skips kills. Losses are red everywhere. The part boxes start empty and the long help texts are gone.",
+  "signature": "QaA9GdL/5Wll6JHOlg2107NH6VUjqxw+NFJHhyo9AoscU7ujmd4C4S7RZbzWDT6ekYgFHBv/Zo9AMn3xka6GDg=="
 }
