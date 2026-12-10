@@ -1,8 +1,8 @@
 {
-  "version": "0.4.40",
+  "version": "0.4.41",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.40.zip",
-  "sha256": "1f7953d43234d6f33f9cf197776768deb7c72c63ae806284aed02498d491dae7",
-  "notes": "Round Viewer: Match stats (K/D, KOST, survival, entry, trades, clutches and plants per player, the opening kill of every round with a click to watch it, and an MVP); a Layers menu with Minimum / Essential / Everything presets and a legend; crosses where players died; detailed player cards and one timeline row per player; draw arrows, circles, text and lines on the map (saved per round, included in Copy image); Copy link opens a round at a given second; save and reuse your own layouts. Team Data: a renamed team's matches are joined under its current name (Team BDS is now Shifters, Kingzone is KINGZERO, Nokturns is Detroit Wolves).",
-  "signature": "iWPfc73qeWInRZ/GanJs8L/Zull3lG/Wh2k0k1cH7lp6vl30AFDF2Azs8advMEAaCOn2XjiV3OOTXBnAyo5kBA=="
+  "zip": "r6-scout-update-0.4.41.zip",
+  "sha256": "bcc9f2c455a0b6633e9dc0c8a58cbe5d05a58c70e05d403f58864665027c42d9",
+  "notes": "New page: Round search (Review). Find rounds across all your replays by team, opponent, map, site, side, result, opening kill, operator, player, clutch, how the round ended and date; open one, watch them all back to back, or pick two to compare. Round Viewer: Compare puts two rounds side by side on one clock (lined up on the start, the opening kill or the plant); a playlist can be presented as a session (every note in order, each round at its moment, the note on screen; PageDown for the next); map styles Light, Dark and Blueprint; new layers: territory (which side holds which part of the floor), heading (where each player was moving), grenades thrown, cameras; Follow player zooms in and keeps them in view; 3D view with every floor stacked (drag to turn, scroll to zoom); Drones & cams shows each attacker's drone time and which cameras each defender watched. Team Data: typing an old team name finds the team under its new name.",
+  "signature": "V1R75Zxvwo0nyycPWn5kxRra0Okxd6NQlYsDZcOySteEQQe6imNvvdC5dxxVgHYe2IT/CMhqUNNgmO7NWNPsCw=="
 }
