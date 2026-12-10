@@ -1,8 +1,8 @@
 {
-  "version": "0.4.37",
+  "version": "0.4.38",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.37.zip",
-  "sha256": "0165699ed170dc098ee6477f920350b1ec13f8705eda825196984232e0f5a301",
-  "notes": "5-player POV reads: the defence bombsite and the map now come from the yellow objective line under the lineup cards, and an attacker who changes operator in the prep phase is caught from their own top-bar icon (prep start vs round start).",
-  "signature": "KHbxwCMntSXRPnk6Bmp4hmFtBS6NAKm6LQ49dV2OdleBmI8y4NGkqfRRW3F0dZ4ygCBhVJLpLc+wRbaWUgN/Cw=="
+  "zip": "r6-scout-update-0.4.38.zip",
+  "sha256": "44e0eebb4c50b2aaf56f00953daa9fbeaff3c6036feec2057f039dd13657af5f",
+  "notes": "Team Data now matches Liquipedia much more closely: maps from earlier in the season (Consulate) and forfeits are no longer dropped, so series and results are right; one name per team. New Liquipedia check tab compares any team's results with Liquipedia. Copy PNG works on charts and tables in the External Dashboard; Mock Veto looks like the other tabs. 5-player POV: map and defence bombsite read from the lineup screen, better death reading.",
+  "signature": "Dc+XFHhjOL1zgHS4F0pXALrm/pzJPxYHTdIJNaqVM5sH98uDme0SHrUG2+DHecHew9uVwgptwa0mjxrklPTwBw=="
 }
