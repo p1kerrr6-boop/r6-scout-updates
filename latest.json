@@ -1,8 +1,8 @@
 {
-  "version": "0.4.57",
+  "version": "0.4.58",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.57.zip",
-  "sha256": "ad4b03e4b59a5b1604a3951f68217bbdfe0bb60cc282b4630bc401974890b759",
-  "notes": "Scrim reads (five screens): the kill feed and ammo counter of every screen are now saved as small pictures around each death. This is the groundwork for per-player kills, OPK, gun/util kills and refrags, which come in a later update.",
-  "signature": "+YDmdL7Np0Co8neJPunWpKmhX/UpCAFPbyeevIsqYE4GnG1LO7VPIrOYlYPPCLLEQdF/h6CdiEF5igWtX3YOCw=="
+  "zip": "r6-scout-update-0.4.58.zip",
+  "sha256": "21dcc41e12572c8de4052de780ad293cd0111d7d4fe4f76e24497caf9fb883ce",
+  "notes": "Scrim reads (five screens): the saved kill feed pictures now cover each whole round, so no kill falls between two saved stretches. Groundwork for per-player kills.",
+  "signature": "tO5n70jvF+yaCTMcO5k7VILtVsmcs6RYuU2c2ycjlbVOB+XmrqEDkLFhtj7byqdmLUEQ1HpuxVHW0JBv1Jg5AA=="
 }
