@@ -1,8 +1,8 @@
 {
-  "version": "0.4.45",
+  "version": "0.4.46",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.45.zip",
-  "sha256": "9e03009a04ce66bc8db63d302b5147406014e8f4014cca9b966c009492106165",
-  "notes": "Pro VOD reads: kills shown in the broadcast's between-round replays no longer count for the round; the official map name replaces a misread one; bombsite room names are gathered from official replays.",
-  "signature": "UM4Pp1McchVVHnnEN5hLGPhRtUKt6v2W2peEi5l1yrY3cihhei0XhCuDF0l5OJDaqoXGO12zh15C5/GQts9UAg=="
+  "zip": "r6-scout-update-0.4.46.zip",
+  "sha256": "1c37402c6d90d7f8895a2a6232e266ff5f0fa104f698549513ee9c42e75c0587",
+  "notes": "Five-player POV reads: deaths checked against each player's own screen (false deaths removed, one moved to the right time); operators picked in the last second before the round are read from the final lineup. Pro VOD reads: each kill-feed line read twice, bombsites guessed only with a clear lead, player names from Liquipedia when there is no R6 Esports page. Team Data: a forfeit hidden by an empty map is a win again.",
+  "signature": "kzVwvnVEPxiReVr4HCU8WgEmLYiQetyJOt/bh+gz6NqrNQeq9gNjrHjqgG1g0P+5Mjq0kJFNY4jlY1/tXGRsAQ=="
 }
