@@ -1,8 +1,8 @@
 {
-  "version": "0.4.50",
+  "version": "0.4.51",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.50.zip",
-  "sha256": "0ca2412509f80f79ec46d1f8dc07e742f853a9abc8c8acf88f31c1b9b49ad2f1",
-  "notes": "Pro VOD reads: a score of 7 is read (an overtime round at 6-7 was missed).",
-  "signature": "YpWbbqFg2ElxTNDd5U6793Kc9knSGD8fX49xDgGeHMiwcZAU7H9MbKLdSBvpAqmziJTVfEVkndpM4yL7fVghDQ=="
+  "zip": "r6-scout-update-0.4.51.zip",
+  "sha256": "acc7197c09b714c5af9a11762ff8cb22d9b88e9e42e520366df36226038852e1",
+  "notes": "Pro VOD reads: kill-feed lines still showing from the last round are no longer counted again at the start of the next one.",
+  "signature": "JcfAbm9mKAKshnGzN+A+yXLGSSBeKQSE7YF50rtoBwq9gfCBHFe9Di3YHZ12Od1+NCkWShICSddvPXCRlC4VAw=="
 }
