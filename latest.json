@@ -1,8 +1,8 @@
 {
-  "version": "0.4.62",
+  "version": "0.4.63",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.62.zip",
-  "sha256": "a9dc2a0b4d33b397b6893fdf36825746dc042aa7ed1e23e92f833eaeee0b866e",
-  "notes": "Scrim reads (five screens): the kill feed reader now tells the teams apart by their name tags (e.g. .TH / .G2) and reads names without the tag, so it fills OPK and Kills with Gun / util in more rounds (7 Dec scrim: 21 of 34 rounds, FX scrim: 10 of 24, every filled round checked by hand). It is also stricter: a killer name it is not sure of now leaves the round blank.",
-  "signature": "dLKOKC3Mh6QmwidHrnu0l2bP98pcRRF4RH2qg2KZf9JmXA42niExfyUel1fTskIcnoq40IlI7nsvJQeawVo1AA=="
+  "zip": "r6-scout-update-0.4.63.zip",
+  "sha256": "6d779d0d9dec6f90e1453af9af84351cc3ce44d6deb514e091368fa086b7e644",
+  "notes": "Scrim reads (five screens): Refrags and Death traded / untraded now come from the kill feed too, in the rounds where every feed line was read. A refrag or trade is only counted when the enemy a teammate killed is clearly the one who had just killed one of ours; when the names can't be matched for sure, the cell stays blank.",
+  "signature": "YHhTC3HJBgSoptbhBjjY2VSKtwhmNVpGBL942So01/8wnTVCFmWeVJ5IQwnrCied/ytBcmnulAWu6pznpk2tAw=="
 }
