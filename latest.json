@@ -1,8 +1,8 @@
 {
-  "version": "0.4.63",
+  "version": "0.4.64",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.63.zip",
-  "sha256": "6d779d0d9dec6f90e1453af9af84351cc3ce44d6deb514e091368fa086b7e644",
-  "notes": "Scrim reads (five screens): Refrags and Death traded / untraded now come from the kill feed too, in the rounds where every feed line was read. A refrag or trade is only counted when the enemy a teammate killed is clearly the one who had just killed one of ours; when the names can't be matched for sure, the cell stays blank.",
-  "signature": "YHhTC3HJBgSoptbhBjjY2VSKtwhmNVpGBL942So01/8wnTVCFmWeVJ5IQwnrCied/ytBcmnulAWu6pznpk2tAw=="
+  "zip": "r6-scout-update-0.4.64.zip",
+  "sha256": "57c57022b0a1a7dc6570c271c1fc76e3a103bf9d253f1c809e4af3d2e64f418a",
+  "notes": "Scrim reads (five screens): in the rounds where every kill-feed line was read, the man advantage columns, 1vX and Last alive now come from the kill feed instead of the top bar (the top bar can miss or delay deaths: in the 7 Dec scrim it had wrongly given a 1vX to Lollo in round 4 and missed a >2 man advantage win in round 30). Death traded / untraded is filled for more players.",
+  "signature": "1otNo+unA4f244vtpcCnl+ev98Vc0eeik0BAv7nI7uCPXfhxHgudYdxgVkVSq4ccF7Q48dVqL/a0rI8L+GvhBA=="
 }
