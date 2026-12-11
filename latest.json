@@ -1,8 +1,8 @@
 {
-  "version": "0.4.48",
+  "version": "0.4.49",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.48.zip",
-  "sha256": "ec8a53dc472446f34fe8401de697e160c37008afad17c8487940bb71810fc6a4",
-  "notes": "Single-player VOD reads: a defence bombsite from blurry room names is only filled in when the reader is sure (one wrong site from 0.4.47 is blank again).",
-  "signature": "P0M+0oeAL2ofY6VF3OzqBfje58nQCXKZ8/sYBa2JdlfDslGaRO5+Ut6EKlV/SV4VTak1UZKrIPWNf11lMwS5Cw=="
+  "zip": "r6-scout-update-0.4.49.zip",
+  "sha256": "933d46628c2dcb58d83c455ec41e515401406eaaa0b85c775e0aea9850aa5bbe",
+  "notes": "Pro VOD reads: kills are read from every in-game camera, not only the one with the player cards; a round no longer loses its kills to the last round's result banner; a player is never counted dead twice in a minute.",
+  "signature": "mMcqPSQ217jHss8VU09NpAkl195CT4kTCdZNr7yUF96SlhLgezkIKPRi6GOHyxan0wM8AcO1GVuWUj668KZsDg=="
 }
