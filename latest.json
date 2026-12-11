@@ -1,8 +1,8 @@
 {
-  "version": "0.4.52",
+  "version": "0.4.53",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.52.zip",
-  "sha256": "c15cba47bda8e94de1c12353f2365c1b0f0592facc9e6109ff4190bfb7292715",
-  "notes": "Pro VOD reads: replays shown around the end of a round no longer add kills (a player is counted dead once a round). The official K/D check on a restarted map now counts the voided rounds the way the official stats do.",
-  "signature": "e26uymQOaZqBxFNMXA2qz6DjR7vdjDXVP5A6mtgeWLtdZ8AqTfOLBDyWfVTeti332PBAbttEs2bNpcNk34BBBQ=="
+  "zip": "r6-scout-update-0.4.53.zip",
+  "sha256": "301747c43834216af259e74c293cefc072ec574d96b47d4a0e982ac30a057366",
+  "notes": "Five-player POV reads: maps are named right (Kafe and Clubhouse were read as other maps), Villa is recognised from its bombsite rooms, and defence bombsites are read on Kafe, Villa and Clubhouse.",
+  "signature": "LbUkjMl99M1YpbSpl6nUj+cQllh8WwBnkzrxt8P8/b/YhezlvTGB0mNjvCVTVxBzr0LT9uy0Y0nIqVuxWAqLBg=="
 }
