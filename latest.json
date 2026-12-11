@@ -1,8 +1,8 @@
 {
-  "version": "0.4.56",
+  "version": "0.4.57",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.56.zip",
-  "sha256": "e5d2a69b6ddc60d7781c005c82b11c3ff621901891a909622fc9c78b0995b1eb",
-  "notes": "Scrim reads (five screens): a round no longer ends when the bomb is planted - the read now follows it to the defuse or the explosion, so deaths after the plant and the real round end are read. Who planted is read from the defuser carrier's mark on the top bar; who disabled the defuser is filled when one of ours is left alive. Re-read a scrim to get these.",
-  "signature": "nAl5pPs3jC26oOOfL9T5UsRL1OtIZIwGCZxyjm++Qn9n9XsH1eCa2UC9qDEOwxo6nWyZE8UMAKNJ4k5KRYPxBw=="
+  "zip": "r6-scout-update-0.4.57.zip",
+  "sha256": "ad4b03e4b59a5b1604a3951f68217bbdfe0bb60cc282b4630bc401974890b759",
+  "notes": "Scrim reads (five screens): the kill feed and ammo counter of every screen are now saved as small pictures around each death. This is the groundwork for per-player kills, OPK, gun/util kills and refrags, which come in a later update.",
+  "signature": "+YDmdL7Np0Co8neJPunWpKmhX/UpCAFPbyeevIsqYE4GnG1LO7VPIrOYlYPPCLLEQdF/h6CdiEF5igWtX3YOCw=="
 }
