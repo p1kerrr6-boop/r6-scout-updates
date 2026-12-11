@@ -1,8 +1,8 @@
 {
-  "version": "0.4.59",
+  "version": "0.4.60",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.59.zip",
-  "sha256": "9934b69384fce08659da4bb0822aed2259850ec3d6464fd1817aedc057eddb86",
-  "notes": "Scrim reads: a defence round won after the bomb was planted now shows win condition OBJ (the defuser was disabled), even when all the attackers died first - killing them does not end the round once the bomb is down.",
-  "signature": "qb5/H4oV2UKRxG3i84S2IVBzbh6LAVYWm66MIMeQzFMTQhsDUNgmJtYtFs8BDLVbVxbZgUlG7gHGHHdt0B4hAQ=="
+  "zip": "r6-scout-update-0.4.60.zip",
+  "sha256": "5b1ddfca3a114c4db113f2baf2b08b1c1ba9c1ce3b8af62e8f24facd4a211619",
+  "notes": "Updates can now be installed while you're away from the PC (never during a VOD read). Scrim reads: PP Drones Hunted is left blank on defence rounds instead of '/', because the five-screen read does not read the drone counter.",
+  "signature": "MsXrv3mghPFeYtHx0c0aMOqQieXKstb06TI1WpwKRKK5OWxt2fUZhgDXI+09ZibF34ANMXT8VpNFtFNosBOnAg=="
 }
