@@ -1,8 +1,8 @@
 {
-  "version": "0.4.64",
+  "version": "0.4.65",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.64.zip",
-  "sha256": "57c57022b0a1a7dc6570c271c1fc76e3a103bf9d253f1c809e4af3d2e64f418a",
-  "notes": "Scrim reads (five screens): in the rounds where every kill-feed line was read, the man advantage columns, 1vX and Last alive now come from the kill feed instead of the top bar (the top bar can miss or delay deaths: in the 7 Dec scrim it had wrongly given a 1vX to Lollo in round 4 and missed a >2 man advantage win in round 30). Death traded / untraded is filled for more players.",
-  "signature": "1otNo+unA4f244vtpcCnl+ev98Vc0eeik0BAv7nI7uCPXfhxHgudYdxgVkVSq4ccF7Q48dVqL/a0rI8L+GvhBA=="
+  "zip": "r6-scout-update-0.4.65.zip",
+  "sha256": "8b7d99394984dc5801f46685907d597221838ba2fe980817fec02347448c07c5",
+  "notes": "Scrim reads (five screens): names that look alike in the kill feed (e.g. Zaramy / Lasmoo) are now told apart more reliably, so kills are filled in a few more rounds. Saved five-screen reads are now read again by themselves when the app starts after an update, so older reads get the improvements without doing anything.",
+  "signature": "UBQ6PU2GkiLYTxhVEZ+vOGJr0rTc5DB6O/XuOIMUnB005nNmfDfPJyckH9SPXAI2B/NH/a3jNnXY4O74tT9DDQ=="
 }
