@@ -1,8 +1,8 @@
 {
-  "version": "0.4.66",
+  "version": "0.4.67",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.66.zip",
-  "sha256": "955f15db0ced3f2473984669072c8f41860abde896242c0cef9f1ed3e1fe1a5a",
-  "notes": "Scrim reads (five screens): the opening kill / opening death, OPK, OPD and entry time now come from the first kill-feed line of each round instead of the top bar. The top bar's death marks can be seconds late, and on the 7 Dec scrim that had flipped the team's opening kill in 9 rounds; the kill feed got all 35 rounds right. When the first feed line can't be read, these cells stay blank.",
-  "signature": "y8vPR5xgOrhbCxfvrLm0t0YNKYhZIl+nwl3Ogw7d5McZcvtXdqyOPHcPnFsY+rM466t43rBUu/YBUGuEcx7QAQ=="
+  "zip": "r6-scout-update-0.4.67.zip",
+  "sha256": "03e870769ac5c85ea29d02163ba4b30311eca85bbe6e81029d626e554adb4368",
+  "notes": "Scrim reads (five screens): a VOD whose call layout moves part-way through (for example a browser bar at the top pushing all five screens down, then being closed) is now read all the way through. Before, the reader lost every round after the move.",
+  "signature": "6ZDbH+DJ6c4Z5YXWRUCZ8uogpZ01+K/N1p/hXGWoKSAf/J3ptojWCKSu+Rha1Il7eF835vP99/ooBKcZp9UuDQ=="
 }
