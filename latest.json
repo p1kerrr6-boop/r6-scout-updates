@@ -1,8 +1,8 @@
 {
-  "version": "0.4.60",
+  "version": "0.4.61",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.60.zip",
-  "sha256": "5b1ddfca3a114c4db113f2baf2b08b1c1ba9c1ce3b8af62e8f24facd4a211619",
-  "notes": "Updates can now be installed while you're away from the PC (never during a VOD read). Scrim reads: PP Drones Hunted is left blank on defence rounds instead of '/', because the five-screen read does not read the drone counter.",
-  "signature": "MsXrv3mghPFeYtHx0c0aMOqQieXKstb06TI1WpwKRKK5OWxt2fUZhgDXI+09ZibF34ANMXT8VpNFtFNosBOnAg=="
+  "zip": "r6-scout-update-0.4.61.zip",
+  "sha256": "8edf419647ddf44c2bd8fa514d14c9c061da83970aa4eb48abb77566078f792e",
+  "notes": "Scrim reads (five screens): who got each kill is now read from the kill feed. In rounds where every kill-feed line could be read, OPK, Kills with Gun and Kills with util are filled; in the other rounds they stay blank (the reader notes say which line could not be read). Refrags still stay blank.",
+  "signature": "BTYpZ8rC3mtZLY8lKMgxw+Xqic/6QeMf+xPBpDjP/kerNZAt0kSulpPZHg+6eEBzlnK9TKmQze7l13acjoIQDA=="
 }
