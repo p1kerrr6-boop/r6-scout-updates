@@ -1,8 +1,8 @@
 {
-  "version": "0.4.55",
+  "version": "0.4.56",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.55.zip",
-  "sha256": "b592b5227a41f48753fa2b764d5af46b2ffde1c8ffc2c012cde2c2a8ce333f31",
-  "notes": "Five-player POV reads: the defence bombsite now appears in the table and the sheet (it was read but left out). Reads you saved before are worked out again when you open them, so your scrim read shows Kafe, Villa and Clubhouse with their bombsites.",
-  "signature": "dedPuVie3/iVxVfiBPpNSG2optPN9aoEn3vrk2ebeF+PXDxQaMk5hbw/wMf3xxWxGHyShNFE/5iThMGDHuznDA=="
+  "zip": "r6-scout-update-0.4.56.zip",
+  "sha256": "e5d2a69b6ddc60d7781c005c82b11c3ff621901891a909622fc9c78b0995b1eb",
+  "notes": "Scrim reads (five screens): a round no longer ends when the bomb is planted - the read now follows it to the defuse or the explosion, so deaths after the plant and the real round end are read. Who planted is read from the defuser carrier's mark on the top bar; who disabled the defuser is filled when one of ours is left alive. Re-read a scrim to get these.",
+  "signature": "nAl5pPs3jC26oOOfL9T5UsRL1OtIZIwGCZxyjm++Qn9n9XsH1eCa2UC9qDEOwxo6nWyZE8UMAKNJ4k5KRYPxBw=="
 }
