@@ -1,8 +1,8 @@
 {
-  "version": "0.4.54",
+  "version": "0.4.55",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.54.zip",
-  "sha256": "95afd9cce56f63e97e4f374c031c0aa3f27e33806025d2127593426989c3bdab",
-  "notes": "Lair: bombsites are read with the room names the game really uses (Master Office / R6 Room, Bunks / Briefing, Lab Support / Lab); Briefing was wrongly counted as the office site.",
-  "signature": "c2/NtWzqP/WJCly8wgAa6qAO5mPkzLuzqiMx+KphNgUC90bG9vAQUtoFMndCIBuqpaSjGx7iRfoIYHeU7QgzBg=="
+  "zip": "r6-scout-update-0.4.55.zip",
+  "sha256": "b592b5227a41f48753fa2b764d5af46b2ffde1c8ffc2c012cde2c2a8ce333f31",
+  "notes": "Five-player POV reads: the defence bombsite now appears in the table and the sheet (it was read but left out). Reads you saved before are worked out again when you open them, so your scrim read shows Kafe, Villa and Clubhouse with their bombsites.",
+  "signature": "dedPuVie3/iVxVfiBPpNSG2optPN9aoEn3vrk2ebeF+PXDxQaMk5hbw/wMf3xxWxGHyShNFE/5iThMGDHuznDA=="
 }
