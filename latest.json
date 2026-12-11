@@ -1,8 +1,8 @@
 {
-  "version": "0.4.49",
+  "version": "0.4.50",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.49.zip",
-  "sha256": "933d46628c2dcb58d83c455ec41e515401406eaaa0b85c775e0aea9850aa5bbe",
-  "notes": "Pro VOD reads: kills are read from every in-game camera, not only the one with the player cards; a round no longer loses its kills to the last round's result banner; a player is never counted dead twice in a minute.",
-  "signature": "mMcqPSQ217jHss8VU09NpAkl195CT4kTCdZNr7yUF96SlhLgezkIKPRi6GOHyxan0wM8AcO1GVuWUj668KZsDg=="
+  "zip": "r6-scout-update-0.4.50.zip",
+  "sha256": "0ca2412509f80f79ec46d1f8dc07e742f853a9abc8c8acf88f31c1b9b49ad2f1",
+  "notes": "Pro VOD reads: a score of 7 is read (an overtime round at 6-7 was missed).",
+  "signature": "YpWbbqFg2ElxTNDd5U6793Kc9knSGD8fX49xDgGeHMiwcZAU7H9MbKLdSBvpAqmziJTVfEVkndpM4yL7fVghDQ=="
 }
