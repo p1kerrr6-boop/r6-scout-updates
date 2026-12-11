@@ -1,8 +1,8 @@
 {
-  "version": "0.4.47",
+  "version": "0.4.48",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.47.zip",
-  "sha256": "ccd8c6475f3031e0232ccba784a3a00cc47a7fb1540f7ed0cc65bbff09ca0629",
-  "notes": "Single-player VOD reads: defence bombsites are found from blurry room names too (most of the blank ones in the test match are now filled).",
-  "signature": "O01AqK8AhqZDYOonJaCklFOvpN/pGlJ/9uyOlZ2KScpsO1ckbuDk3gMw6CfopHCaAagctDOFi0l2UCKICCM7BA=="
+  "zip": "r6-scout-update-0.4.48.zip",
+  "sha256": "ec8a53dc472446f34fe8401de697e160c37008afad17c8487940bb71810fc6a4",
+  "notes": "Single-player VOD reads: a defence bombsite from blurry room names is only filled in when the reader is sure (one wrong site from 0.4.47 is blank again).",
+  "signature": "P0M+0oeAL2ofY6VF3OzqBfje58nQCXKZ8/sYBa2JdlfDslGaRO5+Ut6EKlV/SV4VTak1UZKrIPWNf11lMwS5Cw=="
 }
