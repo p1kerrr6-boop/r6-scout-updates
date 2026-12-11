@@ -1,8 +1,8 @@
 {
-  "version": "0.4.65",
+  "version": "0.4.66",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.65.zip",
-  "sha256": "8b7d99394984dc5801f46685907d597221838ba2fe980817fec02347448c07c5",
-  "notes": "Scrim reads (five screens): names that look alike in the kill feed (e.g. Zaramy / Lasmoo) are now told apart more reliably, so kills are filled in a few more rounds. Saved five-screen reads are now read again by themselves when the app starts after an update, so older reads get the improvements without doing anything.",
-  "signature": "UBQ6PU2GkiLYTxhVEZ+vOGJr0rTc5DB6O/XuOIMUnB005nNmfDfPJyckH9SPXAI2B/NH/a3jNnXY4O74tT9DDQ=="
+  "zip": "r6-scout-update-0.4.66.zip",
+  "sha256": "955f15db0ced3f2473984669072c8f41860abde896242c0cef9f1ed3e1fe1a5a",
+  "notes": "Scrim reads (five screens): the opening kill / opening death, OPK, OPD and entry time now come from the first kill-feed line of each round instead of the top bar. The top bar's death marks can be seconds late, and on the 7 Dec scrim that had flipped the team's opening kill in 9 rounds; the kill feed got all 35 rounds right. When the first feed line can't be read, these cells stay blank.",
+  "signature": "y8vPR5xgOrhbCxfvrLm0t0YNKYhZIl+nwl3Ogw7d5McZcvtXdqyOPHcPnFsY+rM466t43rBUu/YBUGuEcx7QAQ=="
 }
