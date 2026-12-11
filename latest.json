@@ -1,8 +1,8 @@
 {
-  "version": "0.4.61",
+  "version": "0.4.62",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.61.zip",
-  "sha256": "8edf419647ddf44c2bd8fa514d14c9c061da83970aa4eb48abb77566078f792e",
-  "notes": "Scrim reads (five screens): who got each kill is now read from the kill feed. In rounds where every kill-feed line could be read, OPK, Kills with Gun and Kills with util are filled; in the other rounds they stay blank (the reader notes say which line could not be read). Refrags still stay blank.",
-  "signature": "BTYpZ8rC3mtZLY8lKMgxw+Xqic/6QeMf+xPBpDjP/kerNZAt0kSulpPZHg+6eEBzlnK9TKmQze7l13acjoIQDA=="
+  "zip": "r6-scout-update-0.4.62.zip",
+  "sha256": "a9dc2a0b4d33b397b6893fdf36825746dc042aa7ed1e23e92f833eaeee0b866e",
+  "notes": "Scrim reads (five screens): the kill feed reader now tells the teams apart by their name tags (e.g. .TH / .G2) and reads names without the tag, so it fills OPK and Kills with Gun / util in more rounds (7 Dec scrim: 21 of 34 rounds, FX scrim: 10 of 24, every filled round checked by hand). It is also stricter: a killer name it is not sure of now leaves the round blank.",
+  "signature": "dLKOKC3Mh6QmwidHrnu0l2bP98pcRRF4RH2qg2KZf9JmXA42niExfyUel1fTskIcnoq40IlI7nsvJQeawVo1AA=="
 }
