@@ -1,8 +1,8 @@
 {
-  "version": "0.4.53",
+  "version": "0.4.54",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.53.zip",
-  "sha256": "301747c43834216af259e74c293cefc072ec574d96b47d4a0e982ac30a057366",
-  "notes": "Five-player POV reads: maps are named right (Kafe and Clubhouse were read as other maps), Villa is recognised from its bombsite rooms, and defence bombsites are read on Kafe, Villa and Clubhouse.",
-  "signature": "LbUkjMl99M1YpbSpl6nUj+cQllh8WwBnkzrxt8P8/b/YhezlvTGB0mNjvCVTVxBzr0LT9uy0Y0nIqVuxWAqLBg=="
+  "zip": "r6-scout-update-0.4.54.zip",
+  "sha256": "95afd9cce56f63e97e4f374c031c0aa3f27e33806025d2127593426989c3bdab",
+  "notes": "Lair: bombsites are read with the room names the game really uses (Master Office / R6 Room, Bunks / Briefing, Lab Support / Lab); Briefing was wrongly counted as the office site.",
+  "signature": "c2/NtWzqP/WJCly8wgAa6qAO5mPkzLuzqiMx+KphNgUC90bG9vAQUtoFMndCIBuqpaSjGx7iRfoIYHeU7QgzBg=="
 }
