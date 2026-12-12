@@ -1,8 +1,8 @@
 {
-  "version": "0.4.74",
+  "version": "0.4.75",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.74.zip",
-  "sha256": "bd3d74031d97a5a45b32cdafc66c9f005ed200b9e01257f32838df95ea51bea0",
-  "notes": "Fixed: the app kept the video of every read in your temp folder, and the disk filled up (a download stopped with 'No space left on device'). Now only the 3 newest videos are kept (16 GB at most); the rest is deleted automatically, which frees about 30 GB on your PC.",
-  "signature": "90Sim9SDCGjtkOSCNlzfjadY+NI0F57jf8gED5dH/p8zRYpnuCmUXwM8w2UqMwQp85Z3CDcsh/Fv+Bxj2E2iDQ=="
+  "zip": "r6-scout-update-0.4.75.zip",
+  "sha256": "198ad78b6f6c5aea94745fc84fe250a52f619dbe94bcddb6b49314a113751030",
+  "notes": "Solo POV reads: the kill feed is read a second time around every death, by the players' name pictures, so kills over a bright scene or in a stack of rows at the end of a round are no longer lost (test VOD: round 2 went from 5 of 8 kills to 8 of 8). The kill-feed area is found more reliably, so long names are no longer cut. Reads picked as 'solo POV' now also find a moved HUD.",
+  "signature": "0P21ZKmbO07NBIHV0ZarwehuWM3YMc+DA30zGNZ5uM1ShiOpAR8FhMbHitiryWM5B3kzCZdIRNuNwKUsSjAUBg=="
 }
