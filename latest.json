@@ -1,8 +1,8 @@
 {
-  "version": "0.4.67",
+  "version": "0.4.68",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.67.zip",
-  "sha256": "03e870769ac5c85ea29d02163ba4b30311eca85bbe6e81029d626e554adb4368",
-  "notes": "Scrim reads (five screens): a VOD whose call layout moves part-way through (for example a browser bar at the top pushing all five screens down, then being closed) is now read all the way through. Before, the reader lost every round after the move.",
-  "signature": "6ZDbH+DJ6c4Z5YXWRUCZ8uogpZ01+K/N1p/hXGWoKSAf/J3ptojWCKSu+Rha1Il7eF835vP99/ooBKcZp9UuDQ=="
+  "zip": "r6-scout-update-0.4.68.zip",
+  "sha256": "1ff95e54ce5b293e054a75384f7a426a2620bd9e3b1e411339ca6a9f49bad0d2",
+  "notes": "Scrim reads (five screens): a VOD that starts with the whole Discord window (3-4 screens) and only later shows the five-screen grid is now read from where the grid starts, instead of failing with 'does not look like a five-tile VOD'.",
+  "signature": "8ZbtE3FFQgsWHnZubeqYT7dTa+Kq+t9KpQelJ/ByqglTHg83ylobKU+6l6+/8+DqyYH8DnHSjL8QXPS2hb8GDQ=="
 }
