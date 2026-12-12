@@ -1,8 +1,8 @@
 {
-  "version": "0.4.68",
+  "version": "0.4.69",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.68.zip",
-  "sha256": "1ff95e54ce5b293e054a75384f7a426a2620bd9e3b1e411339ca6a9f49bad0d2",
-  "notes": "Scrim reads (five screens): a VOD that starts with the whole Discord window (3-4 screens) and only later shows the five-screen grid is now read from where the grid starts, instead of failing with 'does not look like a five-tile VOD'.",
-  "signature": "8ZbtE3FFQgsWHnZubeqYT7dTa+Kq+t9KpQelJ/ByqglTHg83ylobKU+6l6+/8+DqyYH8DnHSjL8QXPS2hb8GDQ=="
+  "zip": "r6-scout-update-0.4.69.zip",
+  "sha256": "07f8338d3170dd471639d620e885408ec076ce436b8706ace79a5b4d1d2b2cf6",
+  "notes": "Scrim reads (five screens): checked on a new scrim (O9ObOm_n9Z4): two kill-feed lines that arrive a moment apart and show up differently on different screens are no longer mixed into one (that had dropped a kill in two rounds); such rounds now stay blank instead. A feed line whose names can't be read is no longer assumed to be a death of ours. Also fixed: a failed read no longer stops the app from updating itself.",
+  "signature": "7n6BYfT8jrntPi5GB/4AV5y7HM5ed6SuSxEkGBluU44J8dJtrPVPdBCQm6Q4kbcWBRsDH8/VHpxdeXKAd4/XBQ=="
 }
