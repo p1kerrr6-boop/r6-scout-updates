@@ -1,8 +1,8 @@
 {
-  "version": "0.4.71",
+  "version": "0.4.72",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.71.zip",
-  "sha256": "7f02efa42560c760af63e1325d7dfea4edc17ed9079664292ac4ec3b9344cbb3",
-  "notes": "Scrim reads (five screens): the kill feed now also tells the teams apart on scrims where the enemy tag looks like ours (kdmAvQmUTQU: .VP vs .TH): 7 of 36 rounds filled there now (was 1), every one checked by hand.",
-  "signature": "ztyextYrjon5cob3Z/WLuGko0QJtgFtFI54sDm4phNpZVfrCKZGHHRleahelGmvW8NTMN9jBseIXwdaXRxUYAA=="
+  "zip": "r6-scout-update-0.4.72.zip",
+  "sha256": "a769593e846d0346a440220826483bf9c031fef5f9992dc59cef559c5b4ddc3d",
+  "notes": "Scrim reads (five screens): kills, refrags and trades are filled in a few more rounds: a death line of yours whose name is blurred now still counts as a death (not a kill) when the team tag is clear. 7 Dec scrim 21 of 37 rounds, O9ObOm_n9Z4 16 of 32, kdmAvQmUTQU 9 of 36, all new rounds checked by hand.",
+  "signature": "7EO5QDilgvYDK8iBDq0pTuNxzBAXUSZnkr6J/DjdGhfG6nEfoRK5/CDs9zwB1K89ABbKJZW0I9w2o41C4NwtCg=="
 }
