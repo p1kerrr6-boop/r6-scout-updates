@@ -1,8 +1,8 @@
 {
-  "version": "0.4.69",
+  "version": "0.4.70",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.69.zip",
-  "sha256": "07f8338d3170dd471639d620e885408ec076ce436b8706ace79a5b4d1d2b2cf6",
-  "notes": "Scrim reads (five screens): checked on a new scrim (O9ObOm_n9Z4): two kill-feed lines that arrive a moment apart and show up differently on different screens are no longer mixed into one (that had dropped a kill in two rounds); such rounds now stay blank instead. A feed line whose names can't be read is no longer assumed to be a death of ours. Also fixed: a failed read no longer stops the app from updating itself.",
-  "signature": "7n6BYfT8jrntPi5GB/4AV5y7HM5ed6SuSxEkGBluU44J8dJtrPVPdBCQm6Q4kbcWBRsDH8/VHpxdeXKAd4/XBQ=="
+  "zip": "r6-scout-update-0.4.70.zip",
+  "sha256": "12cf2147f54f7a9b1e613812f05102b2e3399bae17eae2f145d4a9b16a62981b",
+  "notes": "Scrim reads (five screens): stricter kill-feed reading. On the kdmAvQmUTQU scrim the enemy's team tag (.VP) looks too much like ours (.TH) to tell the teams apart by tag, and two kills had been taken for deaths of ours. A death line is now only counted without a name when the team tags are clear; otherwise the round stays blank.",
+  "signature": "vXjJfYfZk17ozl5PXAohaqTX18xHnTlMFLwDkVjC24m5OTFNVeqpEczPWAhwEvqKbAu0CB6xTnj9Eor1PdyRDA=="
 }
