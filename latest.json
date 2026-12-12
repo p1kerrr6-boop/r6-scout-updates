@@ -1,8 +1,8 @@
 {
-  "version": "0.4.73",
+  "version": "0.4.74",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.73.zip",
-  "sha256": "d9353ebd347b6f41447688fed2267a95b20836cdfb247f6abe65eb842945e2d9",
-  "notes": "Solo (1-POV) reads: with a smaller or moved HUD, bits of the scene under the top bar (sky, the defuser badge) were taken for a player's death mark. A death mark now has to be X-shaped.",
-  "signature": "gemlQj3f6/SIDbNKOzka/JLwE6h7MIUOunesyogZgeLMqE7SbNWE+6KWHlkf//b116EopOljGdjmfpqAobbkCw=="
+  "zip": "r6-scout-update-0.4.74.zip",
+  "sha256": "bd3d74031d97a5a45b32cdafc66c9f005ed200b9e01257f32838df95ea51bea0",
+  "notes": "Fixed: the app kept the video of every read in your temp folder, and the disk filled up (a download stopped with 'No space left on device'). Now only the 3 newest videos are kept (16 GB at most); the rest is deleted automatically, which frees about 30 GB on your PC.",
+  "signature": "90Sim9SDCGjtkOSCNlzfjadY+NI0F57jf8gED5dH/p8zRYpnuCmUXwM8w2UqMwQp85Z3CDcsh/Fv+Bxj2E2iDQ=="
 }
