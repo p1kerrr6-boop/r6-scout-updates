@@ -1,8 +1,8 @@
 {
-  "version": "0.4.70",
+  "version": "0.4.71",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.70.zip",
-  "sha256": "12cf2147f54f7a9b1e613812f05102b2e3399bae17eae2f145d4a9b16a62981b",
-  "notes": "Scrim reads (five screens): stricter kill-feed reading. On the kdmAvQmUTQU scrim the enemy's team tag (.VP) looks too much like ours (.TH) to tell the teams apart by tag, and two kills had been taken for deaths of ours. A death line is now only counted without a name when the team tags are clear; otherwise the round stays blank.",
-  "signature": "vXjJfYfZk17ozl5PXAohaqTX18xHnTlMFLwDkVjC24m5OTFNVeqpEczPWAhwEvqKbAu0CB6xTnj9Eor1PdyRDA=="
+  "zip": "r6-scout-update-0.4.71.zip",
+  "sha256": "7f02efa42560c760af63e1325d7dfea4edc17ed9079664292ac4ec3b9344cbb3",
+  "notes": "Scrim reads (five screens): the kill feed now also tells the teams apart on scrims where the enemy tag looks like ours (kdmAvQmUTQU: .VP vs .TH): 7 of 36 rounds filled there now (was 1), every one checked by hand.",
+  "signature": "ztyextYrjon5cob3Z/WLuGko0QJtgFtFI54sDm4phNpZVfrCKZGHHRleahelGmvW8NTMN9jBseIXwdaXRxUYAA=="
 }
