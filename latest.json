@@ -1,8 +1,8 @@
 {
-  "version": "0.4.75",
+  "version": "0.4.76",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.75.zip",
-  "sha256": "198ad78b6f6c5aea94745fc84fe250a52f619dbe94bcddb6b49314a113751030",
-  "notes": "Solo POV reads: the kill feed is read a second time around every death, by the players' name pictures, so kills over a bright scene or in a stack of rows at the end of a round are no longer lost (test VOD: round 2 went from 5 of 8 kills to 8 of 8). The kill-feed area is found more reliably, so long names are no longer cut. Reads picked as 'solo POV' now also find a moved HUD.",
-  "signature": "0P21ZKmbO07NBIHV0ZarwehuWM3YMc+DA30zGNZ5uM1ShiOpAR8FhMbHitiryWM5B3kzCZdIRNuNwKUsSjAUBg=="
+  "zip": "r6-scout-update-0.4.76.zip",
+  "sha256": "274a780756001a30c1352b4563f1dcfbdc58b168d1be0e359ab5917f877d177f",
+  "notes": "Solo POV reads: deaths found by the second kill-feed pass now count even when the top bar did not show the X (on the test VOD our own team's X marks were too dim, so our deaths were left out). Our team's dim X marks are now seen on the top bar too. On the test VOD, rounds 2 and 3 now match the video exactly for every player (kills, deaths, opening kill, refrag).",
+  "signature": "eZHnKG4KiVUi+tV0rSzK0pK7PdQBmIJZNjKEP5xS55jPCNjHTw6O3/5HwTGE+JvdJI1RsOlWv3eWr8Qu766zDQ=="
 }
