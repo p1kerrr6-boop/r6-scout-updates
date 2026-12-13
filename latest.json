@@ -1,8 +1,8 @@
 {
-  "version": "0.4.76",
+  "version": "0.4.77",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.76.zip",
-  "sha256": "274a780756001a30c1352b4563f1dcfbdc58b168d1be0e359ab5917f877d177f",
-  "notes": "Solo POV reads: deaths found by the second kill-feed pass now count even when the top bar did not show the X (on the test VOD our own team's X marks were too dim, so our deaths were left out). Our team's dim X marks are now seen on the top bar too. On the test VOD, rounds 2 and 3 now match the video exactly for every player (kills, deaths, opening kill, refrag).",
-  "signature": "eZHnKG4KiVUi+tV0rSzK0pK7PdQBmIJZNjKEP5xS55jPCNjHTw6O3/5HwTGE+JvdJI1RsOlWv3eWr8Qu766zDQ=="
+  "zip": "r6-scout-update-0.4.77.zip",
+  "sha256": "a080da750fb2c1a9efe67ce2fdc67a4c75a9eadb3dda0a9a7bf1431f5a02af9d",
+  "notes": "Solo POV reads: a player whose name could not be read (shown as 'Player 5') now gets their kills and deaths; the second kill-feed pass no longer mistakes a row sliding in for a death; stopping a read while it looks for the HUD now really stops it.",
+  "signature": "Eji3lgTydu9pr5k2ex9gv+97+gp3zqfvqHuzdemdde8pic8s3VVhBcKzI79AasVKzO+wTpKzscAu7C24ROsRAg=="
 }
