@@ -1,8 +1,8 @@
 {
-  "version": "0.4.89",
+  "version": "0.4.90",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.89.zip",
-  "sha256": "884c71f01235ffb52a4e580eb0a94785c252e77acd3f60ea65b32edfe5598801",
-  "notes": "Bombsite fixes: Fortress 2F Bathroom is the Commander's Office site (it had been written as Hammam), 1F Waiting Room is Cafeteria, and Kafe's Fireplace Hall no longer turns a Mining round into Reading.",
-  "signature": "j7296koC3STZr8lFBGYm6dHyJVGDuP78lhxkf5AJPIiUAs8RrR6nW7wheThUwjdsoU2II5Npvjy/fKe+4EHoBA=="
+  "zip": "r6-scout-update-0.4.90.zip",
+  "sha256": "e81f61280e34214bbb070ac788b917314b43c7318741e893f2c2f61f75555906",
+  "notes": "Bug fixes: Scouting no longer stops drawing maps when a round has no map; an empty 'round' from before the first game is no longer added to a solo read (it went into the sheet as a blank row); the read's ban count is right; the update prompt warns when a VOD read is running; the Team Data log no longer grows forever; 'map unknown' instead of 'undefined'; the reading card no longer says the sheet when none is connected.",
+  "signature": "MWs59dCshZH7kqKUzFnWAESaNLLBkNPsCXSn3MKIj787dxWWiRMkyT+ZDL6ua4Zq/MjjPjKZD/idlqr5L7nNBQ=="
 }
