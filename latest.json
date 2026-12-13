@@ -1,8 +1,8 @@
 {
-  "version": "0.4.77",
+  "version": "0.4.78",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.77.zip",
-  "sha256": "a080da750fb2c1a9efe67ce2fdc67a4c75a9eadb3dda0a9a7bf1431f5a02af9d",
-  "notes": "Solo POV reads: a player whose name could not be read (shown as 'Player 5') now gets their kills and deaths; the second kill-feed pass no longer mistakes a row sliding in for a death; stopping a read while it looks for the HUD now really stops it.",
-  "signature": "Eji3lgTydu9pr5k2ex9gv+97+gp3zqfvqHuzdemdde8pic8s3VVhBcKzI79AasVKzO+wTpKzscAu7C24ROsRAg=="
+  "zip": "r6-scout-update-0.4.78.zip",
+  "sha256": "ba16992555cbb85c4309c2aea777d876baf8cc0a88fd9149c8fb78a7fe789cf2",
+  "notes": "Solo POV reads: a death mark on the top bar must stay for about a second before it counts (a flash had made a death that never happened).",
+  "signature": "8sN4C9/hGysIckWfRcDLAZbgL1fYSQPvaXOiy934SUVCsUPVB6SvTIBlKRXhUAVV4ShW9lTDCqyFrs0QM+E+CA=="
 }
