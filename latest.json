@@ -1,8 +1,8 @@
 {
-  "version": "0.4.84",
+  "version": "0.4.85",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.84.zip",
-  "sha256": "2e9bae5c8e239e84033f1c3d3895ee9b811d31c69f14cef0700d5e0febc6f746",
-  "notes": "PP drones hunted: the 0 on the drone counter is now read (it had been blank or misread as 2). Entry, plant and round-end times match the game clock (rounded up).",
-  "signature": "g2nFsP2fiBf4EJ+So4Jzhz6d/XBPDgm8Dsy6n8XdYdWNA0i/cdPE6rKGItsf0NBFeujA6Z2xbw15zHo/SHKQDg=="
+  "zip": "r6-scout-update-0.4.85.zip",
+  "sha256": "12c7f218b3f134940c414de8399b285dbc0de50e6085bdd6c7548ed2863c5188",
+  "notes": "Ban Impact: Events picker and From/To dates, like Team Data. Op Ban Data: Copy PNG for its graphs, with the dark/light choice.",
+  "signature": "2dHNnuDUIaOUOqSqdp3yhmgxhXC67EBM6UOzpVSCXCArIt0LXAfbM1yUOPQD7eJJHgc8SemXbQhNF4w43P1RAQ=="
 }
