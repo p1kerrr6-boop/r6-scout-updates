@@ -1,8 +1,8 @@
 {
-  "version": "0.4.87",
+  "version": "0.4.88",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.87.zip",
-  "sha256": "7e51e5be9e2a6d7f9335da655d0e94070002b873ac9525a6d09b4a132d8c5f06",
-  "notes": "VOD Reader page redesigned: start, reading, result and settings.",
-  "signature": "QJRrJTGkSLLEJ/Oc0bBiteUre6qOht55YHl4sFAHq9lHZjCaZDQNRR7c/CXwtAzRk+1nFOm20Mn0KXBn6nsrCg=="
+  "zip": "r6-scout-update-0.4.88.zip",
+  "sha256": "6480dbd0cf30d5762e8e4cfc52c646522cc9f03ec233d5a71c59c6babf1b12ff",
+  "notes": "The LP tag is gone from the Team Data tab: the Liquipedia check now shows beside Powered by Liquipedia on the External Dashboard (hover it for the details).",
+  "signature": "C2H93BaFOXfMRrfEGvi91solj681L+iEgZ+dMItJCf38Xhw5A3kpSDoGZHIBvOiyQIVgeNoun8BQdurSy98zBA=="
 }
