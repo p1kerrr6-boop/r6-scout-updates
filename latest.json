@@ -1,8 +1,8 @@
 {
-  "version": "0.4.78",
+  "version": "0.4.79",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.78.zip",
-  "sha256": "ba16992555cbb85c4309c2aea777d876baf8cc0a88fd9149c8fb78a7fe789cf2",
-  "notes": "Solo POV reads: a death mark on the top bar must stay for about a second before it counts (a flash had made a death that never happened).",
-  "signature": "8sN4C9/hGysIckWfRcDLAZbgL1fYSQPvaXOiy934SUVCsUPVB6SvTIBlKRXhUAVV4ShW9lTDCqyFrs0QM+E+CA=="
+  "zip": "r6-scout-update-0.4.79.zip",
+  "sha256": "2a2429a25e5060e0f937658651b7a4ef0b9824136ff15c47664e4762a4a36dd6",
+  "notes": "Solo POV reads: a kill in the last instant of a round (after the top bar is gone, still on the kill feed) is now counted.",
+  "signature": "vsgPD8mrp2/HUfjvPxbeaH0TNpHrdmB3e1Kot26AsO/k4/VuoR7ymqlZp95PPl6R/BaYdbfoTc5YpPMniX9xDw=="
 }
