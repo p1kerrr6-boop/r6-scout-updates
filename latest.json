@@ -1,8 +1,8 @@
 {
-  "version": "0.4.85",
+  "version": "0.4.86",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.85.zip",
-  "sha256": "12c7f218b3f134940c414de8399b285dbc0de50e6085bdd6c7548ed2863c5188",
-  "notes": "Ban Impact: Events picker and From/To dates, like Team Data. Op Ban Data: Copy PNG for its graphs, with the dark/light choice.",
-  "signature": "2dHNnuDUIaOUOqSqdp3yhmgxhXC67EBM6UOzpVSCXCArIt0LXAfbM1yUOPQD7eJJHgc8SemXbQhNF4w43P1RAQ=="
+  "zip": "r6-scout-update-0.4.86.zip",
+  "sha256": "105fc528f9b38fd069aa51b913f96cf2ad2c062f3ffe6f2c1adb1825dbdbf35e",
+  "notes": "Attack bombsite: the reader no longer stops looking for the BOMBS FOUND message when it sees something that only looks like it (the operator pick screen).",
+  "signature": "UuRRC1unguIrzb9W32a6/qPTgLIaOsQJLXQpFgcm20OTbw7lMPyxKK5KLhiRlWMrEOWfID2LcrHglbXHt2RYCw=="
 }
