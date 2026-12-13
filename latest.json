@@ -1,8 +1,8 @@
 {
-  "version": "0.4.86",
+  "version": "0.4.87",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.86.zip",
-  "sha256": "105fc528f9b38fd069aa51b913f96cf2ad2c062f3ffe6f2c1adb1825dbdbf35e",
-  "notes": "Attack bombsite: the reader no longer stops looking for the BOMBS FOUND message when it sees something that only looks like it (the operator pick screen).",
-  "signature": "UuRRC1unguIrzb9W32a6/qPTgLIaOsQJLXQpFgcm20OTbw7lMPyxKK5KLhiRlWMrEOWfID2LcrHglbXHt2RYCw=="
+  "zip": "r6-scout-update-0.4.87.zip",
+  "sha256": "7e51e5be9e2a6d7f9335da655d0e94070002b873ac9525a6d09b4a132d8c5f06",
+  "notes": "VOD Reader page redesigned: start, reading, result and settings.",
+  "signature": "QJRrJTGkSLLEJ/Oc0bBiteUre6qOht55YHl4sFAHq9lHZjCaZDQNRR7c/CXwtAzRk+1nFOm20Mn0KXBn6nsrCg=="
 }
