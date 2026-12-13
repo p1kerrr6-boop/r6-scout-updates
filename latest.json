@@ -1,8 +1,8 @@
 {
-  "version": "0.4.90",
+  "version": "0.4.91",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.90.zip",
-  "sha256": "e81f61280e34214bbb070ac788b917314b43c7318741e893f2c2f61f75555906",
-  "notes": "Bug fixes: Scouting no longer stops drawing maps when a round has no map; an empty 'round' from before the first game is no longer added to a solo read (it went into the sheet as a blank row); the read's ban count is right; the update prompt warns when a VOD read is running; the Team Data log no longer grows forever; 'map unknown' instead of 'undefined'; the reading card no longer says the sheet when none is connected.",
-  "signature": "MWs59dCshZH7kqKUzFnWAESaNLLBkNPsCXSn3MKIj787dxWWiRMkyT+ZDL6ua4Zq/MjjPjKZD/idlqr5L7nNBQ=="
+  "zip": "r6-scout-update-0.4.91.zip",
+  "sha256": "1ffb25778acf7863c22809e84dda17930ef91712e01fc3365d622e69499aa284",
+  "notes": "Who planted is now filled on solo POV reads: the reader follows the yellow defuser mark on the top bar and takes the player who carried it into the plant (blank when it changed hands in the last seconds). New reads only.",
+  "signature": "MJ6hLVM2NuoFT0IfAIyGRe/di+A+xV13Y/rK2SI/pUorjrDpj8ry7RlYLOkd/Ahy2vttmLF/QwKijfoNfS7NAA=="
 }
