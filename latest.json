@@ -1,8 +1,8 @@
 {
-  "version": "0.4.79",
+  "version": "0.4.80",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.79.zip",
-  "sha256": "2a2429a25e5060e0f937658651b7a4ef0b9824136ff15c47664e4762a4a36dd6",
-  "notes": "Solo POV reads: a kill in the last instant of a round (after the top bar is gone, still on the kill feed) is now counted.",
-  "signature": "vsgPD8mrp2/HUfjvPxbeaH0TNpHrdmB3e1Kot26AsO/k4/VuoR7ymqlZp95PPl6R/BaYdbfoTc5YpPMniX9xDw=="
+  "zip": "r6-scout-update-0.4.80.zip",
+  "sha256": "9ae5fdfb5fd3199487c7b4b64982883b4d2a6f67267e2468020c8aa2e64c8a3a",
+  "notes": "Solo POV reads: a death seen only on the top bar is no longer swallowed by a kill-feed death 10 seconds earlier.",
+  "signature": "vJ3dL+ue1G2SdDt+kk0rUmXQGkh2bt7aI3N/2P3tm2XG0PFArEo4LOG2phpvXBwEKvWPHaxAR4KUW4UmI7EwAw=="
 }
