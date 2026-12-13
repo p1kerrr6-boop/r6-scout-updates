@@ -1,8 +1,8 @@
 {
-  "version": "0.4.82",
+  "version": "0.4.83",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.82.zip",
-  "sha256": "cbbcfd1169ea9b4547361ebc6543b8ccd501ed3d7d900a62a25c680b9cdc51ab",
-  "notes": "Solo POV reads: trades and refrags are now found by matching the killer's name to the enemy who died next (some were missed before).",
-  "signature": "DJ9ggbxY+1PIyEEhG/gmCRSvhPeO03sCkt8LezJdVoNmRMElzGhmuUjnOny3J3eVd5FFlm++lzPsD+qJFTE4AA=="
+  "zip": "r6-scout-update-0.4.83.zip",
+  "sha256": "f312a1c8b1a1e55fbb0df43c7b6ae59b6222560c04f765a26925ac0da9d8dfae",
+  "notes": "Our operators now filled for almost every player (the tile order of each half, checked against the spectator cards). Plant time and time left written like the sheet (1:22 as 122). Entry time from the first kill-feed line.",
+  "signature": "mpi388DDvwHUsKXPTzLJ9UefhXo+C3/cnMQ/H8tTAdv+LVwBZ4bVhxNYft4UP1xrUulNwiX9Gfr6+dY+TzFZBQ=="
 }
