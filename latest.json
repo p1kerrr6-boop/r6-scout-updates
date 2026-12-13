@@ -1,8 +1,8 @@
 {
-  "version": "0.4.83",
+  "version": "0.4.84",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.83.zip",
-  "sha256": "f312a1c8b1a1e55fbb0df43c7b6ae59b6222560c04f765a26925ac0da9d8dfae",
-  "notes": "Our operators now filled for almost every player (the tile order of each half, checked against the spectator cards). Plant time and time left written like the sheet (1:22 as 122). Entry time from the first kill-feed line.",
-  "signature": "mpi388DDvwHUsKXPTzLJ9UefhXo+C3/cnMQ/H8tTAdv+LVwBZ4bVhxNYft4UP1xrUulNwiX9Gfr6+dY+TzFZBQ=="
+  "zip": "r6-scout-update-0.4.84.zip",
+  "sha256": "2e9bae5c8e239e84033f1c3d3895ee9b811d31c69f14cef0700d5e0febc6f746",
+  "notes": "PP drones hunted: the 0 on the drone counter is now read (it had been blank or misread as 2). Entry, plant and round-end times match the game clock (rounded up).",
+  "signature": "g2nFsP2fiBf4EJ+So4Jzhz6d/XBPDgm8Dsy6n8XdYdWNA0i/cdPE6rKGItsf0NBFeujA6Z2xbw15zHo/SHKQDg=="
 }
