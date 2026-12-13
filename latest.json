@@ -1,8 +1,8 @@
 {
-  "version": "0.4.80",
+  "version": "0.4.81",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.80.zip",
-  "sha256": "9ae5fdfb5fd3199487c7b4b64982883b4d2a6f67267e2468020c8aa2e64c8a3a",
-  "notes": "Solo POV reads: a death seen only on the top bar is no longer swallowed by a kill-feed death 10 seconds earlier.",
-  "signature": "vJ3dL+ue1G2SdDt+kk0rUmXQGkh2bt7aI3N/2P3tm2XG0PFArEo4LOG2phpvXBwEKvWPHaxAR4KUW4UmI7EwAw=="
+  "zip": "r6-scout-update-0.4.81.zip",
+  "sha256": "99bd0a6d4f1c8719e54742af875172a05990b134ff618de86aaf04cd0dd3244d",
+  "notes": "Solo POV reads: fewer false deaths from the top bar (a bright sky under the tiles); a death time uses the kill feed when the top bar's mark came late; the second kill-feed pass looks only for the names of the game being read (faster).",
+  "signature": "REcyNYjRT6qvvSu7fwSKsKAp0G2sHjPSenV2OgK8bnB0LK7HxhVDbGw1k/M054oYSEiaPwEVShYYaSTT2YrrBg=="
 }
