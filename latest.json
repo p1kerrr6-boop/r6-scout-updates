@@ -1,8 +1,8 @@
 {
-  "version": "0.5.4",
+  "version": "0.5.5",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.5.4.zip",
-  "sha256": "4d60b9a9a0e353580718724fb5f5cbc6b940f428f957d6b0456cc35442d7e567",
-  "notes": "Accuracy fixes: on Match day a map now ends at 8 in overtime (an 8-7 finish was not counted as the end of the map) and overtime match points are called. In Our scrims a VOD read of a game that is already in the sheet, or the same VOD read twice, is now left out as a whole game, so a round the reader got differently from the sheet can never be counted twice.",
-  "signature": "gKhGBvz+4lX5zsH1X5GTeNEUdqxR+sYWPkhGcerXQwYif3mXVFlanhdzdvEYCZz/vClul0BqY9xmsdVuZTfYAw=="
+  "zip": "r6-scout-update-0.5.5.zip",
+  "sha256": "069238241265bb381cce6c72740f9ac7122870eb9ffa7b65c77a1e69bf1cc56c",
+  "notes": "Settings has more: 7 themes (5 dark, 2 light) and a light mode that can follow Windows, Compact layout, Reduced motion. VOD reading: Eco (low priority, the game stays smooth), Balanced or Fast with up to 3 reads at once. Stream overlay: a see-through OBS scoreboard live from Match day, as a bar or a corner card.",
+  "signature": "2FbySgobfLTRK3U4E0ZlzP0TTWLwESGEIrzA+5bsVcqtJisSDcEBdLw6z2b8bd2z9nuufAPgAfi/nDJIp0S6Aw=="
 }
