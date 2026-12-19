@@ -1,8 +1,8 @@
 {
-  "version": "0.4.91",
+  "version": "0.4.92",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.91.zip",
-  "sha256": "1ffb25778acf7863c22809e84dda17930ef91712e01fc3365d622e69499aa284",
-  "notes": "Who planted is now filled on solo POV reads: the reader follows the yellow defuser mark on the top bar and takes the player who carried it into the plant (blank when it changed hands in the last seconds). New reads only.",
-  "signature": "MJ6hLVM2NuoFT0IfAIyGRe/di+A+xV13Y/rK2SI/pUorjrDpj8ry7RlYLOkd/Ahy2vttmLF/QwKijfoNfS7NAA=="
+  "zip": "r6-scout-update-0.4.92.zip",
+  "sha256": "51dcc44317e5b0dab52ec7aca4c44db82d526d545673e7421d939c5c1e5ff37d",
+  "notes": "Map Lab (new page under Prepare): draw, arrows, operator icons and notes on every floor plan, hatches shown, setups saved by name, save as PNG; works from a phone or tablet too. Match prep: new Head to head page, our attack against their defence and our defence against their attack, map by map. Scrim report: tick several reads and see them together plus a trend per read. Fill the gaps: each read lists the cells it left blank, with the choices and a still of the video. Back up button (top right): one .zip of everything R6 Prep keeps. A VOD read that was running when R6 Prep closed now starts again by itself.",
+  "signature": "eKvXL6h5XdUWaHAFS5kb1h4Zm2W1ssKqU4LST9Rp7VL/ghjeoJwzpfv5jLHAdusAcBznJ9nfHz2Q91jfC1HhCQ=="
 }
