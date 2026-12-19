@@ -1,8 +1,8 @@
 {
-  "version": "0.5.1",
+  "version": "0.5.2",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.5.1.zip",
-  "sha256": "feff8fc4fa668c7bfcc399655b68656a43b889a02d17a4884cdb702c143e1afb",
-  "notes": "Our scrims: Export .xlsx (dashboard, games, weekly, playbook, league notes and every round in the sheet's INPUT layout), + Add a game for a game with no VOD read, and League notes (bring in the sheet's EML/LCQ tab: their strat, operators and notes for every official round). Counter plans: named stages on the round clock, drag a step along its lane to change its time, ghost lines for the last 15 seconds, and Send each player his part (one picture each). My part on the phone: step through your jobs with the map zoomed on you, who is next to you and what comes next, a quick drill on your jobs, and save your part as a picture. 3D: click any spot to see what is open from there and who of ours is in view, and show where the opponent gets kills and dies on each floor from their replays.",
-  "signature": "y3GmXdjIU2lqYjz8k68ersgD0njAEAOFIyIqMrbMZV+bQKIKtVZtH0//cUIDuVGPpyoTULG/xzwsPqnLeKGbBw=="
+  "zip": "r6-scout-update-0.5.2.zip",
+  "sha256": "9098777c6c2b7a88ba82683a09b32a58eb561a2614e2bd973a4dd6dbe1d20de3",
+  "notes": "Edge map: where we are favoured (expected rounds in a 12-round map, ours minus theirs), and site by site on any map: how often they attack each site and how they hold it, against how we attack and hold it, with Target and Warning calls, their read on that map, where they crack, and our official games against them. Opponent overview: the 60-second read, Watch first (their rounds in your saved VOD reads, opening the video at that second), bans split into attackers and defenders with the bans that hurt them, and Read their VODs / Build the deck. New Team notes (Our team): post a note to everyone or one player; players see it in My part on their phones (same Wi-Fi) and tap Got it, and you see who has read it. VOD Reader in the sidebar shows how many reads are running.",
+  "signature": "PmM+N2ZIqZy3rIjVxe+IdQKLHztsxyBoW38FX+daJJzrg2Mjzwl32Ywh3D1cy197y/TdHgbhTrOD73qx84xJBQ=="
 }
