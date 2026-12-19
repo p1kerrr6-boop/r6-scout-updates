@@ -1,8 +1,8 @@
 {
-  "version": "0.5.6",
+  "version": "0.5.7",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.5.6.zip",
-  "sha256": "5ac990c52643b872984d453002296e97e9e311957a7e82f26f101e3e97c7b3a1",
-  "notes": "Tidier top bar: Preparing for now sits at the top of the sidebar, and the Settings button is gone from the top (Settings is in the sidebar). The gaps count no longer shows twice.",
-  "signature": "yeFO33DY0tHR1KGlsagRhCRb+h1p6vz/ed9798B4ZS86SU3/TfutfJr0nwiD/1grShfNnKR3Qq2mMCpBXJzRAA=="
+  "zip": "r6-scout-update-0.5.7.zip",
+  "sha256": "13080b03227bd4be3fa8dd0401b2da03be07f3602c4b840bd71ddbc7c0393fb3",
+  "notes": "Ask R6 Prep: the new button bottom right. Ask about a team, a map or our scrims, typed or out loud (Ctrl + Space, Windows voice typing): how they attack, what beats it, who beats them, who is better on a map, bans, weak spots. Answers come from your replays, scrims and Liquipedia, with how many rounds they come from. Continue in Claude opens the Claude desktop app with your question. Settings › AI assistant connects Claude to R6 Prep (read only unless you allow notes).",
+  "signature": "DPIkL6lrub9sjReFV5/zUoukpU5RyEOKqePxDpcCbX1paHcDMoCy67mR65zhuqe6ZrDaeyVwm23pR1AWSbUeBw=="
 }
