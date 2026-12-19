@@ -1,8 +1,8 @@
 {
-  "version": "0.4.96",
+  "version": "0.4.97",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.96.zip",
-  "sha256": "02837963ef65fbc3606924d75423d4ea4be5da21864789a4ef118cefaba3b674",
-  "notes": "Search everything with Ctrl+K: teams, your VOD reads, Map Lab setups, playlists and every page. New Match day page (Game day): live score and side, one tap per round (W won / L lost), the site, how it ended and the plan, timeouts left, and calls as the match goes (lost 3 in a row, the same site again, match point), with their sites from their replays and your best plans for that map and side from Our scrims; a finished map can go into Our scrims. Our scrims: new Players page (K/D week by week, opening duels, best and weakest maps, operators, and the role their numbers show). VOD Reader: report card (how much of each sheet column the reader fills, and what has been checked against the video), and overnight reading in its settings (a channel, playlist or recordings folder: new VODs are read on their own, overnight if you want).",
-  "signature": "Xvg3sgc2ZPq3odYBr8B2i0l13HADuBPziFQ/frjbF0wWsFLlsJJVMS5rEwebD358zlX373r+fq+uCXm9oAbJCA=="
+  "zip": "r6-scout-update-0.4.97.zip",
+  "sha256": "8b8e4b8d2e841866b2537487f1f21225083e7c96dd5e1018b2768f4a33048448",
+  "notes": "New Opponent › Overview: everything we know about the team you are preparing for on one page (map pool and our edge, the operators they ban, what their replays cover, what changed lately, our counter plans), each opening its full screen. Edge map in Match prep: every map, our scrims against their Liquipedia results, with how sure and what to pick and ban. Opponent alerts (top bar): new matches, squad changes, first picks of a map and a new most-banned map, checked every 6 hours. Map Lab: counter plans on the round clock (each player's moves and jobs by time, calls, and if-they branches; press play to watch the round), and they go into the deck. My part: each player opens /mine.html on their phone and sees just their jobs and their scrim form. Fixed: the Note tool in Map Lab did nothing in the desktop app.",
+  "signature": "IW1CBIZduTw7vKDC/604N6DatAWCyMFnSbZEHlV6usuhtum2BPIetfGZrtSRCZQghLHFzIgBMGQ7+yc7xjn+Cg=="
 }
