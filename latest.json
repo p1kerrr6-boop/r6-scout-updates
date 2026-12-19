@@ -1,8 +1,8 @@
 {
-  "version": "0.4.97",
+  "version": "0.4.98",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.97.zip",
-  "sha256": "8b8e4b8d2e841866b2537487f1f21225083e7c96dd5e1018b2768f4a33048448",
-  "notes": "New Opponent › Overview: everything we know about the team you are preparing for on one page (map pool and our edge, the operators they ban, what their replays cover, what changed lately, our counter plans), each opening its full screen. Edge map in Match prep: every map, our scrims against their Liquipedia results, with how sure and what to pick and ban. Opponent alerts (top bar): new matches, squad changes, first picks of a map and a new most-banned map, checked every 6 hours. Map Lab: counter plans on the round clock (each player's moves and jobs by time, calls, and if-they branches; press play to watch the round), and they go into the deck. My part: each player opens /mine.html on their phone and sees just their jobs and their scrim form. Fixed: the Note tool in Map Lab did nothing in the desktop app.",
-  "signature": "IW1CBIZduTw7vKDC/604N6DatAWCyMFnSbZEHlV6usuhtum2BPIetfGZrtSRCZQghLHFzIgBMGQ7+yc7xjn+Cg=="
+  "zip": "r6-scout-update-0.4.98.zip",
+  "sha256": "75a9cc46b8713e079db5fefb680f1a352319e69e53bd5e4e9fe930fc93a1b4fa",
+  "notes": "One Opponent area, as the new layout promised: the sidebar has a single Opponent entry, and a strip at the top holds everything about them: Overview, How they play (Scouting), Predictability, Positions, Bans (Ban Impact plus Team Data's Op ban data, Op ban leaders, Ban compare and Ban select) and Team Data. The app now opens on Opponent and comes back to the screen you were on.",
+  "signature": "hzqrF2thz3uwzFT7u+DhyvHviIuhD5YD172V+v8mqX6lI0uK+pdUBno7ugGD2xejJYG9w7cYZ8A5qMP4bXvbAQ=="
 }
