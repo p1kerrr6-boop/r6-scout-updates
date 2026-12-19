@@ -1,8 +1,8 @@
 {
-  "version": "0.4.94",
+  "version": "0.4.95",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.94.zip",
-  "sha256": "a7b97255ed8fcd49306908decf50980086c646e7fedfa8c5bdef95dfdb6fe8a5",
-  "notes": "New layout: the sidebar is grouped the way you prep (Opponent, Game day, Review, Data in) and everything you set up once is on one Settings page (Google Sheet, Team Data, phone access, Back up, replays). New 'Preparing for' bar at the top: pick the next opponent and the match day once, and Scouting, Match prep, Predictability and Player Positions open on that team, with how many days are left and how much data you have on them. Jump to the moment: every round of a VOD read has a ▶ that opens the YouTube or Twitch video a few seconds before that round starts.",
-  "signature": "/6YUI2CSh8K0/3w23dgIqb4Dc8X/chlCuyMDvbp4GLA+2Zu6PkeRdYCGDAaOEuhJOMgJwIuxxYy39U5AdTwtDg=="
+  "zip": "r6-scout-update-0.4.95.zip",
+  "sha256": "b249e0886779e85269ba1bf386d67d57a18af209d30a78b86a7def1ae369ce37",
+  "notes": "Our scrims (new, under Our team): your Google Sheet inside the app. Bring in the INPUT tab once (File > Download > .csv, or copy and paste the tab) and every saved VOD read of your games joins on its own, with no round counted twice. Dashboard: maps won/lost/drawn, attack and defence, after we plant and after they plant, what the numbers say (leaks, each with how sure it is), players against all your scrims, and a playbook check of every strat you named. Also Games, Weekly and Playbook pages, with the sheet's filters (match type, side, dates, map, opponent, tier).",
+  "signature": "ete1EynQqViHIWaP8hOJiyH/Fb1BL12uMI3AXr3HXNcq6g7G+I13X0JHcjMksurQdYidpCRsFFGBnXAQhMgaBQ=="
 }
