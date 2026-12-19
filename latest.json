@@ -1,8 +1,8 @@
 {
-  "version": "0.4.93",
+  "version": "0.4.94",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.93.zip",
-  "sha256": "684f19943b01a4bc2ad7d9a91bb4788e0fc01f3ab2c5244e9c8c29149da92675",
-  "notes": "Smoother everywhere. VOD reads now run in their own thread, so the window no longer freezes or jolts while a read is going (the 8-second freeze at the start of every read is gone too). The VOD Reader opens straight away: the list of past reads is remembered instead of opening every saved read (about 330 MB) each time. Team Data's log no longer passes through the window's thread. A speed log (speed.log) now notes any freeze over a quarter of a second, so anything still slow can be found and fixed. Fixed: an empty 'pending' entry could show in Recent reads.",
-  "signature": "nyuXBgv56wcB9CGCTc2S0Nonlor+jHFKMJppbiG2Lc81auJ6Ri/viHHb7J4vFTbRvtCHJAQgvDM1BsbV9JHWAA=="
+  "zip": "r6-scout-update-0.4.94.zip",
+  "sha256": "a7b97255ed8fcd49306908decf50980086c646e7fedfa8c5bdef95dfdb6fe8a5",
+  "notes": "New layout: the sidebar is grouped the way you prep (Opponent, Game day, Review, Data in) and everything you set up once is on one Settings page (Google Sheet, Team Data, phone access, Back up, replays). New 'Preparing for' bar at the top: pick the next opponent and the match day once, and Scouting, Match prep, Predictability and Player Positions open on that team, with how many days are left and how much data you have on them. Jump to the moment: every round of a VOD read has a ▶ that opens the YouTube or Twitch video a few seconds before that round starts.",
+  "signature": "/6YUI2CSh8K0/3w23dgIqb4Dc8X/chlCuyMDvbp4GLA+2Zu6PkeRdYCGDAaOEuhJOMgJwIuxxYy39U5AdTwtDg=="
 }
