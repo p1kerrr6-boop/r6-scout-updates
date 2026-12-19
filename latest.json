@@ -1,8 +1,8 @@
 {
-  "version": "0.5.2",
+  "version": "0.5.3",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.5.2.zip",
-  "sha256": "9098777c6c2b7a88ba82683a09b32a58eb561a2614e2bd973a4dd6dbe1d20de3",
-  "notes": "Edge map: where we are favoured (expected rounds in a 12-round map, ours minus theirs), and site by site on any map: how often they attack each site and how they hold it, against how we attack and hold it, with Target and Warning calls, their read on that map, where they crack, and our official games against them. Opponent overview: the 60-second read, Watch first (their rounds in your saved VOD reads, opening the video at that second), bans split into attackers and defenders with the bans that hurt them, and Read their VODs / Build the deck. New Team notes (Our team): post a note to everyone or one player; players see it in My part on their phones (same Wi-Fi) and tap Got it, and you see who has read it. VOD Reader in the sidebar shows how many reads are running.",
-  "signature": "PmM+N2ZIqZy3rIjVxe+IdQKLHztsxyBoW38FX+daJJzrg2Mjzwl32Ywh3D1cy197y/TdHgbhTrOD73qx84xJBQ=="
+  "zip": "r6-scout-update-0.5.3.zip",
+  "sha256": "d3898e061ec95350023b0b934f877dbdd744e0f0cc2f84eb91809af64996a5d6",
+  "notes": "Map Lab: play one of their real replay rounds against your counter plan on the same clock, in 2D and 3D (their players as orange markers, with trails and deaths). Opponent overview: Prepare overnight queues their latest match VODs from Liquipedia for the VOD reader tonight (never sent to the sheet), and Make a reel cuts around 22 seconds of up to 12 of their rounds into one video to watch in the app. Match day: a live veto (tap each ban and pick; our best move and what they usually do) and What they do next (their likely site after they won or lost the last round, or the site they hold worst). VOD Reader: comms review: add your team's voice recording to a read, line it up once and play each round's comms. Our scrims: Practice plan: next week's drills from your weakest numbers, with progress against where each started.",
+  "signature": "7IMG7bZh4bAY9PJ7agwKFX8XghJHhKYU9KwVk1nYX/tQIivz4xZg3QhoX2CjTc3usJ3jnUdTWERvpsMLw5Q0CA=="
 }
