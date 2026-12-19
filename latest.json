@@ -1,8 +1,8 @@
 {
-  "version": "0.4.92",
+  "version": "0.4.93",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.4.92.zip",
-  "sha256": "51dcc44317e5b0dab52ec7aca4c44db82d526d545673e7421d939c5c1e5ff37d",
-  "notes": "Map Lab (new page under Prepare): draw, arrows, operator icons and notes on every floor plan, hatches shown, setups saved by name, save as PNG; works from a phone or tablet too. Match prep: new Head to head page, our attack against their defence and our defence against their attack, map by map. Scrim report: tick several reads and see them together plus a trend per read. Fill the gaps: each read lists the cells it left blank, with the choices and a still of the video. Back up button (top right): one .zip of everything R6 Prep keeps. A VOD read that was running when R6 Prep closed now starts again by itself.",
-  "signature": "eKvXL6h5XdUWaHAFS5kb1h4Zm2W1ssKqU4LST9Rp7VL/ghjeoJwzpfv5jLHAdusAcBznJ9nfHz2Q91jfC1HhCQ=="
+  "zip": "r6-scout-update-0.4.93.zip",
+  "sha256": "684f19943b01a4bc2ad7d9a91bb4788e0fc01f3ab2c5244e9c8c29149da92675",
+  "notes": "Smoother everywhere. VOD reads now run in their own thread, so the window no longer freezes or jolts while a read is going (the 8-second freeze at the start of every read is gone too). The VOD Reader opens straight away: the list of past reads is remembered instead of opening every saved read (about 330 MB) each time. Team Data's log no longer passes through the window's thread. A speed log (speed.log) now notes any freeze over a quarter of a second, so anything still slow can be found and fixed. Fixed: an empty 'pending' entry could show in Recent reads.",
+  "signature": "nyuXBgv56wcB9CGCTc2S0Nonlor+jHFKMJppbiG2Lc81auJ6Ri/viHHb7J4vFTbRvtCHJAQgvDM1BsbV9JHWAA=="
 }
