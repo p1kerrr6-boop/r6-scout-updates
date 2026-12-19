@@ -1,8 +1,8 @@
 {
-  "version": "0.5.0",
+  "version": "0.5.1",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.5.0.zip",
-  "sha256": "62670a7520d1551644b1a53a7785d7e3d691591519348066b60e8c591411bb2f",
-  "notes": "Map Lab in 3D, from our own model: press 3D to see the map with every floor at its real height, walls built from the floor plans, everything you drew and the counter plan's players moving on the round clock. Show all floors, one floor, or pull the floors apart. Counter plans now grade themselves: pick a Map Lab plan as the plan on Match day (or use its name as the strat in scrims) and its record shows in Map Lab and on the Opponent overview. Coverage check: the Opponent overview shows how much we know about them map by map (replays and Liquipedia) and the gaps to fill before the match, and the top bar counts the gaps.",
-  "signature": "Fx+uMB2zP+WtpHDVbY6OG5BbK2YKsYLi86wKOlNyIxYAxmjPZ+WYq06M56viBx5vXUArqZ6SSh9ctlnvEasNBw=="
+  "zip": "r6-scout-update-0.5.1.zip",
+  "sha256": "feff8fc4fa668c7bfcc399655b68656a43b889a02d17a4884cdb702c143e1afb",
+  "notes": "Our scrims: Export .xlsx (dashboard, games, weekly, playbook, league notes and every round in the sheet's INPUT layout), + Add a game for a game with no VOD read, and League notes (bring in the sheet's EML/LCQ tab: their strat, operators and notes for every official round). Counter plans: named stages on the round clock, drag a step along its lane to change its time, ghost lines for the last 15 seconds, and Send each player his part (one picture each). My part on the phone: step through your jobs with the map zoomed on you, who is next to you and what comes next, a quick drill on your jobs, and save your part as a picture. 3D: click any spot to see what is open from there and who of ours is in view, and show where the opponent gets kills and dies on each floor from their replays.",
+  "signature": "y3GmXdjIU2lqYjz8k68ersgD0njAEAOFIyIqMrbMZV+bQKIKtVZtH0//cUIDuVGPpyoTULG/xzwsPqnLeKGbBw=="
 }
