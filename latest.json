@@ -1,8 +1,8 @@
 {
-  "version": "0.6.4",
+  "version": "0.6.5",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.4.zip",
-  "sha256": "758d3e26326306bf8291faf5d178f3be8036003ed77bba3b323b5243919fbfc8",
-  "notes": "New: Ban simulator (Match prep, and a button on the Opponent page next to Edge map). It plays the map veto through for Best of 1 or Best of 3, or your own steps from Map veto: their bans and picks come from their Liquipedia matches (which map, in which ban slot), ours look ahead to where the veto ends. Change any step and the rest follows. It also lists what each of our first moves leads to, and Copy to Mock veto puts the result on the Map veto page.",
-  "signature": "cRmIU8ElJesyvcs9Qm6uyD3UA+CNqMMVhtLPlAt5slEtPX+uWRcANRYcAU300ocfuBvu/RmN2ewhJ9k9Bc5HAQ=="
+  "zip": "r6-scout-update-0.6.5.zip",
+  "sha256": "2890912fc183462b243a0ffb6f431396ac5d29c4319a361053c3eb160e4e2530",
+  "notes": "Match day: a Today against their usual card (their sites this match against their replays, and how they usually hold the sites we hit), calls when they go somewhere more than usual, a one-screen Timeout card (Use one opens it) and a Halftime card after round 6, and the veto advice now comes from the Ban simulator. Our scrims › Players: set goals for each player (K/D, kills a round, opening duels won, deaths a round, deaths traded) and see how they are doing; Weekly shows who is improving and who is slipping. Kills a round now counts only rounds with player numbers filled in. New Our scrims › Calendar: book scrims, and each one shows its result once Our scrims has the games; our record by opponent tier and a tier-balanced win rate.",
+  "signature": "F3LUXOo0mH+73ApZvpXBvLuilfGPKaL1BN89QlBJdPmjrcNBDn3aqFsn9ikqtc6TD7LEpNeOYwKyO25srFcYDg=="
 }
