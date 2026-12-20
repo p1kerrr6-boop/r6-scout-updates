@@ -1,8 +1,8 @@
 {
-  "version": "0.6.3",
+  "version": "0.6.4",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.3.zip",
-  "sha256": "c91b9a709fe881059fe6c8b496034234b4099cbc22de3ed72db99fd085768c65",
-  "notes": "Playbook is now called Stratbook, and every column (map, side, site, strat, run, won, how sure, last run) sorts biggest or smallest first when you click its heading. Our scrims has a Google Sheets button beside Export .xlsx: it copies the tables and opens a new Google Sheet to paste them into. Alerts work like an inbox: opening the list no longer marks everything read; tick alerts to mark them read or unread, or mark all as read. Clicking an alert marks that one read.",
-  "signature": "gbNWzsYi13+TzItnwjm/UjqIZP1ut93jxCG5aaQctKAhSWQ9ZbROU/pmV6UMJ6YGFqGdOq6Tdy95W2+UdkwGAw=="
+  "zip": "r6-scout-update-0.6.4.zip",
+  "sha256": "758d3e26326306bf8291faf5d178f3be8036003ed77bba3b323b5243919fbfc8",
+  "notes": "New: Ban simulator (Match prep, and a button on the Opponent page next to Edge map). It plays the map veto through for Best of 1 or Best of 3, or your own steps from Map veto: their bans and picks come from their Liquipedia matches (which map, in which ban slot), ours look ahead to where the veto ends. Change any step and the rest follows. It also lists what each of our first moves leads to, and Copy to Mock veto puts the result on the Map veto page.",
+  "signature": "cRmIU8ElJesyvcs9Qm6uyD3UA+CNqMMVhtLPlAt5slEtPX+uWRcANRYcAU300ocfuBvu/RmN2ewhJ9k9Bc5HAQ=="
 }
