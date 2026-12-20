@@ -1,8 +1,8 @@
 {
-  "version": "0.5.8",
+  "version": "0.5.9",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.5.8.zip",
-  "sha256": "8c549aff9c11bb6aa3a7cea6e2200dd157b543c4b298e4fbb1dd630abdac68e3",
-  "notes": "Ask R6 Prep has a cleaner look: a plain Ask button and panel in R6 Prep's own style, and it now follows your theme (Settings › Appearance) everywhere: button, top line, bars, listening and loading.",
-  "signature": "5zKYMWlPG15+E77guSyrMwMMClnDZfElzU/sWQSgrpjxgse0bztbcC0M/wKKRpsoxLWIsjssch8C3rpXvSfKAA=="
+  "zip": "r6-scout-update-0.5.9.zip",
+  "sha256": "7f3bf3fcc9fc83d795c9dec2bf1d218d982069dd5d39dc4b7ec65b2121cae83a",
+  "notes": "Our scrims has a new Data page: see what is in it and where it came from (Google Sheet, VOD reads, games added by hand, Match day, league notes), remove any of it or everything, leave VOD reads out, and Undo the last removal. Your Google Sheet and VOD reads are never touched.",
+  "signature": "1GOy+vt/5yXsfepg/cYuCGAGXi5pH+ozfqanbo93+EFrJQ5zCXIx54ME8Y9WNNOmL8aQ4JGne2ErdroRB/GgDA=="
 }
