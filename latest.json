@@ -1,8 +1,8 @@
 {
-  "version": "0.6.5",
+  "version": "0.6.6",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.5.zip",
-  "sha256": "2890912fc183462b243a0ffb6f431396ac5d29c4319a361053c3eb160e4e2530",
-  "notes": "Match day: a Today against their usual card (their sites this match against their replays, and how they usually hold the sites we hit), calls when they go somewhere more than usual, a one-screen Timeout card (Use one opens it) and a Halftime card after round 6, and the veto advice now comes from the Ban simulator. Our scrims › Players: set goals for each player (K/D, kills a round, opening duels won, deaths a round, deaths traded) and see how they are doing; Weekly shows who is improving and who is slipping. Kills a round now counts only rounds with player numbers filled in. New Our scrims › Calendar: book scrims, and each one shows its result once Our scrims has the games; our record by opponent tier and a tier-balanced win rate.",
-  "signature": "F3LUXOo0mH+73ApZvpXBvLuilfGPKaL1BN89QlBJdPmjrcNBDn3aqFsn9ikqtc6TD7LEpNeOYwKyO25srFcYDg=="
+  "zip": "r6-scout-update-0.6.6.zip",
+  "sha256": "d940cd3c2a4ad96a489305219cc54b33587e2b9fdfbcb40ebcf248e8bdb867de",
+  "notes": "Their latest replay: when a new replay of a team you are preparing for comes in, R6 Prep compares it with their earlier ones (a new operator or one they dropped, an attack site they suddenly favour, a different entry player, a new name) and tells you in Alerts; the Opponent page shows it too. New Pack for players button on the Opponent page: the prep for that team as one web page file to send to the players (Discord, WhatsApp, a drive); they open it at home on a phone or PC with nothing to install. It is a copy of how things are when you make it.",
+  "signature": "3y4Mk5vy/nnwgRkIbNc9AqMATVZE24A9R55Q0DmpAhEKAzwHOVQYaEgima8eIISgurXX3xT9oB1rDB8djZ5/Bw=="
 }
