@@ -1,8 +1,8 @@
 {
-  "version": "0.5.9",
+  "version": "0.6.0",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.5.9.zip",
-  "sha256": "7f3bf3fcc9fc83d795c9dec2bf1d218d982069dd5d39dc4b7ec65b2121cae83a",
-  "notes": "Our scrims has a new Data page: see what is in it and where it came from (Google Sheet, VOD reads, games added by hand, Match day, league notes), remove any of it or everything, leave VOD reads out, and Undo the last removal. Your Google Sheet and VOD reads are never touched.",
-  "signature": "1GOy+vt/5yXsfepg/cYuCGAGXi5pH+ozfqanbo93+EFrJQ5zCXIx54ME8Y9WNNOmL8aQ4JGne2ErdroRB/GgDA=="
+  "zip": "r6-scout-update-0.6.0.zip",
+  "sha256": "a5083faf53b62ce4926acb8ea51c27dab7e82b6ba37b122713ad38f36b62ac09",
+  "notes": "Opponent: the Map pool and What we know tables line up neatly under their headings. What changed lately now names each match's event and says whether it was international, regional (and which region) or a qualifier, with dates like 22 Sep 2026.",
+  "signature": "SmIUt5tqZDcxFPhlRyczGiAbR4rNv4mDQRcXD2k0asa2UwTcysCtDvx/4o+lVzg0Z4KyFpxp8Z1PpW4aCdiFBw=="
 }
