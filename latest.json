@@ -1,8 +1,8 @@
 {
-  "version": "0.6.1",
+  "version": "0.6.2",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.1.zip",
-  "sha256": "b3ab1f8496e1e7fdea1d8e96fbe011ca65af808d8735dc563adaacaf0ea4f19e",
-  "notes": "What changed lately lists the newest match first, and says when R6 Prep noticed each change.",
-  "signature": "7hXHa6URtHBmOjU5ZjNc+uYiqXq0/np348pJM6+CzmrkEFOK83VQk2FZb5Vto5+leg43M8a1WuHCAfDH33ngBw=="
+  "zip": "r6-scout-update-0.6.2.zip",
+  "sha256": "cc535bc39e141a67e74883e258ca8d4c6528f6a98522061ffa1d4663cfb5a008",
+  "notes": "Our scrims › More detail is redesigned: a chart of how often we win each round on attack and defence, form by week, numbers on every bar, bans as four ranked lists, and clear bars for man advantage, clutches and how rounds ended. A VOD read of another line-up no longer counts in Our scrims (see Data to count it anyway).",
+  "signature": "9l0J2bXlbfAJp4aO/1alQY8q9XSF/a83Tzi71L6BicgCSeu2O/hbbemV+d4leWT/1EMWzdkvgkz3H7tsiw9SAw=="
 }
