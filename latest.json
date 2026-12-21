@@ -1,8 +1,8 @@
 {
-  "version": "0.6.12",
+  "version": "0.6.13",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.12.zip",
-  "sha256": "ed81be2e620b744a2cf15f47e10aa3f1b180d20ca5a002fdf7e030ef5e014279",
-  "notes": "Calendar fixes from a full bug test. A linked Google Calendar now reads right: repeating events that started long ago (a daily one since years back), events set in another time zone, times across the clock changes, second-Tuesday and last-Friday rules, and single dates you moved or cancelled. Trip or holiday days that run over several days show on each day. Anything typed in Add stays put when the page updates, and changing Scrim to Match keeps the team, tier and maps. Clicking quickly between weeks ends on the right week. If Google Calendar cannot be read, the week says why. Long names wrap on a phone, and Esc closes the form. Also: Ask's \"who beats them\" no longer fails when Team Data is not running.",
-  "signature": "Ppq9NghlZjnQqX7zjTddL++k3DrZuFpl2wIguu4+8aDdoQoP3rJyGa9M41K6UEkXinohJ7B1nYrCR/81wxTBBw=="
+  "zip": "r6-scout-update-0.6.13.zip",
+  "sha256": "e5c3ee74479bb5169a80cdc279d5ba37ce258bb153d4ffc1f9c671352d2b0939",
+  "notes": "Match replays are easy to reach now: a Replays button in the top bar, next to Alerts, shows how many replays in your Input folder are new. Open it, check the team, and press Process: it runs with the same options as Settings (add the rounds to your scout data, prep deck, drone pictures), with progress on the button while it works. The Calendar also tells you when new replays are waiting, with a Process button. Everything is still in Settings › Match replays, and the ticks there are now remembered between launches.",
+  "signature": "O1wzxDpwbdeKcqI3oNIQP29pVRrf8ChYpPd+mvtP0S020sqVR21IvM2yn1aACS8TIIMcKMPqtJ0Ey+hqp+ZhBg=="
 }
