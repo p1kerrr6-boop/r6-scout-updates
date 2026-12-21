@@ -1,8 +1,8 @@
 {
-  "version": "0.6.6",
+  "version": "0.6.7",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.6.zip",
-  "sha256": "d940cd3c2a4ad96a489305219cc54b33587e2b9fdfbcb40ebcf248e8bdb867de",
-  "notes": "Their latest replay: when a new replay of a team you are preparing for comes in, R6 Prep compares it with their earlier ones (a new operator or one they dropped, an attack site they suddenly favour, a different entry player, a new name) and tells you in Alerts; the Opponent page shows it too. New Pack for players button on the Opponent page: the prep for that team as one web page file to send to the players (Discord, WhatsApp, a drive); they open it at home on a phone or PC with nothing to install. It is a copy of how things are when you make it.",
-  "signature": "3y4Mk5vy/nnwgRkIbNc9AqMATVZE24A9R55Q0DmpAhEKAzwHOVQYaEgima8eIISgurXX3xT9oB1rDB8djZ5/Bw=="
+  "zip": "r6-scout-update-0.6.7.zip",
+  "sha256": "2b66797d6498e80c67dd950469ec9acf8d379bcbdadc340e9ca8cfdcece14c94",
+  "notes": "Fixes from a full bug test. Map statistics in the Prep pages no longer wait up to 70 seconds while the Liquipedia event list is still filling in: they answer from the last list straight away. Ask now understands our best and worst maps, questions about one of our players (on a map too), when we play next, player goals and who is improving, and what changed with a team; and its scrims answers count scrims only, matching Our scrims. The calendar and Preparing for only take real dates. Picking the same team as opponent and us in Match prep swaps them instead of showing an error. The Calendar works before the sheet is brought in. Goals name the two weeks they use. Team notes say how players at home get them (Pack for players).",
+  "signature": "TOKtnEbBTCpdaV+Yza0wrfedNQnREodqYRNq8wSWvOWF6QjtMEWz7YZbf2fCNbtOO1Glx3VjxM5FIGMIFiwQBA=="
 }
