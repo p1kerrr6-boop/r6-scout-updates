@@ -1,8 +1,8 @@
 {
-  "version": "0.6.10",
+  "version": "0.6.11",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.10.zip",
-  "sha256": "65079c8389bb1860235c10f42bd82b6f0308854ad392d0cbaca1754084f47d9f",
-  "notes": "Match prep › Map veto › Mock veto: each step's map list only has the maps the steps before it have not used, so the lists get shorter as you go and a map can never be picked twice; if you change an earlier step to a map a later step had, the later one is cleared, and the decider fills in the last map by itself. New Map pictures switch (off unless you turn it on): each step shows its map as a picture, and clicking it opens the maps still left as pictures.",
-  "signature": "5Zf5xwN90bM3DbmmhayX9qg60c2SseuxxBrNWSUs2yuotnp5nzKNlwZ3b/gEo3+Bqdgfqyjf5ta316/IVVWGDQ=="
+  "zip": "r6-scout-update-0.6.11.zip",
+  "sha256": "68c3a2385e2e65059b920b3cfaaae5ac641406ff1150c7b0169d4637f6378c56",
+  "notes": "New Calendar tab, first in the sidebar and the page R6 Prep opens on. The week reads like a front page: the next match (the team you are preparing for, with our best and worst maps and the predicted veto), the seven days with everything booked, last week in scrims, goals on the move and the latest changes; and there is a month view. Add scrims, official matches, practice, VOD reviews or anything else; a scrim or match shows its result once the games are in. Google Calendar: every event has Add to Google Calendar, you can download everything as a calendar file for Google Calendar, Outlook or the Windows Calendar app, and you can link your Google Calendar (its secret iCal address) so its events show in the week and month. The calendar has moved out of Our scrims. Also: in the Round Viewer, Esc with search or Ask open now closes that box instead of ending Watch all.",
+  "signature": "/1X2cW+Q2ACZZVjOS4psWIDOD01tSTIAdQZR3MapbwZfUSle2rqkhnPGLNwbFe4HWEpGBpaCfp4v7bF9Rk4JDg=="
 }
