@@ -1,8 +1,8 @@
 {
-  "version": "0.6.16",
+  "version": "0.6.17",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.16.zip",
-  "sha256": "86e9ec4cf0e3a929f38caf73f4bec875e2f981ea16bac6b75ff1f7fd1a0bc0b4",
-  "notes": "Step 1, Bring games in, now starts with a Match replays page. It shows the replay pipeline as four stages: the replays dropped into your Input folder (how many are new), copying them into Siege so you can watch them in game, processing them (team, what it makes, and progress while it runs), and the results (rounds in your scout data and the Output folder). The full options and log are under it, and they are still in Settings too. The Calendar's first step and the Replays button at the top lead to this page.",
-  "signature": "3SB5clDh+gdJmTXYst9fPKClIIXgXqN34V6US6RkKZj1f1cI13KIcBmTHABmXUusf19aBehiCYrSJWu6mAGyBw=="
+  "zip": "r6-scout-update-0.6.17.zip",
+  "sha256": "f149ce2983b40685843f2f077e2701710e98f5550b3cd6ae7446bd94a1f89a25",
+  "notes": "New Report look, in dark: the menu runs across the top (Home and the six steps), and a step with several pages shows them in a row underneath. Preparing for, Ask and Settings sit in the top bar. Home leads with the next match, the Opponent page reads as a scouting report, and the Round viewer lists the rounds down the left with who won and the site. R6 Prep switches to it once; Settings › Appearance has Report in dark and light, and every other look (with the sidebar) is still there to switch back to.",
+  "signature": "Op3fTnyi0Sb9RTpGHHnr/pUyGNdAjfqnY4Ek6sNMozZZ9iIM8SqYlHJlExkxfFMBYR2diV692w/yKPtUSLiZCw=="
 }
