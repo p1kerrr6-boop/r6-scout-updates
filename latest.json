@@ -1,8 +1,8 @@
 {
-  "version": "0.6.9",
+  "version": "0.6.10",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.9.zip",
-  "sha256": "62027797d12246e430f7fa76dd66dbfd36f2eeebb613a49515df841063c02780",
-  "notes": "Map veto orders now follow the official BLAST R6 2026 rules, as Liquipedia shows them: Bo3 is ban, ban, ban, ban, pick, pick, ban, ban, decider; Bo1 is seven bans and then the second team picks one of the last two maps; Bo5 is ban, ban, pick, pick, ban, ban, pick, pick, decider; and there is a Bo5 grand final (double elimination). This is in Match day, the Ban simulator and the Mock veto. Ask answers much faster: the team you are preparing for has its Liquipedia results loaded ahead, each team is asked from Liquipedia once instead of twice, bans are kept, and if Liquipedia is still slow Ask answers the rest straight away and has that part ready a few seconds later. The minimise, maximise and close buttons now take the colours of your theme. Match prep's pages are tabs like Our scrims, and its boxes, the Round viewer and the veto steps use your theme's colours instead of fixed greys.",
-  "signature": "wV8XT2iw75Wuiuqi+N9mHKOm5NxI2Y1DeWTnlcj1giLb9t6j6jj99mOJ3RT+bSt7MBumL8vf9kiidnfoQPerAA=="
+  "zip": "r6-scout-update-0.6.10.zip",
+  "sha256": "65079c8389bb1860235c10f42bd82b6f0308854ad392d0cbaca1754084f47d9f",
+  "notes": "Match prep › Map veto › Mock veto: each step's map list only has the maps the steps before it have not used, so the lists get shorter as you go and a map can never be picked twice; if you change an earlier step to a map a later step had, the later one is cleared, and the decider fills in the last map by itself. New Map pictures switch (off unless you turn it on): each step shows its map as a picture, and clicking it opens the maps still left as pictures.",
+  "signature": "5Zf5xwN90bM3DbmmhayX9qg60c2SseuxxBrNWSUs2yuotnp5nzKNlwZ3b/gEo3+Bqdgfqyjf5ta316/IVVWGDQ=="
 }
