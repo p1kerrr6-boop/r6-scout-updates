@@ -1,8 +1,8 @@
 {
-  "version": "0.6.17",
+  "version": "0.6.18",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.17.zip",
-  "sha256": "f149ce2983b40685843f2f077e2701710e98f5550b3cd6ae7446bd94a1f89a25",
-  "notes": "New Report look, in dark: the menu runs across the top (Home and the six steps), and a step with several pages shows them in a row underneath. Preparing for, Ask and Settings sit in the top bar. Home leads with the next match, the Opponent page reads as a scouting report, and the Round viewer lists the rounds down the left with who won and the site. R6 Prep switches to it once; Settings › Appearance has Report in dark and light, and every other look (with the sidebar) is still there to switch back to.",
-  "signature": "Op3fTnyi0Sb9RTpGHHnr/pUyGNdAjfqnY4Ek6sNMozZZ9iIM8SqYlHJlExkxfFMBYR2diV692w/yKPtUSLiZCw=="
+  "zip": "r6-scout-update-0.6.18.zip",
+  "sha256": "41cc2f550e5c2998946eef5e878e70fdbee6dd1e242feb80611a1437a39e9fb5",
+  "notes": "Prep deck: the Ban rate slide is now Ban rate by map. Each map they played gets a row (most played first, five maps to a slide) with the attackers they ban and then the defenders, in ban order: the operator they banned most often as their 1st ban of that side, their 2nd and their 3rd, with how often (6/8 = their 1st ban in 6 of 8 games). Ties are marked, maps with under 5 games say small sample, and replay-only games, which do not record which of the first two bans came first, show them as 1st or 2nd.",
+  "signature": "knAW9mh+ZT27rDZFqGkucZCLrLLYTOfGfUzky4r6Cv9Y7MJcOZZMND6y5K+IM9a9aarhYQy1HtpOkJlJj0RKDQ=="
 }
