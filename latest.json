@@ -1,8 +1,8 @@
 {
-  "version": "0.6.18",
+  "version": "0.6.19",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.18.zip",
-  "sha256": "41cc2f550e5c2998946eef5e878e70fdbee6dd1e242feb80611a1437a39e9fb5",
-  "notes": "Prep deck: the Ban rate slide is now Ban rate by map. Each map they played gets a row (most played first, five maps to a slide) with the attackers they ban and then the defenders, in ban order: the operator they banned most often as their 1st ban of that side, their 2nd and their 3rd, with how often (6/8 = their 1st ban in 6 of 8 games). Ties are marked, maps with under 5 games say small sample, and replay-only games, which do not record which of the first two bans came first, show them as 1st or 2nd.",
-  "signature": "knAW9mh+ZT27rDZFqGkucZCLrLLYTOfGfUzky4r6Cv9Y7MJcOZZMND6y5K+IM9a9aarhYQy1HtpOkJlJj0RKDQ=="
+  "zip": "r6-scout-update-0.6.19.zip",
+  "sha256": "d16dd1c028ef2e3d34de841c4d33c1e4965a34363c10ccce3cc0c7642185a529",
+  "notes": "New 3D in the Round Viewer, rebuilt from scratch to play smoothly at your screen's frame rate on the graphics card. The round plays on a 3D model of the map: each player has a ring on the floor, a stem up to their operator icon in their team's colour and their name, which stay readable at any zoom and never sit on top of each other; trails, where they moved, where they died, plants and drones; attackers outside the building show at ground level as they run in. Pick 2D, Split (flat maps on the left, 3D beside them, one clock) or 3D in the toolbar. In 3D: show the selected player's floor (Auto), all floors, or one; spread the floors apart; Tilted, Above or Follow the selected player; drag to turn, right-drag to move, scroll to zoom, click a player to pick them. It follows your map style (light, dark or blueprint).",
+  "signature": "IC9vU7O4FYdGuvvCYzFBDaLD8oQ2cm8OknHNFKmmhXw2mOcdFtS6TSN0ImRuX2fKJC3fKPn8BZGrJtu6wxsdAA=="
 }
