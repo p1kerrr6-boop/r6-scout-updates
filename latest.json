@@ -1,8 +1,8 @@
 {
-  "version": "0.6.19",
+  "version": "0.6.20",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.19.zip",
-  "sha256": "d16dd1c028ef2e3d34de841c4d33c1e4965a34363c10ccce3cc0c7642185a529",
-  "notes": "New 3D in the Round Viewer, rebuilt from scratch to play smoothly at your screen's frame rate on the graphics card. The round plays on a 3D model of the map: each player has a ring on the floor, a stem up to their operator icon in their team's colour and their name, which stay readable at any zoom and never sit on top of each other; trails, where they moved, where they died, plants and drones; attackers outside the building show at ground level as they run in. Pick 2D, Split (flat maps on the left, 3D beside them, one clock) or 3D in the toolbar. In 3D: show the selected player's floor (Auto), all floors, or one; spread the floors apart; Tilted, Above or Follow the selected player; drag to turn, right-drag to move, scroll to zoom, click a player to pick them. It follows your map style (light, dark or blueprint).",
-  "signature": "IC9vU7O4FYdGuvvCYzFBDaLD8oQ2cm8OknHNFKmmhXw2mOcdFtS6TSN0ImRuX2fKJC3fKPn8BZGrJtu6wxsdAA=="
+  "zip": "r6-scout-update-0.6.20.zip",
+  "sha256": "b567d16dad47580fa17831c2e70a6124ffa35a856dbd8a3e837b300a7a29f850",
+  "notes": "The Report look's menu across the top shows the step names without numbers.",
+  "signature": "P7kaxCPj56UDX3e8fguJr0P8gcrrDmCCDcy50OVhe3TyzJGp5VRhMO5oHEepOIO1fI9G5ZAfnNOcbNRv/QnaBA=="
 }
