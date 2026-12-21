@@ -1,8 +1,8 @@
 {
-  "version": "0.6.11",
+  "version": "0.6.12",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.11.zip",
-  "sha256": "68c3a2385e2e65059b920b3cfaaae5ac641406ff1150c7b0169d4637f6378c56",
-  "notes": "New Calendar tab, first in the sidebar and the page R6 Prep opens on. The week reads like a front page: the next match (the team you are preparing for, with our best and worst maps and the predicted veto), the seven days with everything booked, last week in scrims, goals on the move and the latest changes; and there is a month view. Add scrims, official matches, practice, VOD reviews or anything else; a scrim or match shows its result once the games are in. Google Calendar: every event has Add to Google Calendar, you can download everything as a calendar file for Google Calendar, Outlook or the Windows Calendar app, and you can link your Google Calendar (its secret iCal address) so its events show in the week and month. The calendar has moved out of Our scrims. Also: in the Round Viewer, Esc with search or Ask open now closes that box instead of ending Watch all.",
-  "signature": "/1X2cW+Q2ACZZVjOS4psWIDOD01tSTIAdQZR3MapbwZfUSle2rqkhnPGLNwbFe4HWEpGBpaCfp4v7bF9Rk4JDg=="
+  "zip": "r6-scout-update-0.6.12.zip",
+  "sha256": "ed81be2e620b744a2cf15f47e10aa3f1b180d20ca5a002fdf7e030ef5e014279",
+  "notes": "Calendar fixes from a full bug test. A linked Google Calendar now reads right: repeating events that started long ago (a daily one since years back), events set in another time zone, times across the clock changes, second-Tuesday and last-Friday rules, and single dates you moved or cancelled. Trip or holiday days that run over several days show on each day. Anything typed in Add stays put when the page updates, and changing Scrim to Match keeps the team, tier and maps. Clicking quickly between weeks ends on the right week. If Google Calendar cannot be read, the week says why. Long names wrap on a phone, and Esc closes the form. Also: Ask's \"who beats them\" no longer fails when Team Data is not running.",
+  "signature": "Ppq9NghlZjnQqX7zjTddL++k3DrZuFpl2wIguu4+8aDdoQoP3rJyGa9M41K6UEkXinohJ7B1nYrCR/81wxTBBw=="
 }
