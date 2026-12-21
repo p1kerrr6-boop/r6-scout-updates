@@ -1,8 +1,8 @@
 {
-  "version": "0.6.13",
+  "version": "0.6.14",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.13.zip",
-  "sha256": "e5c3ee74479bb5169a80cdc279d5ba37ce258bb153d4ffc1f9c671352d2b0939",
-  "notes": "Match replays are easy to reach now: a Replays button in the top bar, next to Alerts, shows how many replays in your Input folder are new. Open it, check the team, and press Process: it runs with the same options as Settings (add the rounds to your scout data, prep deck, drone pictures), with progress on the button while it works. The Calendar also tells you when new replays are waiting, with a Process button. Everything is still in Settings › Match replays, and the ticks there are now remembered between launches.",
-  "signature": "O1wzxDpwbdeKcqI3oNIQP29pVRrf8ChYpPd+mvtP0S020sqVR21IvM2yn1aACS8TIIMcKMPqtJ0Ey+hqp+ZhBg=="
+  "zip": "r6-scout-update-0.6.14.zip",
+  "sha256": "3c5b80028064f5ad3f1b8343e0a8f46638519ceb0d753b81c57a2c2b5b8ee0d8",
+  "notes": "The Replays box in the top bar now has the Redo finished replays tick as well. Tick it to process every replay in the Input folder again (the button then says Redo all); like in Settings, it is off again next time you open R6 Prep.",
+  "signature": "eAtqq7VXHb3DU02ifs6DNwN5egmJEhbDeS5LefqPUEPzBCmKQ+kguufWGWEUwnUQAzt/VoPKob0Yac3cFSqnBg=="
 }
