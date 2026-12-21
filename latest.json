@@ -1,8 +1,8 @@
 {
-  "version": "0.6.15",
+  "version": "0.6.16",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.15.zip",
-  "sha256": "7ef56b2d6d26bfe5802b06d6c385903dd15a0a8a474146b5c155abab8b54a48d",
-  "notes": "The sidebar now follows the steps to get ready for a match: 1 Bring games in (VOD Reader, and the Replays button at the top), 2 Scout them (Opponent), 3 Watch the rounds (Round search, Round Viewer, Playlists), 4 Check us (Our scrims, Team notes), 5 Make the plan (Match prep, Map Lab), 6 Play it (Match day). The Calendar shows the same six steps for your next match, with what is ready already and a button to each. VOD Reader: Recent reads have tick boxes, Select all, quick picks (failed, cancelled, no rounds found, sent, not sent), shift-click to tick a run, and Delete selected. It asks first, and rows already in your Google Sheet stay there.",
-  "signature": "DQjOx6FyY4IcFdaVFOTo+55ynlnO+bJsqwdsRkl3QHJVuKLALW/DSuI9t83VG8iBQtGCOYqbt1ZZwx/MNGhtCw=="
+  "zip": "r6-scout-update-0.6.16.zip",
+  "sha256": "86e9ec4cf0e3a929f38caf73f4bec875e2f981ea16bac6b75ff1f7fd1a0bc0b4",
+  "notes": "Step 1, Bring games in, now starts with a Match replays page. It shows the replay pipeline as four stages: the replays dropped into your Input folder (how many are new), copying them into Siege so you can watch them in game, processing them (team, what it makes, and progress while it runs), and the results (rounds in your scout data and the Output folder). The full options and log are under it, and they are still in Settings too. The Calendar's first step and the Replays button at the top lead to this page.",
+  "signature": "3SB5clDh+gdJmTXYst9fPKClIIXgXqN34V6US6RkKZj1f1cI13KIcBmTHABmXUusf19aBehiCYrSJWu6mAGyBw=="
 }
