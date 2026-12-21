@@ -1,8 +1,8 @@
 {
-  "version": "0.6.14",
+  "version": "0.6.15",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.14.zip",
-  "sha256": "3c5b80028064f5ad3f1b8343e0a8f46638519ceb0d753b81c57a2c2b5b8ee0d8",
-  "notes": "The Replays box in the top bar now has the Redo finished replays tick as well. Tick it to process every replay in the Input folder again (the button then says Redo all); like in Settings, it is off again next time you open R6 Prep.",
-  "signature": "eAtqq7VXHb3DU02ifs6DNwN5egmJEhbDeS5LefqPUEPzBCmKQ+kguufWGWEUwnUQAzt/VoPKob0Yac3cFSqnBg=="
+  "zip": "r6-scout-update-0.6.15.zip",
+  "sha256": "7ef56b2d6d26bfe5802b06d6c385903dd15a0a8a474146b5c155abab8b54a48d",
+  "notes": "The sidebar now follows the steps to get ready for a match: 1 Bring games in (VOD Reader, and the Replays button at the top), 2 Scout them (Opponent), 3 Watch the rounds (Round search, Round Viewer, Playlists), 4 Check us (Our scrims, Team notes), 5 Make the plan (Match prep, Map Lab), 6 Play it (Match day). The Calendar shows the same six steps for your next match, with what is ready already and a button to each. VOD Reader: Recent reads have tick boxes, Select all, quick picks (failed, cancelled, no rounds found, sent, not sent), shift-click to tick a run, and Delete selected. It asks first, and rows already in your Google Sheet stay there.",
+  "signature": "DQjOx6FyY4IcFdaVFOTo+55ynlnO+bJsqwdsRkl3QHJVuKLALW/DSuI9t83VG8iBQtGCOYqbt1ZZwx/MNGhtCw=="
 }
