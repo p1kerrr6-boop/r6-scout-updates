@@ -1,8 +1,8 @@
 {
-  "version": "0.6.21",
+  "version": "0.6.22",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.21.zip",
-  "sha256": "2179f285da991e813aa9ae3af9a5b2a8407e1bc819ae41f3ca200a24a2e63a42",
-  "notes": "The calendar is gone: the app now opens on Home, with the next match, the six steps to get ready, last week in scrims, goals and the latest changes. The week and month grid, bookings and the Google Calendar link are removed.",
-  "signature": "t2Cwb5KmH1K/nX8jF3gFSfndv5KjB7Yj3sc6Drz7A34Z5zhk4By08Se4M/nNkkLWM2RA3zRtt/twwwU3765xDw=="
+  "zip": "r6-scout-update-0.6.22.zip",
+  "sha256": "cb2cfc16596b7c14d41a9209d64d4e70abf64077fa31644697ce21d8005735da",
+  "notes": "Ask's \"what is next\" answer and the player pack no longer list old calendar bookings, now the calendar is gone.",
+  "signature": "qVYlVoYeqG25FI8FV+aV/wToW8V83WsbKmqoItYONsjMZtB6++Sqx4VqgTVoTM+VGoS70fzjsicTeLPrlJdWCw=="
 }
