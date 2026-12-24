@@ -1,8 +1,8 @@
 {
-  "version": "0.6.25",
+  "version": "0.6.26",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.25.zip",
-  "sha256": "e69b4153486982d3f1c50d52b78265ac654f72f4bedb466641d4ec3ac85b1591",
-  "notes": "Fix: opening the app twice in a row (or while it was still starting) could throw the update away and bring up the old version of the app. It now keeps the update.",
-  "signature": "TWbl4TsM/PDgULBFc8+X7wTKB6oeUMYlkzYE1+TGMSXWrPKV7fljBY3IYi7d+5M/aLr7U+I2MXLL9KeSTy8RAg=="
+  "zip": "r6-scout-update-0.6.26.zip",
+  "sha256": "9d9e00c22b0f476183bb09ccfb551317b2661bf66f1d575b180e3d25cafe7705",
+  "notes": "VOD reads: each of the four step lines now fills with that step's real progress, and the time left is shown above them, so you know whether to wait or come back later. The estimate gets better after the first read of each kind on this PC.",
+  "signature": "rQbQuWKuaCAzYMFUI7w8hGh1pGq8QN5iy4iRgRiRIPMvQetrvfpCsyS26pFQQYwm3CQJ6UCanA8d+fTWV5NiCg=="
 }
