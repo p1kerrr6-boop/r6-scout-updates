@@ -1,8 +1,8 @@
 {
-  "version": "0.6.29",
+  "version": "0.6.30",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.29.zip",
-  "sha256": "ee6b17ac0bb137966e814ef8603a07dce8cbb63a8b2934cc11ff579709047aae",
-  "notes": "Pro broadcast reader: a player name read in several spellings is now put together properly (zCrxticxl was cut to Crxticx).",
-  "signature": "WB/Bn3vNBSh4Pz+uQv/dseCaMm5VvjtI2CvJOe3YEQMsdHcGfZiJjINYwELaHHrUHSm+8KyN5/XJFHle4S0zCg=="
+  "zip": "r6-scout-update-0.6.30.zip",
+  "sha256": "a940c094790e35bdc3315dfa0602bca7359415bbe44104e094a6c74b07a22d6c",
+  "notes": "Pro broadcast reads now name the two teams everywhere instead of our and their: the ban cards (Team Secret: attack bans), opening duels, plants, line-ups and clutches.",
+  "signature": "MiaCxMdeYGfgZW1Fu6TYcALItXl7IuwJ76ODlxForSBRL9n8xTTefh4bArZPm5QdpqP7e1G4I4nELrJwcV78CA=="
 }
