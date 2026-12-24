@@ -1,8 +1,8 @@
 {
-  "version": "0.6.22",
+  "version": "0.6.23",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.22.zip",
-  "sha256": "cb2cfc16596b7c14d41a9209d64d4e70abf64077fa31644697ce21d8005735da",
-  "notes": "Ask's \"what is next\" answer and the player pack no longer list old calendar bookings, now the calendar is gone.",
-  "signature": "qVYlVoYeqG25FI8FV+aV/wToW8V83WsbKmqoItYONsjMZtB6++Sqx4VqgTVoTM+VGoS70fzjsicTeLPrlJdWCw=="
+  "zip": "r6-scout-update-0.6.23.zip",
+  "sha256": "d8218de6a1aea1e129c4c58c675dbb8e3045912600ee8f8c561a94fa83db2272",
+  "notes": "New: VOD room (step 3, Watch the rounds). No replay for a match? Paste its Twitch or YouTube VOD and watch it round by round: jump between rounds, tag what you see, write notes. Rounds come from a broadcast read or you mark them yourself. Notes export as a Google Docs paste, a Word file, a print-out or text, and a round can be sent to Match prep.",
+  "signature": "2uedBts0dT+b4/oqVjeRJSUeJgDrgPUh5zP8uP/KVBPj4Np4r9VMPndfIHt+wVjd+hRxDJDLLDlxf23AlzSqCA=="
 }
