@@ -1,8 +1,8 @@
 {
-  "version": "0.6.23",
+  "version": "0.6.24",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.23.zip",
-  "sha256": "d8218de6a1aea1e129c4c58c675dbb8e3045912600ee8f8c561a94fa83db2272",
-  "notes": "New: VOD room (step 3, Watch the rounds). No replay for a match? Paste its Twitch or YouTube VOD and watch it round by round: jump between rounds, tag what you see, write notes. Rounds come from a broadcast read or you mark them yourself. Notes export as a Google Docs paste, a Word file, a print-out or text, and a round can be sent to Match prep.",
-  "signature": "2uedBts0dT+b4/oqVjeRJSUeJgDrgPUh5zP8uP/KVBPj4Np4r9VMPndfIHt+wVjd+hRxDJDLLDlxf23AlzSqCA=="
+  "zip": "r6-scout-update-0.6.24.zip",
+  "sha256": "d0e62f59ab1818921ef209f862c138ffef354ccca00daf10b5c811a0877d753e",
+  "notes": "Reading part of a Twitch VOD now downloads only that part, not the whole broadcast, which fixes \"Conversion failed\" on long VODs. A read that fails in the VOD room now stops and says why.",
+  "signature": "JmWWmC+WCJU304KYF9M33kBi21gW7cL5akOHqeXalGaBhztXdRGUpPDnhs6uRIY0CTBn6fDEAPRVSq3/VoUGBA=="
 }
