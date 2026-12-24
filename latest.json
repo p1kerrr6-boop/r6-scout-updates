@@ -1,8 +1,8 @@
 {
-  "version": "0.6.31",
+  "version": "0.6.32",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.31.zip",
-  "sha256": "f68bac0b5a8b63363936989d8572059ea4e9d96552a88029737cc1dbdc04ea28",
-  "notes": "Pro broadcast reads: you choose the team to follow. Type it when you start the read (Team to follow), or switch with one click on the result (Team followed), nothing is read again. The result now says who won: the map, and every round by team name. Plants and bomb is a picture: a bar for how often the team planted and won after it, and every round in order with who planted.",
-  "signature": "3ha4c8DTkjiah5u8bi0Ou8f8JKbAYEfYtOvj2gVPtisAOhuxC4iGTGc7tWu7L3OUxbKT65kh+eU42nvr+4jnBw=="
+  "zip": "r6-scout-update-0.6.32.zip",
+  "sha256": "0059d25e54e4920a4e75790e44d5927863233473158167a2152604e34187c24e",
+  "notes": "The Replays button is gone from the top bar: the Match replays page (Games in) is the one place for it, and Home's replay button opens that page. The long intro text on Match replays is removed.",
+  "signature": "hfP/cw2y7flHJt7FpGEl9EtJQ71rIgFTvJJurnNrYP0xVRNLinmQhA5Ohvvv4hkFD2ZRi50DLioiJSIy6w3EDg=="
 }
