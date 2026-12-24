@@ -1,8 +1,8 @@
 {
-  "version": "0.6.24",
+  "version": "0.6.25",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.24.zip",
-  "sha256": "d0e62f59ab1818921ef209f862c138ffef354ccca00daf10b5c811a0877d753e",
-  "notes": "Reading part of a Twitch VOD now downloads only that part, not the whole broadcast, which fixes \"Conversion failed\" on long VODs. A read that fails in the VOD room now stops and says why.",
-  "signature": "JmWWmC+WCJU304KYF9M33kBi21gW7cL5akOHqeXalGaBhztXdRGUpPDnhs6uRIY0CTBn6fDEAPRVSq3/VoUGBA=="
+  "zip": "r6-scout-update-0.6.25.zip",
+  "sha256": "e69b4153486982d3f1c50d52b78265ac654f72f4bedb466641d4ec3ac85b1591",
+  "notes": "Fix: opening the app twice in a row (or while it was still starting) could throw the update away and bring up the old version of the app. It now keeps the update.",
+  "signature": "TWbl4TsM/PDgULBFc8+X7wTKB6oeUMYlkzYE1+TGMSXWrPKV7fljBY3IYi7d+5M/aLr7U+I2MXLL9KeSTy8RAg=="
 }
