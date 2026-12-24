@@ -1,8 +1,8 @@
 {
-  "version": "0.6.26",
+  "version": "0.6.27",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.26.zip",
-  "sha256": "9d9e00c22b0f476183bb09ccfb551317b2661bf66f1d575b180e3d25cafe7705",
-  "notes": "VOD reads: each of the four step lines now fills with that step's real progress, and the time left is shown above them, so you know whether to wait or come back later. The estimate gets better after the first read of each kind on this PC.",
-  "signature": "rQbQuWKuaCAzYMFUI7w8hGh1pGq8QN5iy4iRgRiRIPMvQetrvfpCsyS26pFQQYwm3CQJ6UCanA8d+fTWV5NiCg=="
+  "zip": "r6-scout-update-0.6.27.zip",
+  "sha256": "c33c00f1ecbfb9684c8a6b99618336f5288032213ffc3b79af5b78cbe167a1e7",
+  "notes": "Pro broadcast reader: reads much more from the observer's screen. Who died and in what order comes from the player cards, so opening kills, trades, last alive and team wipes no longer depend on every kill-feed line being read. Plants are read from the yellow countdown and the planting card. Bombsite, map, operators and player names come from the pick screen before each round. Fixed: a 6 in the score was not read, so the last round could be missed (6-1 instead of 7-1). Team names are read whole (Team Secret, not 24S). Won rounds are green and lost rounds red. Each round shows how it ended; when that is not clear it is left blank. New: both teams' players in one table, and a JSON download of the read.",
+  "signature": "92CVds2Z9u07NlDSFcgTKQ8C08w3lJ/RJzVxt/nzXztUEWK8EvbO/DhajTLdLwDtuhjEzCge6t75rG9KaDZNBQ=="
 }
