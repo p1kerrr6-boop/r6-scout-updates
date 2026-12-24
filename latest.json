@@ -1,8 +1,8 @@
 {
-  "version": "0.6.30",
+  "version": "0.6.31",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.30.zip",
-  "sha256": "a940c094790e35bdc3315dfa0602bca7359415bbe44104e094a6c74b07a22d6c",
-  "notes": "Pro broadcast reads now name the two teams everywhere instead of our and their: the ban cards (Team Secret: attack bans), opening duels, plants, line-ups and clutches.",
-  "signature": "MiaCxMdeYGfgZW1Fu6TYcALItXl7IuwJ76ODlxForSBRL9n8xTTefh4bArZPm5QdpqP7e1G4I4nELrJwcV78CA=="
+  "zip": "r6-scout-update-0.6.31.zip",
+  "sha256": "f68bac0b5a8b63363936989d8572059ea4e9d96552a88029737cc1dbdc04ea28",
+  "notes": "Pro broadcast reads: you choose the team to follow. Type it when you start the read (Team to follow), or switch with one click on the result (Team followed), nothing is read again. The result now says who won: the map, and every round by team name. Plants and bomb is a picture: a bar for how often the team planted and won after it, and every round in order with who planted.",
+  "signature": "3ha4c8DTkjiah5u8bi0Ou8f8JKbAYEfYtOvj2gVPtisAOhuxC4iGTGc7tWu7L3OUxbKT65kh+eU42nvr+4jnBw=="
 }
