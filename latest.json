@@ -1,8 +1,8 @@
 {
-  "version": "0.6.28",
+  "version": "0.6.29",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.28.zip",
-  "sha256": "20f56121d1eb70a8bbcc4776b5b776c474cc0b88781752f712ab33093b092557",
-  "notes": "Pro broadcast reader: the K/D/A on every player card is now read on every frame with a reader made for that font (the old one could not read lines like 1/1/1). Kills per player follow the cards' own counts, so the totals match the scoreboard. A player whose card only changed colour (watched, carrying the defuser) is no longer taken for dead. How a round ended is worked out from each player's death count: a last-second kill is a team wipe, not time ran out. The defenders' operators now come from the pick screen (in 0.6.27 they were read but not used).",
-  "signature": "0t0/VMx5Rc51TXPSj7GnrYx8SiCCnVjzCCLx7suLXj4pJgvYRPngyLqKu1ur8BaqcMZlfpyv8Guxaj1nw2N5Bw=="
+  "zip": "r6-scout-update-0.6.29.zip",
+  "sha256": "ee6b17ac0bb137966e814ef8603a07dce8cbb63a8b2934cc11ff579709047aae",
+  "notes": "Pro broadcast reader: a player name read in several spellings is now put together properly (zCrxticxl was cut to Crxticx).",
+  "signature": "WB/Bn3vNBSh4Pz+uQv/dseCaMm5VvjtI2CvJOe3YEQMsdHcGfZiJjINYwELaHHrUHSm+8KyN5/XJFHle4S0zCg=="
 }
