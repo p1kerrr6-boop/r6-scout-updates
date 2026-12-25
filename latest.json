@@ -1,8 +1,8 @@
 {
-  "version": "0.6.33",
+  "version": "0.6.34",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.33.zip",
-  "sha256": "88936fe1f01a1b7e174c133c4d16173789788e1eab12e2c2884278203dd0e1c0",
-  "notes": "Preparing for now fills the team on every page: Round Viewer, Round search, Match day, playlists and all the Team Data screens, as well as Scouting, Match prep, Players and Ban impact. A team you pick by hand on a page stays until you change the opponent. Team Data keys is no longer in the top bar (Settings > Team Data opens it). Batch export on Match replays starts closed.",
-  "signature": "AT2aB8og9ToJku2wZKtcDap3VK9qQUQjtto/bpDpV+59kd/WaguQosjauA7FQZ4KmTE6xTtzmtbVmXP4PH2SAQ=="
+  "zip": "r6-scout-update-0.6.34.zip",
+  "sha256": "73b8446597821d80b522e64d2322ea30453a2706bd79ae2c88be9bc4fe3b192f",
+  "notes": "Broadcast reader: when several kills land within a couple of seconds, they now take the order the kill feed shows, so trades in fast fights are judged in the right order. Checked on a second broadcast (100T v M80).",
+  "signature": "//i8jh1n4yilMa+IfudH8Qmin+M5AXnu/I7AHmZPYDFUxGSWSH2svrtgDhX4klXy59qvIRa6tvr7H8N6RACBBA=="
 }
