@@ -1,8 +1,8 @@
 {
-  "version": "0.6.32",
+  "version": "0.6.33",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.32.zip",
-  "sha256": "0059d25e54e4920a4e75790e44d5927863233473158167a2152604e34187c24e",
-  "notes": "The Replays button is gone from the top bar: the Match replays page (Games in) is the one place for it, and Home's replay button opens that page. The long intro text on Match replays is removed.",
-  "signature": "hfP/cw2y7flHJt7FpGEl9EtJQ71rIgFTvJJurnNrYP0xVRNLinmQhA5Ohvvv4hkFD2ZRi50DLioiJSIy6w3EDg=="
+  "zip": "r6-scout-update-0.6.33.zip",
+  "sha256": "88936fe1f01a1b7e174c133c4d16173789788e1eab12e2c2884278203dd0e1c0",
+  "notes": "Preparing for now fills the team on every page: Round Viewer, Round search, Match day, playlists and all the Team Data screens, as well as Scouting, Match prep, Players and Ban impact. A team you pick by hand on a page stays until you change the opponent. Team Data keys is no longer in the top bar (Settings > Team Data opens it). Batch export on Match replays starts closed.",
+  "signature": "AT2aB8og9ToJku2wZKtcDap3VK9qQUQjtto/bpDpV+59kd/WaguQosjauA7FQZ4KmTE6xTtzmtbVmXP4PH2SAQ=="
 }
