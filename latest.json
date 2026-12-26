@@ -1,8 +1,8 @@
 {
-  "version": "0.6.36",
+  "version": "0.6.37",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.36.zip",
-  "sha256": "4323cfdf426b858d02162f1f03ee353634b8adab687a726b23f694e8198db08e",
-  "notes": "Broadcast reader: fixed kills being put in the wrong order when the same two players also died in another round (found by re-reading a whole broadcast day); a bombsite the pick screen did not read cleanly is now left blank instead of shown as jumbled text.",
-  "signature": "zhniKICairJsTA2bE5NoEQnnQ+INczhX5Sbw56F0D+kIoWQhCxFzcdngUWiJfVWVn5CFYCzUD1NtFmR/2kbSCg=="
+  "zip": "r6-scout-update-0.6.37.zip",
+  "sha256": "eb1287ce26b2696813558449f9074f5417937db6b82b57c70395827a95127e65",
+  "notes": "Broadcast reader: a room whose floor or spelling misread is now put with the right room or left blank instead of shown as a made-up room; a long read that had finished could show as still reading and hold up updates, fixed.",
+  "signature": "PpeKg7JXJoyvcsUBpVq+7t+fbaFeZmNelD3XnQ/d1LjErcmFnaVWd7aGAGhAURRKwdmUHXVQK+zl/0UfEhNqBA=="
 }
