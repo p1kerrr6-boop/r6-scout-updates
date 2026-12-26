@@ -1,8 +1,8 @@
 {
-  "version": "0.6.37",
+  "version": "0.6.38",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.37.zip",
-  "sha256": "eb1287ce26b2696813558449f9074f5417937db6b82b57c70395827a95127e65",
-  "notes": "Broadcast reader: a room whose floor or spelling misread is now put with the right room or left blank instead of shown as a made-up room; a long read that had finished could show as still reading and hold up updates, fixed.",
-  "signature": "PpeKg7JXJoyvcsUBpVq+7t+fbaFeZmNelD3XnQ/d1LjErcmFnaVWd7aGAGhAURRKwdmUHXVQK+zl/0UfEhNqBA=="
+  "zip": "r6-scout-update-0.6.38.zip",
+  "sha256": "26fff6e5b0b7a567703d148f0a61fe87d9e608e0b550ca340c9ada491e1d075e",
+  "notes": "Broadcast reader: a player's room is no longer carried on for a second after he left it, and a room name garbled by a streamer's overlay is left blank. Rooms and round timing checked against stills on two broadcasts.",
+  "signature": "jUdWQX/GsTEtpv0UhCFovFq54Z00k8yqpgqavprqz9MtdzK1f/4mI19phA5bSO20WEg8aNiRsLuPcyHeAm8yCQ=="
 }
