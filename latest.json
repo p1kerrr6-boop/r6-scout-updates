@@ -1,8 +1,8 @@
 {
-  "version": "0.6.35",
+  "version": "0.6.36",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.35.zip",
-  "sha256": "9e7c7c602b493f1c4924e17268a378bd7f704da489c10801a2c9afd4aff702eb",
-  "notes": "Broadcast reader, for prep: where every player is second by second (a slider on each round, with the room of every kill), when the first kill, the first attacker inside, the hit on site and the plant happen, win rate a player up or down (5v4, 4v5), clutches and opening duel results per player, each bombsite's record and operators, and where the defenders set up.",
-  "signature": "3JYXYboR0Nf/jMgUoirhrGkib843mDSqaA1G9TlXA923ACAYh6BHWiSLOkLg5pLRmlg1GfZF9hfUJfuuhzv0DA=="
+  "zip": "r6-scout-update-0.6.36.zip",
+  "sha256": "4323cfdf426b858d02162f1f03ee353634b8adab687a726b23f694e8198db08e",
+  "notes": "Broadcast reader: fixed kills being put in the wrong order when the same two players also died in another round (found by re-reading a whole broadcast day); a bombsite the pick screen did not read cleanly is now left blank instead of shown as jumbled text.",
+  "signature": "zhniKICairJsTA2bE5NoEQnnQ+INczhX5Sbw56F0D+kIoWQhCxFzcdngUWiJfVWVn5CFYCzUD1NtFmR/2kbSCg=="
 }
