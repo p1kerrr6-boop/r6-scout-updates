@@ -1,8 +1,8 @@
 {
-  "version": "0.6.39",
+  "version": "0.6.40",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.39.zip",
-  "sha256": "756ad382a05b0cf880ca1955524405de3a6589c0f5807398d91d6eba20370498",
-  "notes": "Home: Latest changes now only shows the team in Preparing for (and teams you watch with it), clears when no team is picked, and no longer lists the same change twice. How they play, Predictability and Positions start empty and only fill themselves when the team in Preparing for is in their list, instead of showing another team.",
-  "signature": "8uqidc0jGvOius+5+ioOjns0Ss6FhZiQ5aTGxumboYQR7J3sCke3hCMiHmS7hjBBK8NOoDM+1xTIKwydqQnFDw=="
+  "zip": "r6-scout-update-0.6.40.zip",
+  "sha256": "7eb2475b86df2f874671b07c37563ebefeb442ad6fe1a357298ad2a7bac47971",
+  "notes": "VOD Reader, on a broadcast read: Watch along plays the VOD with what was read beside it (the round, the clock, where every player is, the kills so far; click a round or a kill to jump there), and Export for prep hands the read on as a Google Docs paste, a Word file, a PDF or plain text.",
+  "signature": "g5U/GtO2hyhZGpv3UXkJGOfv1E5NUKOv0V9DnEN/rl8xtU/VBptdkqzRnpuXVAo4T1mo0YvPL+ayEPt7Ca64Ag=="
 }
