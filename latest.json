@@ -1,8 +1,8 @@
 {
-  "version": "0.6.40",
+  "version": "0.6.41",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.40.zip",
-  "sha256": "7eb2475b86df2f874671b07c37563ebefeb442ad6fe1a357298ad2a7bac47971",
-  "notes": "VOD Reader, on a broadcast read: Watch along plays the VOD with what was read beside it (the round, the clock, where every player is, the kills so far; click a round or a kill to jump there), and Export for prep hands the read on as a Google Docs paste, a Word file, a PDF or plain text.",
-  "signature": "g5U/GtO2hyhZGpv3UXkJGOfv1E5NUKOv0V9DnEN/rl8xtU/VBptdkqzRnpuXVAo4T1mo0YvPL+ayEPt7Ca64Ag=="
+  "zip": "r6-scout-update-0.6.41.zip",
+  "sha256": "9e6c9a7fa87cb260d2bf490d75dbfbf072bb24e1b218877d20ae5b61c9224e99",
+  "notes": "Match replays: the prep deck is now one PowerPoint per map (Pannuhuone Clubhouse Prep.pptx, Pannuhuone Bank Prep.pptx). Every replay of a map goes into that map's file, and new replays top the file up instead of making another. VOD Reader: Export for prep on a broadcast read can now Send to Match prep, which adds the read's main lines to that team's prep deck.",
+  "signature": "XkRqSbPjgl5+TtCxz7XpWzEiUwvrJExFyhG9JGyHm3OQEhVjrobZmD5O/9wRH7uy3bDfXJyOHPjiiLcJgFYaCQ=="
 }
