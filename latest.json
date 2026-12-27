@@ -1,8 +1,8 @@
 {
-  "version": "0.6.38",
+  "version": "0.6.39",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.38.zip",
-  "sha256": "26fff6e5b0b7a567703d148f0a61fe87d9e608e0b550ca340c9ada491e1d075e",
-  "notes": "Broadcast reader: a player's room is no longer carried on for a second after he left it, and a room name garbled by a streamer's overlay is left blank. Rooms and round timing checked against stills on two broadcasts.",
-  "signature": "jUdWQX/GsTEtpv0UhCFovFq54Z00k8yqpgqavprqz9MtdzK1f/4mI19phA5bSO20WEg8aNiRsLuPcyHeAm8yCQ=="
+  "zip": "r6-scout-update-0.6.39.zip",
+  "sha256": "756ad382a05b0cf880ca1955524405de3a6589c0f5807398d91d6eba20370498",
+  "notes": "Home: Latest changes now only shows the team in Preparing for (and teams you watch with it), clears when no team is picked, and no longer lists the same change twice. How they play, Predictability and Positions start empty and only fill themselves when the team in Preparing for is in their list, instead of showing another team.",
+  "signature": "8uqidc0jGvOius+5+ioOjns0Ss6FhZiQ5aTGxumboYQR7J3sCke3hCMiHmS7hjBBK8NOoDM+1xTIKwydqQnFDw=="
 }
