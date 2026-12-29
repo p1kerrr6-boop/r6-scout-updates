@@ -1,8 +1,8 @@
 {
-  "version": "0.6.42",
+  "version": "0.6.43",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.42.zip",
-  "sha256": "d3501c5ec2376108a8812523e8a0c96f88eba896d679438f265a4ebaf265ab76",
-  "notes": "Team Data: Mock Veto and Predict Veto are back in the Team Data list (they had ended up as tabs inside External Dashboard): pick two teams from every team, choose BO1, BO3 or BO5, and do the veto. Match prep: the Opponent box lists every team Team Data has, so Map veto and the Ban simulator work for any opponent.",
-  "signature": "Rktpb61FeaI7aWNm6Zr76kX55HRdKEJLMK+F0AA7vxtmQA4gJHa1nw5Pjsb78QB1WAY469mFlcpTNAGk/uIQCA=="
+  "zip": "r6-scout-update-0.6.43.zip",
+  "sha256": "903e953563e03da064b02ea159134aad1c8842e253b50974729639b2115e7d3b",
+  "notes": "Team Data: the map pictures in Mock Veto and Predict Veto always show. They were waiting behind slow questions to Liquipedia (up to five minutes for a team seen for the first time), so the veto showed map names instead. The pictures now come with the page, and the rest of Team Data stays quick while those questions run.",
+  "signature": "EkZhh8SfBjqqJwdaEhGr6F797V6G0Zk9WtJalT8a09j1iQDE7JvcOOGxSaRvgyZmhKzyPa2eTLGNq5PSwRh4Bg=="
 }
