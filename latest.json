@@ -1,8 +1,8 @@
 {
-  "version": "0.6.43",
+  "version": "0.6.44",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.43.zip",
-  "sha256": "903e953563e03da064b02ea159134aad1c8842e253b50974729639b2115e7d3b",
-  "notes": "Team Data: the map pictures in Mock Veto and Predict Veto always show. They were waiting behind slow questions to Liquipedia (up to five minutes for a team seen for the first time), so the veto showed map names instead. The pictures now come with the page, and the rest of Team Data stays quick while those questions run.",
-  "signature": "EkZhh8SfBjqqJwdaEhGr6F797V6G0Zk9WtJalT8a09j1iQDE7JvcOOGxSaRvgyZmhKzyPa2eTLGNq5PSwRh4Bg=="
+  "zip": "r6-scout-update-0.6.44.zip",
+  "sha256": "c923c417877783a2cea691c067bf99d27fa1ac09407b83a6fdeaaff23e06f27c",
+  "notes": "Team Data: the regional qualifiers of the Six Invitational (for example Europe and MENA Open Qualifier 1 and 2) are now filed under their own region and as qualifiers. They were filed as International, so tournament and team lists filtered by region left them out, and teams first seen there (Pannuhuone, Camaron, the open-qualifier teams) were listed as International teams.",
+  "signature": "9OiXPKtFoDcxNG/9DAhaDwZtE5U5prqb3o7LHlL6EpEDjbnwhWmr+GWhI0sZe1g61K6zRZyVnzmGW4fA1SuUAw=="
 }
