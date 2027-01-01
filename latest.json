@@ -1,8 +1,8 @@
 {
-  "version": "0.6.46",
+  "version": "0.6.47",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.46.zip",
-  "sha256": "df14248174222c438e253d9c86ac7ae53ef94b096d201292812a8b312f09c7fc",
-  "notes": "Replays: much more utility is found. Gadgets the reader used to miss (Fenrir mines, Goyo canisters, Thorn traps, Mira windows, Tubarao canisters, bulletproof cameras) now come from the replay's own record of what each player placed. Attackers who change operator in the preparation phase are shown with the operator they really played. For replays you already brought in, tick Redo finished replays and run them again.",
-  "signature": "As7wDR0Se0XNbdp1YyfVwfxHsoJ1OVmcEZ7w7QjP4i8MQnJd5unnI4Azj51miLevwQJ3oZPnj/RoaR52DAVIBA=="
+  "zip": "r6-scout-update-0.6.47.zip",
+  "sha256": "f315163b5a217ad8bef10e4823f43c19b99d66c25314bc94e1fe6637ef2dd350",
+  "notes": "Prep deck: each map's deck has a VODs page. Every replay game is matched with Liquipedia by map, date and opponent, and gets its VOD link when Liquipedia has one; otherwise it says no VOD posted yet, or not on Liquipedia. Make the deck again later (Redo finished replays) to pick up VODs posted since. Replays: Skopos' parked shell is now found.",
+  "signature": "ahxQ1BIFAjIjhLg2SBj5BAvIoum7TwdRy3Rm/Up95pcIDme0nTlCeq2wlRGbTy7I8H3UtXs/T0/OosxwblQADw=="
 }
