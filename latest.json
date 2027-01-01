@@ -1,8 +1,8 @@
 {
-  "version": "0.6.47",
+  "version": "0.6.48",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.47.zip",
-  "sha256": "f315163b5a217ad8bef10e4823f43c19b99d66c25314bc94e1fe6637ef2dd350",
-  "notes": "Prep deck: each map's deck has a VODs page. Every replay game is matched with Liquipedia by map, date and opponent, and gets its VOD link when Liquipedia has one; otherwise it says no VOD posted yet, or not on Liquipedia. Make the deck again later (Redo finished replays) to pick up VODs posted since. Replays: Skopos' parked shell is now found.",
-  "signature": "ahxQ1BIFAjIjhLg2SBj5BAvIoum7TwdRy3Rm/Up95pcIDme0nTlCeq2wlRGbTy7I8H3UtXs/T0/OosxwblQADw=="
+  "zip": "r6-scout-update-0.6.48.zip",
+  "sha256": "d226554717776081651030605df84fc6975d24a34abaf21d2ff30a4f91b1c49a",
+  "notes": "Team Data: the EML Challenger Circuit (and the SAL one) is now read from Liquipedia. Pannuhuone's ten maps there in November 2026, with their bans, were missing, so the decks and the VODs page did not know those games.",
+  "signature": "+9piYmd8FSCaUz1q3w50a6r8RKKhJ8UZ9cD9xzxO3f0NOX5x7VjKh+bM3MB920egE2YeYyQzVTZOzB9IJKMFCA=="
 }
