@@ -1,8 +1,8 @@
 {
-  "version": "0.6.50",
+  "version": "0.6.51",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.50.zip",
-  "sha256": "9ebaea91bb4cb56d5c6f3d008aa4b752b3a9ba2e82ce5bf3728031802f17b406",
-  "notes": "Prep deck round slides: the two Banned boxes are filled in with the operators banned in that round (the third ban shows from round 4 and round 10). The dashed box is gone: where a gadget was not seen, the gadgets that operator can carry are shown. The Roamers and Repeats notes always fit their box. Tick Redo finished replays to rebuild a deck.",
-  "signature": "z7NA8Mfq4qYx+R1na4FtjqDkr6JvPmX6/EKErmzaOMJ+1JYfd6weRggQmf8c+UyHtEtPUQfUoOcVzYPoCdTyAg=="
+  "zip": "r6-scout-update-0.6.51.zip",
+  "sha256": "90f49bf1e130046a0e5d743287109f30cd2387b1844f17f78ac241394657dd0d",
+  "notes": "Prep decks: the build no longer says Liquipedia was still being read when the team's own games were all in. It now says how many Liquipedia games with bans went into each deck, and only warns when that team really is incomplete.",
+  "signature": "w0RORACWFTBh2vluP9G7ZRCyPwi3KlLer4qjnDNbq3Bf9IimFk+caGD9KddGn3lcQcbzVM3CVDOC7/26chaQDw=="
 }
