@@ -1,8 +1,8 @@
 {
-  "version": "0.6.48",
+  "version": "0.6.49",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.48.zip",
-  "sha256": "d226554717776081651030605df84fc6975d24a34abaf21d2ff30a4f91b1c49a",
-  "notes": "Team Data: the EML Challenger Circuit (and the SAL one) is now read from Liquipedia. Pannuhuone's ten maps there in November 2026, with their bans, were missing, so the decks and the VODs page did not know those games.",
-  "signature": "+9piYmd8FSCaUz1q3w50a6r8RKKhJ8UZ9cD9xzxO3f0NOX5x7VjKh+bM3MB920egE2YeYyQzVTZOzB9IJKMFCA=="
+  "zip": "r6-scout-update-0.6.49.zip",
+  "sha256": "186409d23308c3b6e35d0412adeca67a79807a46961668cff7008ec900578efc",
+  "notes": "Alerts are gone: the Alerts button in the top bar, Latest changes on Home and What changed lately on the Opponent page have been removed, and the app no longer checks Liquipedia for them in the background.",
+  "signature": "xvNz+A5sDbrNmC/jR+2tXiLPQI8MP7GyfP0JG1MOD+lUmh308Jm2XfS5ThGLt836WTqZplIJ27N1+pdg31INAA=="
 }
