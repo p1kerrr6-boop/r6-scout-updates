@@ -1,8 +1,8 @@
 {
-  "version": "0.6.45",
+  "version": "0.6.46",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.45.zip",
-  "sha256": "49b2e847b4eb4c8f379611511c39585c49bad0c5817900df4f6c9b48b949bfad",
-  "notes": "Prep deck: the bans slides now fill in on Nighthaven Labs and Kafe Dostoyevsky. Liquipedia files those maps as Nighthaven and Kafe, so the deck found no games and left four empty charts. The build log also says when Liquipedia was still loading while a deck was built. To rebuild a deck you already have, tick Redo finished replays and run it again.",
-  "signature": "rhDbPtZWky7waRzkt7VXwue9Gmf7lByzc0L66USj7bLJJmjclttn3dSLKab6vZvj8BqyApyPHVGVs54RYC8SAw=="
+  "zip": "r6-scout-update-0.6.46.zip",
+  "sha256": "df14248174222c438e253d9c86ac7ae53ef94b096d201292812a8b312f09c7fc",
+  "notes": "Replays: much more utility is found. Gadgets the reader used to miss (Fenrir mines, Goyo canisters, Thorn traps, Mira windows, Tubarao canisters, bulletproof cameras) now come from the replay's own record of what each player placed. Attackers who change operator in the preparation phase are shown with the operator they really played. For replays you already brought in, tick Redo finished replays and run them again.",
+  "signature": "As7wDR0Se0XNbdp1YyfVwfxHsoJ1OVmcEZ7w7QjP4i8MQnJd5unnI4Azj51miLevwQJ3oZPnj/RoaR52DAVIBA=="
 }
