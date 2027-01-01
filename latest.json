@@ -1,8 +1,8 @@
 {
-  "version": "0.6.44",
+  "version": "0.6.45",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.44.zip",
-  "sha256": "c923c417877783a2cea691c067bf99d27fa1ac09407b83a6fdeaaff23e06f27c",
-  "notes": "Team Data: the regional qualifiers of the Six Invitational (for example Europe and MENA Open Qualifier 1 and 2) are now filed under their own region and as qualifiers. They were filed as International, so tournament and team lists filtered by region left them out, and teams first seen there (Pannuhuone, Camaron, the open-qualifier teams) were listed as International teams.",
-  "signature": "9OiXPKtFoDcxNG/9DAhaDwZtE5U5prqb3o7LHlL6EpEDjbnwhWmr+GWhI0sZe1g61K6zRZyVnzmGW4fA1SuUAw=="
+  "zip": "r6-scout-update-0.6.45.zip",
+  "sha256": "49b2e847b4eb4c8f379611511c39585c49bad0c5817900df4f6c9b48b949bfad",
+  "notes": "Prep deck: the bans slides now fill in on Nighthaven Labs and Kafe Dostoyevsky. Liquipedia files those maps as Nighthaven and Kafe, so the deck found no games and left four empty charts. The build log also says when Liquipedia was still loading while a deck was built. To rebuild a deck you already have, tick Redo finished replays and run it again.",
+  "signature": "rhDbPtZWky7waRzkt7VXwue9Gmf7lByzc0L66USj7bLJJmjclttn3dSLKab6vZvj8BqyApyPHVGVs54RYC8SAw=="
 }
