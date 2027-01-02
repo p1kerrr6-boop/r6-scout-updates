@@ -1,8 +1,8 @@
 {
-  "version": "0.6.54",
+  "version": "0.6.55",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.54.zip",
-  "sha256": "720186f14d105b8afb3171e8fa5e91f1f0a4ee3ae1b240305e4abb33fd5c8b73",
-  "notes": "Prep decks: the Played vs win rate chart is now small dots, each with its own label and record, so every map can be told apart. Drone habits shows where each drone stopped as a dot instead of a tangle of paths. Tick Redo finished replays to rebuild a deck.",
-  "signature": "qhDlSWp0tM3jEakAxSeRAfrAe+XKBhNBJKkhDj0nTUHJb8uARxx3kRW49/h53Zsg+Mn12qa3iJaRUqCojmZOAw=="
+  "zip": "r6-scout-update-0.6.55.zip",
+  "sha256": "f0c8bd36615504d01649e5b865928a67d16f6a5a0525b2c06c19502ea87c7d0d",
+  "notes": "Replays: on Windows the replay reader waited for a key nobody pressed, so every replay took two minutes longer and no round got its bans, plants, re-picked operators or missed gadgets. Fixed: replays read in seconds and that data comes through (run your replays again with Redo finished replays). Round slides: the Banned boxes also fill from Liquipedia for games that ended before round 10 (5 bans listed). Decks no longer carry picture paths from this PC.",
+  "signature": "25Y6zTHuXZoHpMP6sd1ZOfkwKCGOoOGt1Yda/dSBDg9Amh6d3p5top9WEWtbTgnThvTSzXgCndyIaENYz+QhDA=="
 }
