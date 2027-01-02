@@ -1,8 +1,8 @@
 {
-  "version": "0.6.53",
+  "version": "0.6.54",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.53.zip",
-  "sha256": "f537d3877332b8bb9a60914a013e6a4c858f0a4ead3a0527bb001d2770b577b4",
-  "notes": "Prep decks: the attack round slides are now taken at 2:30 instead of 2:35, so all five attackers are on the plan. Defence slides stay at 2:35.",
-  "signature": "JES5TON1rJXpbrmhdJdvGDlDFZQ5mxbq06MaL0+7M97LVvjjDbw/Oee7Hajs3NkfW1ulFMjECOZHVTeSPIp3Dw=="
+  "zip": "r6-scout-update-0.6.54.zip",
+  "sha256": "720186f14d105b8afb3171e8fa5e91f1f0a4ee3ae1b240305e4abb33fd5c8b73",
+  "notes": "Prep decks: the Played vs win rate chart is now small dots, each with its own label and record, so every map can be told apart. Drone habits shows where each drone stopped as a dot instead of a tangle of paths. Tick Redo finished replays to rebuild a deck.",
+  "signature": "qhDlSWp0tM3jEakAxSeRAfrAe+XKBhNBJKkhDj0nTUHJb8uARxx3kRW49/h53Zsg+Mn12qa3iJaRUqCojmZOAw=="
 }
