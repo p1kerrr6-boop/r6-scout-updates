@@ -1,8 +1,8 @@
 {
-  "version": "0.6.51",
+  "version": "0.6.52",
   "minBase": "0.3.0",
-  "zip": "r6-scout-update-0.6.51.zip",
-  "sha256": "90f49bf1e130046a0e5d743287109f30cd2387b1844f17f78ac241394657dd0d",
-  "notes": "Prep decks: the build no longer says Liquipedia was still being read when the team's own games were all in. It now says how many Liquipedia games with bans went into each deck, and only warns when that team really is incomplete.",
-  "signature": "w0RORACWFTBh2vluP9G7ZRCyPwi3KlLer4qjnDNbq3Bf9IimFk+caGD9KddGn3lcQcbzVM3CVDOC7/26chaQDw=="
+  "zip": "r6-scout-update-0.6.52.zip",
+  "sha256": "76a4e5b0f13b437cd0be60b3e323c53577d22f3528a1e7cd260c818b9241a745",
+  "notes": "Prep decks: the flashcard slides and the Camera habits slide are no longer made. Tick Redo finished replays to rebuild a deck without them.",
+  "signature": "bNZJvIvTomT6ljhjrcyvuFrYonFBUtOTMHgMS+SBHfK3WEXqdFSx3uCV4loRzQS0PvcfUjWBy608i8k5ClKQBA=="
 }
